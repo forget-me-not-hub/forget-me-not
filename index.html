@@ -4,7 +4,6 @@
   <meta charset="UTF-8" />
   <title>The Forget Me Not Dementia Digital Companion</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="apple-touch-icon" href="icon.png">
 
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&display=swap');
@@ -242,6 +241,54 @@ body.dark-mode .btn-soft{
       background:#0c6c8b;
       color:#fff;
       border-color:#0c6c8b;
+    }
+
+    .sub-nav-tabs{
+      display:flex;
+      gap:8px;
+      margin:4px 0 18px 0;
+      flex-wrap:wrap;
+    }
+
+    .sub-nav-btn{
+      flex:1;
+      min-width:120px;
+      padding:7px 10px;
+      border-radius:999px;
+      border:1px solid #c3d7e8;
+      background:#ffffff;
+      color:#295166;
+      font-size:.85rem;
+      font-weight:600;
+      cursor:pointer;
+      text-align:center;
+    }
+
+    .sub-nav-btn-active{
+      background:#e3f0ff;
+      color:#0c4e78;
+      border-color:#6ea8ff;
+    }
+
+    body.dark-mode .sub-nav-btn{
+      background:#182f3d;
+      color:#edf6fb;
+      border-color:#5f8fb5;
+    }
+
+    body.dark-mode .sub-nav-btn-active{
+      background:#223f50;
+      border-color:#6ea8ff;
+      color:#edf6fb;
+    }
+
+    @media (max-width:600px){
+      .sub-nav-tabs{
+        flex-direction:column;
+      }
+      .sub-nav-btn{
+        width:100%;
+      }
     }
 
     .note{
@@ -503,17 +550,6 @@ body.dark-mode .btn-soft{
       margin-bottom:16px;
     }
 
-   .toolkit-section-title{
-  font-size:1.15rem;
-  font-weight:600;
-
-  color:#295166;
-
-  margin-top:8px;
-  margin-bottom:20px;
-
-  letter-spacing:.3px;
-}
     details{
       margin-bottom:10px;
       background:#f7fbfc;
@@ -571,7 +607,6 @@ body.dark-mode .btn-soft{
       color:#2a4b5a;
     }
 
-    @media (max-width:600px){
     .splash-screen{
   position:fixed;
   inset:0;
@@ -609,13 +644,16 @@ body.dark-mode .btn-soft{
   opacity:0;
   visibility:hidden;
 } 
-      .splash-forget-me-not span{
+
+.splash-forget-me-not span{
   font-size:4.5rem;
   color:#6ea8ff;
   text-shadow:
     0 0 0 #6ea8ff,
     0 3px 8px rgba(0,0,0,.08);
 }
+
+    @media (max-width:600px){
       body{
         align-items:stretch;
       }
@@ -1271,6 +1309,9 @@ body.dark-mode .weather-mood-box{
 
   letter-spacing:.3px;
 }
+
+.toolkit-section-title{
+  margin-top:8px;
 }
 
 p{
@@ -1300,6 +1341,22 @@ input{
 }
 
 body.dark-mode .guided-journal-section label{
+  color:#edf6fb;
+}
+
+.guided-journal-block{
+  margin:18px 0;
+  display:block;
+}
+
+.guided-journal-label{
+  display:block;
+  margin-bottom:8px;
+  font-weight:600;
+  color:#295166;
+}
+
+body.dark-mode .guided-journal-label{
   color:#edf6fb;
 }
     textarea:focus,
@@ -1426,9 +1483,7 @@ body.dark-mode .journal-heading{
       <button class="nav-btn" id="tabLibrary" onclick="showSection('library')">Dementia Info Library</button>
       <button class="nav-btn" id="tabCrisis" onclick="showSection('crisis')">Crisis Help</button>
       <button class="nav-btn" id="tabStories" onclick="showSection('stories')">Chat & Stories</button>
-      <button class="nav-btn" id="tabCommunity" onclick="showSection('community')">🌼 Community Corner</button>
-      <button class="nav-btn" id="tabCalm" onclick="showSection('calm')">🎧 Calm Corner</button>
-      <button class="nav-btn" id="tabStoriesWall" onclick="showSection('storieswall')">📖 Stories Wall</button>
+      <button class="nav-btn" id="tabSupport" onclick="showSection('support')">🌼 Support & Comfort</button>
       <button class="nav-btn" id="tabCalendar" onclick="showSection('calendar')">📅 Calendar</button>
     </div>
 
@@ -1461,7 +1516,7 @@ body.dark-mode .journal-heading{
   Clear Reflection
 </button>
 
-  <div id="dailyCheckinSaved" class="daily-checkin-saved">
+  <div id="dailyCheckinSaved" class="daily-checkin-saved" aria-live="polite">
     Your reflection will stay saved on this device 💙
   </div>
 
@@ -1497,7 +1552,7 @@ body.dark-mode .journal-heading{
       <button class="btn-main" onclick="showNewPrompt()">New Prompt</button>
       <button class="btn-soft" onclick="copyPrompt()">Copy Prompt</button>
 
-      <div class="prompt-box" id="promptBox">
+      <div class="prompt-box" id="promptBox" aria-live="polite">
         <span style="font-size:0.95rem; color:#7a8b94;">
           Your prompt will appear here. Choose a theme, then click "New Prompt".
         </span>
@@ -1570,7 +1625,7 @@ body.dark-mode .journal-heading{
     📊 Recent Mood Check-ins
   </div>
 
-  <div id="moodHistoryDisplay" class="mood-history-display">
+  <div id="moodHistoryDisplay" class="mood-history-display" aria-live="polite">
     Your recent moods will appear here.
   </div>
 
@@ -1583,35 +1638,36 @@ There’s no right or wrong way to feel today 💙
        <div class="guided-journal-box">
 
   <div class="guided-journal-section">
-    <label>💛 A moment that mattered today</label>
-    <textarea class="guided-journal-textarea"
+    <label for="journalMoment">💛 A moment that mattered today</label>
+    <textarea id="journalMoment" class="guided-journal-textarea"
     placeholder="Even small moments count..."></textarea>
   </div>
 
   <div class="guided-journal-section">
-    <label>🌿 Something that felt difficult</label>
-    <textarea class="guided-journal-textarea"
+    <label for="journalDifficult">🌿 Something that felt difficult</label>
+    <textarea id="journalDifficult" class="guided-journal-textarea"
     placeholder="You do not need to carry it alone here..."></textarea>
   </div>
 
   <div class="guided-journal-section">
-    <label>🌼 Something small but good</label>
-    <textarea class="guided-journal-textarea"
+    <label for="journalGood">🌼 Something small but good</label>
+    <textarea id="journalGood" class="guided-journal-textarea"
     placeholder="A small comfort, smile, memory, or pause..."></textarea>
   </div>
 
   <div class="guided-journal-section">
-    <label>🤍 What I need right now</label>
-    <textarea class="guided-journal-textarea"
+    <label for="journalNeed">🤍 What I need right now</label>
+    <textarea id="journalNeed" class="guided-journal-textarea"
     placeholder="Rest, reassurance, quiet, support... anything."></textarea>
   </div>
 <div class="guided-journal-block">
 
-  <div class="guided-journal-label">
+  <label for="journalOther" class="guided-journal-label">
     🤍 Anything Else On Your Mind?
-  </div>
+  </label>
 
   <textarea
+    id="journalOther"
     class="journal-textarea guided-journal-textarea"
     placeholder="Write anything else here…
 Thoughts, worries, memories, reminders, or simply how today has felt."></textarea>
@@ -1645,7 +1701,11 @@ Thoughts, worries, memories, reminders, or simply how today has felt."></textare
     📖 Open Memory Jar
   </button>
 
-  <div id="memoryJarDisplay" class="memory-jar-display">
+  <button class="journal-clear-btn" onclick="viewAllMemories()">
+    📜 See All Memories
+  </button>
+
+  <div id="memoryJarDisplay" class="memory-jar-display" aria-live="polite">
     Your saved memories will appear here 🌿
   </div>
 
@@ -1687,9 +1747,23 @@ Thoughts, worries, memories, reminders, or simply how today has felt."></textare
         <select id="pastDatesSelect" class="journal-past-select" onchange="showPastNotes()">
           <option value="">Select a date to view...</option>
         </select>
-        <div id="pastNotesDisplay" class="journal-past-display">
+        <div id="pastNotesDisplay" class="journal-past-display" aria-live="polite">
           No previous notes yet. As you write over the next days, you'll be able to look back here.
         </div>
+      </div>
+
+      <div class="memory-jar-section">
+        <div class="memory-jar-title">
+          💾 Backup & Reset
+        </div>
+        <p class="footer-note" style="margin-top:0;">
+          Everything you write in this app (journal, memory jar, mood history, story draft, and calendar reminders)
+          is saved only on this device, in this browser. Nothing is sent anywhere unless you choose to email it.
+          It's a good idea to download a backup now and then, especially before clearing your browser data or
+          switching devices.
+        </p>
+        <button class="journal-clear-btn" onclick="downloadAllData()">⬇️ Download All My Data</button>
+        <button class="journal-clear-btn" onclick="clearAllData()">🗑 Clear All My Data</button>
       </div>
     </div>
 
@@ -1989,28 +2063,29 @@ Even small moments matter 🌿
     🌼 Chat & Shared Stories
   </div>
   <p class="soft-support-text">
-    <details open>
-  <summary><span class="summary-label">Need to talk? <span class="summary-badge">Private support</span></span></summary>
-
-  <p>
-    Sometimes it helps just to say, “I’m finding this hard.”
-    You don’t need to have the perfect words.
+    You’re doing more than you realise 🌼
   </p>
 
-  <p>
-    You can use the button below to send a private email. This is not an emergency service, but it can be a gentle first step if you need to reach out.
-  </p>
+  <details open>
+    <summary><span class="summary-label">Need to talk? <span class="summary-badge">Private support</span></span></summary>
 
-  <a class="journal-clear-btn" href="mailto:forgetmenotcsg@gmail.com?subject=Forget%20Me%20Not%20Companion%20-%20I%20need%20to%20talk&body=Hello%20Odette,%0A%0AI%20am%20using%20the%20Forget%20Me%20Not%20Companion%20and%20I%20would%20like%20to%20talk.%0A%0AWhat%20I%20am%20finding%20hard%20right%20now:%0A%0AWhat%20would%20help%20me:%0A%0AMy%20name:%0AMy%20preferred%20contact%20details:%0A">
-     Send a Private Message
-  </a>
+    <p>
+      Sometimes it helps just to say, “I’m finding this hard.”
+      You don’t need to have the perfect words.
+    </p>
 
-  <p class="library-note">
-    If you or someone else is in immediate danger, please use the Crisis Help section or call emergency services.
-  </p>
-</details>
-You’re doing more than you realise 🌼
-</p>
+    <p>
+      You can use the button below to send a private email. This is not an emergency service, but it can be a gentle first step if you need to reach out.
+    </p>
+
+    <a class="journal-clear-btn" href="mailto:forgetmenotcsg@gmail.com?subject=Forget%20Me%20Not%20Companion%20-%20I%20need%20to%20talk&body=Hello%20Odette,%0A%0AI%20am%20using%20the%20Forget%20Me%20Not%20Companion%20and%20I%20would%20like%20to%20talk.%0A%0AWhat%20I%20am%20finding%20hard%20right%20now:%0A%0AWhat%20would%20help%20me:%0A%0AMy%20name:%0AMy%20preferred%20contact%20details:%0A">
+       Send a Private Message
+    </a>
+
+    <p class="library-note">
+      If you or someone else is in immediate danger, please use the Crisis Help section or call emergency services.
+    </p>
+  </details>
 
   <p class="library-intro">
     A gentle place for carers, families, and people affected by dementia to write a reflection, share an experience, or reach out for a chat.
@@ -2019,17 +2094,6 @@ You’re doing more than you realise 🌼
   <p class="library-note">
     This is a private first step. Stories are not posted publicly. They stay on the person’s device unless they choose to email them.
   </p>
-
-  <details open>
-    <summary><span class="summary-label">Need to chat? <span class="summary-badge">Private email</span></span></summary>
-    <p>
-      If you would like to talk, you can use the button below to send an email.
-    </p>
-
-    <a class="journal-clear-btn" href="mailto:forgetmenotcsg@gmail.com?subject=Forget%20Me%20Not%20Companion%20-%20I%20would%20like%20to%20chat">
-       Send a Private Message
-    </a>
-  </details>
 
   <details>
     <summary><span class="summary-label">Share your story <span class="summary-badge">Draft first</span></span></summary>
@@ -2074,7 +2138,7 @@ You’re doing more than you realise 🌼
     <button class="journal-clear-btn" onclick="emailStory()">Email My Story</button>
     <button class="journal-clear-btn" onclick="clearStoryDraft()">Clear Story Draft</button>
 
-    <div id="savedStoryDisplay" class="journal-past-display">
+    <div id="savedStoryDisplay" class="journal-past-display" aria-live="polite">
       No story draft saved yet.
     </div>
   </details>
@@ -2086,8 +2150,17 @@ You’re doing more than you realise 🌼
     </p>
   </details>
 </div>
+    <!-- SUPPORT & COMFORT (combined) -->
+<div id="supportSection" style="display:none;">
+
+  <div class="sub-nav-tabs">
+    <button class="sub-nav-btn sub-nav-btn-active" id="subTabCommunity" onclick="showSupportTab('community')">🌼 Encouragement</button>
+    <button class="sub-nav-btn" id="subTabCalm" onclick="showSupportTab('calm')">🎧 Calm Corner</button>
+    <button class="sub-nav-btn" id="subTabStoriesWall" onclick="showSupportTab('storieswall')">📖 Stories Wall</button>
+  </div>
+
     <!-- COMMUNITY CORNER -->
-<div id="communitySection" style="display:none;">
+<div id="communitySection">
 
   <div class="library-section-title">
     🌼 Community Corner
@@ -2276,6 +2349,32 @@ You’re doing more than you realise 🌼
 
   </div>
 
+  <div class="community-post">
+
+    <div class="community-post-title">
+      🌼 Gentle Affirmation
+    </div>
+
+   <div class="community-post-text" id="toolboxAffirmation">
+      You are doing enough.<br><br>
+      Even small acts of care still matter deeply.
+    </div>
+
+  </div>
+
+  <div class="community-post">
+
+    <div class="community-post-title">
+      💧 Gentle Reminder
+    </div>
+
+    <div class="community-post-text">
+      Have you had water recently?<br><br>
+      Sometimes exhaustion feels heavier when we are dehydrated or running on empty 💙
+    </div>
+
+  </div>
+
 </div>
     <!-- MEMORY STORIES WALL -->
 <div id="storieswallSection" style="display:none;">
@@ -2348,80 +2447,11 @@ You’re doing more than you realise 🌼
   </details>
 
 </div>
-    <div id="toolboxSection" style="display:none;">
-
-  <div class="library-section-title">
-    🫶 Coping Toolbox
-  </div>
-
-  <p class="soft-support-text">
-    Small gentle tools for overwhelming moments 💙
-  </p>
-
-  <div class="community-post">
-
-    <div class="community-post-title">
-      🫁 Breathing Reset
-    </div>
-
-    <div class="community-post-text">
-      Breathe in slowly for 4…<br>
-      Hold gently for 2…<br>
-      Breathe out slowly for 6…<br><br>
-
-      Repeat softly a few times 🌿
-    </div>
-
-  </div>
-
-  <div class="community-post">
-
-    <div class="community-post-title">
-      🖐 Grounding Exercise
-    </div>
-
-    <div class="community-post-text">
-      Name:
-      <br><br>
-
-      • 5 things you can see<br>
-      • 4 things you can feel<br>
-      • 3 things you can hear<br>
-      • 2 things you can smell<br>
-      • 1 thing you can taste
-    </div>
-
-  </div>
-
-  <div class="community-post">
-
-    <div class="community-post-title">
-      💧 Gentle Reminder
-    </div>
-
-    <div class="community-post-text">
-      Have you had water recently?<br><br>
-
-      Sometimes exhaustion feels heavier when we are dehydrated or running on empty 💙
-    </div>
-
-  </div>
-
-  <div class="community-post">
-
-    <div class="community-post-title">
-      🌼 Gentle Affirmation
-    </div>
-
-  <div class="community-post-text" id="toolboxAffirmation">
-      You are doing enough.<br><br>
-
-      Even small acts of care still matter deeply.
-    </div>
-
-  </div>
+    <!-- END STORIES WALL -->
 
 </div>
+    <!-- END SUPPORT & COMFORT -->
+
     <!-- CALENDAR -->
 <div id="calendarSection" style="display:none;">
 
@@ -2435,7 +2465,7 @@ You’re doing more than you realise 🌼
 
   <div class="community-post">
 
-    <div class="community-post-title">
+    <div class="community-post-title" id="calendarFormTitle">
       Add a reminder
     </div>
 
@@ -2453,8 +2483,12 @@ You’re doing more than you realise 🌼
       <label for="calendarNotes">Notes</label>
       <textarea id="calendarNotes" class="journal-textarea" placeholder="Anything useful to remember..."></textarea>
 
-      <button class="journal-clear-btn" onclick="saveCalendarReminder()">
+      <button class="journal-clear-btn" id="calendarSaveBtn" onclick="saveCalendarReminder()">
         💙 Save Reminder
+      </button>
+
+      <button class="journal-clear-btn" id="calendarCancelEditBtn" onclick="cancelEditReminder()" style="display:none;">
+        Cancel Edit
       </button>
 
     </div>
@@ -2476,7 +2510,7 @@ You’re doing more than you realise 🌼
   <div class="calendar-grid" id="calendarGrid">
     Calendar loading...
   </div>
-  <div id="selectedCalendarDay" class="calendar-selected-day">
+  <div id="selectedCalendarDay" class="calendar-selected-day" aria-live="polite">
   Tap a day with a dot to view reminders.
 </div>
 
@@ -2485,7 +2519,7 @@ You’re doing more than you realise 🌼
       Upcoming reminders
     </div>
 
-    <div id="calendarList" class="community-post-text">
+    <div id="calendarList" class="community-post-text" aria-live="polite">
       No reminders saved yet.
     </div>
 
@@ -2559,42 +2593,34 @@ It’s okay if today feels heavy. Please don’t carry it alone 🤍
   const lib = document.getElementById("librarySection");
   const crisis = document.getElementById("crisisSection");
   const stories = document.getElementById("storiesSection");
-  const community = document.getElementById("communitySection");
-     const calm = document.getElementById("calmSection");
-     const storieswall = document.getElementById("storieswallSection");
+  const support = document.getElementById("supportSection");
+     const cal = document.getElementById("calendarSection");
 
   const tabComp = document.getElementById("tabCompanion");
   const tabTool = document.getElementById("tabToolkit");
   const tabLib = document.getElementById("tabLibrary");
   const tabCrisis = document.getElementById("tabCrisis");
   const tabStories = document.getElementById("tabStories");
-  const tabCommunity = document.getElementById("tabCommunity");
-     const tabCalm = document.getElementById("tabCalm");
-     const tabStoriesWall = document.getElementById("tabStoriesWall");
-     const cal = document.getElementById("calendarSection");
+  const tabSupport = document.getElementById("tabSupport");
 const tabCalendar = document.getElementById("tabCalendar");
 
-if(!comp || !tool || !lib || !crisis || !stories || !community || !calm || !storieswall || !tabComp || !tabTool || !tabLib || !tabCrisis || !tabStories || !tabCommunity || !tabCalm || !tabStoriesWall) return;
+if(!comp || !tool || !lib || !crisis || !stories || !support || !cal || !tabComp || !tabTool || !tabLib || !tabCrisis || !tabStories || !tabSupport || !tabCalendar) return;
 
   comp.style.display = "none";
   tool.style.display = "none";
   lib.style.display = "none";
   crisis.style.display = "none";
   stories.style.display = "none";
-  community.style.display = "none";
-  cal.style.display = "none";   
-     calm.style.display = "none";
-     storieswall.style.display = "none";
+  support.style.display = "none";
+  cal.style.display = "none";
 
   tabComp.classList.remove("nav-btn-active");
   tabTool.classList.remove("nav-btn-active");
   tabLib.classList.remove("nav-btn-active");
   tabCrisis.classList.remove("nav-btn-active");
   tabStories.classList.remove("nav-btn-active");
-  tabCommunity.classList.remove("nav-btn-active");
+  tabSupport.classList.remove("nav-btn-active");
      tabCalendar.classList.remove("nav-btn-active");
-   tabCalm.classList.remove("nav-btn-active");
-     tabStoriesWall.classList.remove("nav-btn-active");
 
   if(section === "toolkit"){
     tool.style.display = "block";
@@ -2616,22 +2642,52 @@ if(!comp || !tool || !lib || !crisis || !stories || !community || !calm || !stor
   cal.style.display = "block";
    cal.classList.add("fade-section");
   tabCalendar.classList.add("nav-btn-active");
-  } else if(section === "community"){
-    community.style.display = "block";
-  community.classList.add("fade-section");
-    tabCommunity.classList.add("nav-btn-active");
-   } else if(section === "calm"){
-  calm.style.display = "block";
-    calm.classList.add("fade-section");
-  tabCalm.classList.add("nav-btn-active"); 
-   } else if(section === "storieswall"){
-  storieswall.style.display = "block";
-   storieswall.classList.add("fade-section"); 
-  tabStoriesWall.classList.add("nav-btn-active"); 
+  } else if(section === "support"){
+    support.style.display = "block";
+    support.classList.add("fade-section");
+    tabSupport.classList.add("nav-btn-active");
+    showSupportTab("community");
   } else {
     comp.style.display = "block";
    comp.classList.add("fade-section");
     tabComp.classList.add("nav-btn-active");
+  }
+}
+
+// The Support & Comfort tab bundles Community Corner, Calm Corner, and the Stories Wall
+// together with their own small pill sub-navigation, so the main nav doesn't need three
+// separate top-level tabs for closely related content.
+function showSupportTab(tab){
+  const community = document.getElementById("communitySection");
+  const calm = document.getElementById("calmSection");
+  const storieswall = document.getElementById("storieswallSection");
+
+  const subCommunity = document.getElementById("subTabCommunity");
+  const subCalm = document.getElementById("subTabCalm");
+  const subStoriesWall = document.getElementById("subTabStoriesWall");
+
+  if(!community || !calm || !storieswall || !subCommunity || !subCalm || !subStoriesWall) return;
+
+  community.style.display = "none";
+  calm.style.display = "none";
+  storieswall.style.display = "none";
+
+  subCommunity.classList.remove("sub-nav-btn-active");
+  subCalm.classList.remove("sub-nav-btn-active");
+  subStoriesWall.classList.remove("sub-nav-btn-active");
+
+  if(tab === "calm"){
+    calm.style.display = "block";
+    calm.classList.add("fade-section");
+    subCalm.classList.add("sub-nav-btn-active");
+  } else if(tab === "storieswall"){
+    storieswall.style.display = "block";
+    storieswall.classList.add("fade-section");
+    subStoriesWall.classList.add("sub-nav-btn-active");
+  } else {
+    community.style.display = "block";
+    community.classList.add("fade-section");
+    subCommunity.classList.add("sub-nav-btn-active");
   }
 }
 
@@ -2807,6 +2863,73 @@ if(!comp || !tool || !lib || !crisis || !stories || !community || !calm || !stor
     const DARK_MODE_KEY = "forgetMeNot_darkMode";
     const STORY_KEY = "forgetMeNot_storyDraft";
     const MEMORY_JAR_KEY = "forgetMeNot_memoryJar";
+    const MEMORY_JAR_DRAFT_KEY = "forgetMeNot_memoryJarDraft";
+    const CALENDAR_STORAGE_KEY = "forgetMeNot_calendar";
+
+    // Every localStorage key this app uses, in one place, so backup/reset always stays in sync
+    // even as new sections get added.
+    const APP_STORAGE_KEYS = [
+      JOURNAL_KEY,
+      DARK_MODE_KEY,
+      STORY_KEY,
+      MEMORY_JAR_KEY,
+      MEMORY_JAR_DRAFT_KEY,
+      CALENDAR_STORAGE_KEY,
+      "forgetMeNot_dailyCheckin",
+      "forgetMeNot_moodToday",
+      "forgetMeNot_moodHistory"
+    ];
+
+    function downloadAllData(){
+      const backup = {};
+
+      APP_STORAGE_KEYS.forEach(key => {
+        const value = localStorage.getItem(key);
+        if(value !== null){
+          backup[key] = value;
+        }
+      });
+
+      if(Object.keys(backup).length === 0){
+        alert("There's no saved data yet to back up.");
+        return;
+      }
+
+      const payload = {
+        app: "Forget Me Not Dementia Digital Companion",
+        exportedAt: new Date().toISOString(),
+        data: backup
+      };
+
+      const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+
+      a.href = url;
+      a.download = "forget-me-not-backup.json";
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+    }
+
+    function clearAllData(){
+      const firstConfirm = confirm(
+        "This will permanently delete everything saved on this device: journal entries, " +
+        "memory jar, mood history, story draft, and calendar reminders. This cannot be undone.\n\n" +
+        "It's a good idea to use 'Download All My Data' first if you want to keep a copy.\n\n" +
+        "Do you want to continue?"
+      );
+      if(!firstConfirm) return;
+
+      const secondConfirm = confirm(
+        "Are you completely sure? Everything will be cleared from this device and cannot be recovered."
+      );
+      if(!secondConfirm) return;
+
+      APP_STORAGE_KEYS.forEach(key => localStorage.removeItem(key));
+      location.reload();
+    }
 
     function getTodayKey(){
       const d = new Date();
@@ -2830,6 +2953,34 @@ if(!comp || !tool || !lib || !crisis || !stories || !community || !calm || !stor
       } catch{
         return {};
       }
+    }
+
+    // The guided journal has several fields (moment, difficult, good, need, other).
+    // Each day's entry is stored as an object with those fields so nothing gets lost.
+    function getGuidedJournalFields(){
+      return {
+        moment: document.getElementById("journalMoment"),
+        difficult: document.getElementById("journalDifficult"),
+        good: document.getElementById("journalGood"),
+        need: document.getElementById("journalNeed"),
+        other: document.getElementById("journalOther")
+      };
+    }
+
+    function entryHasContent(entry){
+      if(!entry) return false;
+      return Object.values(entry).some(v => (v || "").trim() !== "");
+    }
+
+    function formatEntryForDisplay(entry){
+      if(!entryHasContent(entry)) return "(No notes saved for this day.)";
+      const parts = [];
+      if((entry.moment || "").trim()) parts.push("A moment that mattered:\n" + entry.moment.trim());
+      if((entry.difficult || "").trim()) parts.push("Something that felt difficult:\n" + entry.difficult.trim());
+      if((entry.good || "").trim()) parts.push("Something small but good:\n" + entry.good.trim());
+      if((entry.need || "").trim()) parts.push("What I needed:\n" + entry.need.trim());
+      if((entry.other || "").trim()) parts.push("Anything else:\n" + entry.other.trim());
+      return parts.join("\n\n");
     }
 
     function populatePastDates(data){
@@ -2857,20 +3008,28 @@ if(!comp || !tool || !lib || !crisis || !stories || !community || !calm || !stor
     }
 
     function saveTodayNotes(){
-      const textarea = document.getElementById("todayNotes");
-      if(!textarea) return;
+      const fields = getGuidedJournalFields();
+      // If the guided journal fields aren't on the page yet (e.g. still loading), skip quietly.
+      if(!fields.moment && !fields.difficult && !fields.good && !fields.need && !fields.other) return;
 
-      const notes = textarea.value;
+      const entry = {
+        moment: fields.moment ? fields.moment.value : "",
+        difficult: fields.difficult ? fields.difficult.value : "",
+        good: fields.good ? fields.good.value : "",
+        need: fields.need ? fields.need.value : "",
+        other: fields.other ? fields.other.value : ""
+      };
+
       const data = getJournalData();
       const todayKey = getTodayKey();
 
-      if(notes && notes.trim() !== ""){
-        data[todayKey] = notes;
+      if(entryHasContent(entry)){
+        data[todayKey] = entry;
       } else {
         delete data[todayKey];
       }
 
-      localStorage.setItem(JOURNAL_KEY, JSON.stringify(data));
+      safeSetItem(JOURNAL_KEY, JSON.stringify(data));
       populatePastDates(data);
     }
 
@@ -2887,20 +3046,20 @@ if(!comp || !tool || !lib || !crisis || !stories || !community || !calm || !stor
         return;
       }
 
-      display.textContent = data[key] || "(No notes saved for this day.)";
+      display.textContent = formatEntryForDisplay(data[key]);
     }
 
     function clearTodayNotes(){
       if(!confirm("Are you sure you want to clear today’s notes? This won't delete previous days.")) return;
 
-      const textarea = document.getElementById("todayNotes");
+      const fields = getGuidedJournalFields();
+      Object.values(fields).forEach(el => { if(el) el.value = ""; });
+
       const data = getJournalData();
       const todayKey = getTodayKey();
-
-      if(textarea) textarea.value = "";
       delete data[todayKey];
 
-      localStorage.setItem(JOURNAL_KEY, JSON.stringify(data));
+      safeSetItem(JOURNAL_KEY, JSON.stringify(data));
       populatePastDates(data);
     }
 
@@ -2912,9 +3071,15 @@ if(!comp || !tool || !lib || !crisis || !stories || !community || !calm || !stor
 
       const data = getJournalData();
       const todayKey = getTodayKey();
-      const textarea = document.getElementById("todayNotes");
+      const todayEntry = data[todayKey] || {};
+      const fields = getGuidedJournalFields();
 
-      if(textarea) textarea.value = data[todayKey] || "";
+      if(fields.moment) fields.moment.value = todayEntry.moment || "";
+      if(fields.difficult) fields.difficult.value = todayEntry.difficult || "";
+      if(fields.good) fields.good.value = todayEntry.good || "";
+      if(fields.need) fields.need.value = todayEntry.need || "";
+      if(fields.other) fields.other.value = todayEntry.other || "";
+
       populatePastDates(data);
     }
 function downloadJournal(){
@@ -2936,7 +3101,7 @@ function downloadJournal(){
   keys.forEach(key => {
     lines.push(formatDateKey(key));
     lines.push("----------------------------------------");
-    lines.push(data[key]);
+    lines.push(formatEntryForDisplay(data[key]));
     lines.push("");
   });
 
@@ -2975,9 +3140,24 @@ function saveStoryDraft(){
     return;
   }
 
-  localStorage.setItem(STORY_KEY, text);
+  safeSetItem(STORY_KEY, text);
   display.textContent = text;
   alert("Story draft saved on this device.");
+}
+
+// Silently keeps the story draft saved as the person types, so navigating away without
+// clicking "Save Story Draft" doesn't lose what they wrote.
+function autosaveStoryDraft(){
+  const storyText = document.getElementById("storyText");
+  const display = document.getElementById("savedStoryDisplay");
+  if(!storyText) return;
+
+  const text = storyText.value;
+  safeSetItem(STORY_KEY, text);
+
+  if(display){
+    display.textContent = text.trim() ? text : "No story draft saved yet.";
+  }
 }
 
 function emailStory(){
@@ -2992,7 +3172,7 @@ function emailStory(){
     return;
   }
 
-  localStorage.setItem(STORY_KEY, text);
+  safeSetItem(STORY_KEY, text);
 
   const subject = encodeURIComponent("Forget Me Not Companion - Shared Story");
   const body = encodeURIComponent(
@@ -3028,6 +3208,36 @@ function pickDaily(items){
   const today = new Date();
   const dayNumber = Math.floor(today.getTime() / 86400000);
   return items[dayNumber % items.length];
+}
+
+// Anywhere a person's own typed text (memory jar entries, reminder titles/notes, etc.)
+// gets inserted with innerHTML, it needs to go through this first. Otherwise something
+// as ordinary as "if BP < 120, give tablet" can get swallowed as if it were an HTML tag.
+function escapeHtml(text){
+  const div = document.createElement("div");
+  div.textContent = text == null ? "" : String(text);
+  return div.innerHTML;
+}
+
+// Wraps every localStorage save so that if the browser's storage is full (or otherwise
+// unavailable), the person gets one gentle heads-up instead of their entry silently
+// failing to save. Only warns once per page load so it doesn't nag on every autosave tick.
+let storageWarningShown = false;
+function safeSetItem(key, value){
+  try{
+    localStorage.setItem(key, value);
+    return true;
+  } catch(err){
+    if(!storageWarningShown){
+      storageWarningShown = true;
+      alert(
+        "This couldn't be saved because your browser's storage is full.\n\n" +
+        "Try downloading a backup from the Companion tab (Backup & Reset), then clearing " +
+        "some older entries to free up space."
+      );
+    }
+    return false;
+  }
 }
 
 function setText(id, text){
@@ -3136,15 +3346,16 @@ function setText(id, text){
   }
 }
 
-function saveDailyCheckin(){
+// Silently persists the check-in box as the person types, without touching the status
+// message underneath it (that's reserved for explicit Save/Clear button feedback).
+function autosaveDailyCheckin(){
   const box = document.getElementById("dailyCheckinResponse");
-
   if(!box) return;
+  safeSetItem("forgetMeNot_dailyCheckin", box.value);
+}
 
-  localStorage.setItem(
-    "forgetMeNot_dailyCheckin",
-    box.value
-  );
+function saveDailyCheckin(){
+  autosaveDailyCheckin();
 
   const savedText = document.getElementById("dailyCheckinSaved");
 
@@ -3267,6 +3478,12 @@ function loadRotatingContent(){
 }
     const CALENDAR_KEY = "forgetMeNot_calendar";
     let calendarViewDate = new Date();
+    let currentSelectedCalendarDate = "";
+    let editingReminderId = null;
+
+function makeId(){
+  return Date.now() + "-" + Math.random().toString(36).slice(2, 8);
+}
 
 function getCalendarReminders(){
   const raw = localStorage.getItem(CALENDAR_KEY);
@@ -3274,10 +3491,32 @@ function getCalendarReminders(){
   if(!raw) return [];
 
   try{
-    return JSON.parse(raw) || [];
+    let reminders = JSON.parse(raw) || [];
+    // Older saved reminders may not have an id yet (from before this fix). Give them one now
+    // so deleting works reliably even when the list is sorted or split into Upcoming/Past.
+    let needsMigration = false;
+    reminders = reminders.map(r => {
+      if(!r.id){
+        needsMigration = true;
+        return { ...r, id: makeId() };
+      }
+      return r;
+    });
+    if(needsMigration){
+      safeSetItem(CALENDAR_KEY, JSON.stringify(reminders));
+    }
+    return reminders;
   } catch{
     return [];
   }
+}
+
+function sortReminders(reminders){
+  return [...reminders].sort((a, b) => {
+    const aKey = (a.date || "9999-99-99") + " " + (a.time || "00:00");
+    const bKey = (b.date || "9999-99-99") + " " + (b.time || "00:00");
+    return aKey.localeCompare(bKey);
+  });
 }
 
 function saveCalendarReminder(){
@@ -3294,29 +3533,102 @@ function saveCalendarReminder(){
     return;
   }
 
-  const reminders = getCalendarReminders();
+  if(date.value.trim() === ""){
+    alert("Please add a date so this reminder can show up in the right place on the calendar.");
+    return;
+  }
 
-  reminders.push({
-    title: title.value,
-    date: date.value,
-    time: time.value,
-    notes: notes.value
-  });
+  let reminders = getCalendarReminders();
 
-  localStorage.setItem(
+  if(editingReminderId){
+    // Update the existing reminder in place rather than adding a new one.
+    reminders = reminders.map(r => r.id === editingReminderId ? {
+      ...r,
+      title: title.value,
+      date: date.value,
+      time: time.value,
+      notes: notes.value
+    } : r);
+  } else {
+    reminders.push({
+      id: makeId(),
+      title: title.value,
+      date: date.value,
+      time: time.value,
+      notes: notes.value
+    });
+  }
+
+  safeSetItem(
     CALENDAR_KEY,
     JSON.stringify(reminders)
   );
 
-  title.value = "";
-  date.value = "";
-  time.value = "";
-  notes.value = "";
+  resetCalendarForm();
 
   displayCalendarReminders();
   buildCalendarGrid();
+
+  if(currentSelectedCalendarDate){
+    showCalendarDay(currentSelectedCalendarDate);
+  }
 }
-    
+
+function resetCalendarForm(){
+  const title = document.getElementById("calendarTitle");
+  const date = document.getElementById("calendarDate");
+  const time = document.getElementById("calendarTime");
+  const notes = document.getElementById("calendarNotes");
+
+  if(title) title.value = "";
+  if(date) date.value = "";
+  if(time) time.value = "";
+  if(notes) notes.value = "";
+
+  editingReminderId = null;
+
+  const formTitle = document.getElementById("calendarFormTitle");
+  const saveBtn = document.getElementById("calendarSaveBtn");
+  const cancelBtn = document.getElementById("calendarCancelEditBtn");
+
+  if(formTitle) formTitle.textContent = "Add a reminder";
+  if(saveBtn) saveBtn.textContent = "💙 Save Reminder";
+  if(cancelBtn) cancelBtn.style.display = "none";
+}
+
+function editCalendarReminder(id){
+  const reminder = getCalendarReminders().find(r => r.id === id);
+  if(!reminder) return;
+
+  const title = document.getElementById("calendarTitle");
+  const date = document.getElementById("calendarDate");
+  const time = document.getElementById("calendarTime");
+  const notes = document.getElementById("calendarNotes");
+  const formTitle = document.getElementById("calendarFormTitle");
+  const saveBtn = document.getElementById("calendarSaveBtn");
+  const cancelBtn = document.getElementById("calendarCancelEditBtn");
+
+  if(!title || !date || !time || !notes) return;
+
+  title.value = reminder.title || "";
+  date.value = reminder.date || "";
+  time.value = reminder.time || "";
+  notes.value = reminder.notes || "";
+
+  editingReminderId = id;
+
+  if(formTitle) formTitle.textContent = "Edit reminder";
+  if(saveBtn) saveBtn.textContent = "💙 Update Reminder";
+  if(cancelBtn) cancelBtn.style.display = "inline-block";
+
+  title.scrollIntoView({ behavior: "smooth", block: "center" });
+  title.focus();
+}
+
+function cancelEditReminder(){
+  resetCalendarForm();
+}
+
 function buildCalendarGrid(){
 
   const grid = document.getElementById("calendarGrid");
@@ -3383,22 +3695,26 @@ function buildCalendarGrid(){
   const display = document.getElementById("selectedCalendarDay");
   if(!display) return;
 
-  const reminders = getCalendarReminders().filter(r => r.date === dateString);
+  currentSelectedCalendarDate = dateString;
 
-  if(reminders.length === 0){
+  const dayReminders = sortReminders(getCalendarReminders().filter(r => r.date === dateString));
+
+  if(dayReminders.length === 0){
     display.innerHTML = "No reminders saved for this day.";
     return;
   }
 
-  display.innerHTML = reminders.map(reminder => `
+  display.innerHTML = dayReminders.map(reminder => `
     <div style="margin-bottom:12px;">
-      <strong>${reminder.title}</strong><br>
-      ⏰ ${reminder.time || "No time"}<br>
-      ${reminder.notes || ""}
+      <strong>${escapeHtml(reminder.title)}</strong><br>
+      ⏰ ${escapeHtml(reminder.time) || "No time"}<br>
+      ${escapeHtml(reminder.notes).replace(/\n/g, "<br>")}
       <br><br>
 
-<button class="journal-clear-btn"
-onclick="deleteCalendarReminder('${reminder.title}','${reminder.date}','${reminder.time}')">
+<button class="journal-clear-btn" onclick="editCalendarReminder('${reminder.id}')">
+  Edit
+</button>
+<button class="journal-clear-btn" onclick="deleteCalendarReminder('${reminder.id}')">
   Delete
 </button>
     </div>
@@ -3408,6 +3724,28 @@ onclick="deleteCalendarReminder('${reminder.title}','${reminder.date}','${remind
   calendarViewDate.setMonth(calendarViewDate.getMonth() + direction);
   buildCalendarGrid();
 }   
+function renderReminderCard(reminder){
+  return `
+    <div style="margin-bottom:14px; padding-bottom:10px; border-bottom:1px solid #d7e7ef;">
+
+      <strong>${escapeHtml(reminder.title)}</strong><br>
+
+      📅 ${escapeHtml(reminder.date) || "No date"}<br>
+
+      ⏰ ${escapeHtml(reminder.time) || "No time"}<br><br>
+
+      ${escapeHtml(reminder.notes).replace(/\n/g, "<br>")}
+      <br><br>
+<button class="journal-clear-btn" onclick="editCalendarReminder('${reminder.id}')">
+  Edit
+</button>
+<button class="journal-clear-btn" onclick="deleteCalendarReminder('${reminder.id}')">
+  Delete
+</button>
+    </div>
+  `;
+}
+
 function displayCalendarReminders(){
 
   const list = document.getElementById("calendarList");
@@ -3421,36 +3759,47 @@ function displayCalendarReminders(){
     return;
   }
 
-  list.innerHTML = reminders.map((reminder, index) => `
-    <div style="margin-bottom:14px; padding-bottom:10px; border-bottom:1px solid #d7e7ef;">
+  const todayKey = getTodayKey();
+  const sorted = sortReminders(reminders);
 
-      <strong>${reminder.title}</strong><br>
+  const upcoming = sorted.filter(r => (r.date || "9999-99-99") >= todayKey);
+  const past = sorted.filter(r => (r.date || "9999-99-99") < todayKey).reverse();
 
-      📅 ${reminder.date || "No date"}<br>
+  let html = `<div class="journal-subheading" style="margin-top:0;">Upcoming</div>`;
+  html += upcoming.length
+    ? upcoming.map(renderReminderCard).join("")
+    : `<p class="library-note">No upcoming reminders.</p>`;
 
-      ⏰ ${reminder.time || "No time"}<br><br>
+  if(past.length > 0){
+    html += `<div class="journal-subheading">Past</div>`;
+    html += past.map(renderReminderCard).join("");
+  }
 
-      ${reminder.notes || ""}
-      <br><br>
-<button class="journal-clear-btn" onclick="deleteCalendarReminder(index)">
-  Delete
-</button>
-function deleteCalendarReminder(index){
+  list.innerHTML = html;
+}
+
+function deleteCalendarReminder(id){
   let reminders = getCalendarReminders();
 
-  reminders.splice(index, 1);
+  reminders = reminders.filter(r => r.id !== id);
 
-  localStorage.setItem(
+  safeSetItem(
     CALENDAR_KEY,
     JSON.stringify(reminders)
   );
 
+  // If the reminder being deleted is the one currently open in the edit form,
+  // reset the form so it doesn't stay pointed at a reminder that no longer exists.
+  if(editingReminderId === id){
+    resetCalendarForm();
+  }
+
   displayCalendarReminders();
   buildCalendarGrid();
-}
 
-    </div>
-  `).join("");
+  if(currentSelectedCalendarDate){
+    showCalendarDay(currentSelectedCalendarDate);
+  }
 }
     function getMoodHistory(){
   const raw = localStorage.getItem("forgetMeNot_moodHistory");
@@ -3458,7 +3807,21 @@ function deleteCalendarReminder(index){
   if(!raw) return [];
 
   try{
-    return JSON.parse(raw) || [];
+    let moods = JSON.parse(raw) || [];
+    // Older saved moods may not have an id yet (from before this fix). Give them one now
+    // so a mistaken tap can be corrected.
+    let needsMigration = false;
+    moods = moods.map(m => {
+      if(!m.id){
+        needsMigration = true;
+        return { ...m, id: makeId() };
+      }
+      return m;
+    });
+    if(needsMigration){
+      safeSetItem("forgetMeNot_moodHistory", JSON.stringify(moods));
+    }
+    return moods;
   } catch{
     return [];
   }
@@ -3468,20 +3831,27 @@ function saveMoodHistory(mood){
   let moods = getMoodHistory();
 
   moods.unshift({
+    id: makeId(),
     mood: mood,
     date: new Date().toLocaleDateString()
   });
 
   moods = moods.slice(0, 7);
 
-  localStorage.setItem(
+  safeSetItem(
     "forgetMeNot_moodHistory",
     JSON.stringify(moods)
   );
 
   displayMoodHistory();
-  displayCalendarReminders();
-  buildCalendarGrid();
+}
+
+function deleteMoodEntry(id){
+  let moods = getMoodHistory();
+  moods = moods.filter(m => m.id !== id);
+
+  safeSetItem("forgetMeNot_moodHistory", JSON.stringify(moods));
+  displayMoodHistory();
 }
 
 function displayMoodHistory(){
@@ -3496,15 +3866,32 @@ function displayMoodHistory(){
     return;
   }
 
-  display.innerHTML = moods.map(item =>
-    "• " + item.mood + " <small>(" + item.date + ")</small>"
-  ).join("<br>");
+  display.innerHTML = moods.map(item => `
+    <div style="margin-bottom:6px;">
+      • ${escapeHtml(item.mood)} <small>(${escapeHtml(item.date)})</small>
+      <button class="journal-clear-btn" style="padding:2px 10px; font-size:.75rem; margin-left:6px; margin-bottom:0;" onclick="deleteMoodEntry('${item.id}')">Remove</button>
+    </div>
+  `).join("");
 }
    function getMemoryJar(){
   const raw = localStorage.getItem(MEMORY_JAR_KEY);
   if(!raw) return [];
   try{
-    return JSON.parse(raw) || [];
+    let memories = JSON.parse(raw) || [];
+    // Older saved memories may not have an id yet (from before this fix). Give them one now
+    // so individual entries can be found and deleted reliably.
+    let needsMigration = false;
+    memories = memories.map(m => {
+      if(!m.id){
+        needsMigration = true;
+        return { ...m, id: makeId() };
+      }
+      return m;
+    });
+    if(needsMigration){
+      safeSetItem(MEMORY_JAR_KEY, JSON.stringify(memories));
+    }
+    return memories;
   } catch{
     return [];
   }
@@ -3524,13 +3911,31 @@ function saveMemoryJar(){
 
   const memories = getMemoryJar();
   memories.push({
+    id: makeId(),
     text: memory,
     date: new Date().toLocaleDateString()
   });
 
-  localStorage.setItem(MEMORY_JAR_KEY, JSON.stringify(memories));
+  safeSetItem(MEMORY_JAR_KEY, JSON.stringify(memories));
   input.value = "";
+  localStorage.removeItem(MEMORY_JAR_DRAFT_KEY);
   display.textContent = "Memory saved gently into your jar 🌼";
+}
+
+// Silently keeps whatever's typed in the Memory Jar box saved as a draft, so navigating
+// away before clicking "Save To Memory Jar" doesn't lose it. The draft is separate from
+// saved entries and is cleared once the memory is actually committed to the jar.
+function autosaveMemoryDraft(){
+  const input = document.getElementById("memoryJarInput");
+  if(!input) return;
+  safeSetItem(MEMORY_JAR_DRAFT_KEY, input.value);
+}
+
+function loadMemoryDraft(){
+  const input = document.getElementById("memoryJarInput");
+  if(!input) return;
+  const saved = localStorage.getItem(MEMORY_JAR_DRAFT_KEY);
+  if(saved) input.value = saved;
 }
 
 function openMemoryJar(){
@@ -3547,7 +3952,45 @@ function openMemoryJar(){
   const index = Math.floor(Math.random() * memories.length);
   const memory = memories[index];
 
-  display.innerHTML = "🌼 From your Memory Jar:<br><br>" + memory.text + "<br><br><small>Saved: " + memory.date + "</small>";
+  display.innerHTML =
+    "🌼 From your Memory Jar:<br><br>" +
+    escapeHtml(memory.text).replace(/\n/g, "<br>") +
+    "<br><br><small>Saved: " + escapeHtml(memory.date) + "</small>";
+}
+
+function viewAllMemories(){
+  const display = document.getElementById("memoryJarDisplay");
+  if(!display) return;
+
+  const memories = getMemoryJar();
+
+  if(memories.length === 0){
+    display.textContent = "Your Memory Jar is empty for now. Add a small memory when you're ready 🌿";
+    return;
+  }
+
+  // Most recently saved memory first.
+  const ordered = [...memories].reverse();
+
+  display.innerHTML = ordered.map(memory => `
+    <div style="margin-bottom:12px; padding-bottom:10px; border-bottom:1px solid #e4d0b6;">
+      ${escapeHtml(memory.text).replace(/\n/g, "<br>")}
+      <br><br>
+      <small>Saved: ${escapeHtml(memory.date)}</small>
+      <br><br>
+      <button class="journal-clear-btn" onclick="deleteMemory('${memory.id}')">Delete</button>
+    </div>
+  `).join("");
+}
+
+function deleteMemory(id){
+  if(!confirm("Delete this memory? This cannot be undone.")) return;
+
+  let memories = getMemoryJar();
+  memories = memories.filter(m => m.id !== id);
+
+  safeSetItem(MEMORY_JAR_KEY, JSON.stringify(memories));
+  viewAllMemories();
 } 
     function showHardDaySupport(){
   const box = document.getElementById("hardDaySupportBox");
@@ -3568,7 +4011,7 @@ function openMemoryJar(){
       moodButtons.forEach(btn => btn.classList.remove("mood-btn-active"));
       button.classList.add("mood-btn-active");
 
-      localStorage.setItem("forgetMeNot_moodToday", button.textContent.trim());
+      safeSetItem("forgetMeNot_moodToday", button.textContent.trim());
       saveMoodHistory(button.textContent.trim());
     });
   });
@@ -3584,7 +4027,7 @@ function openMemoryJar(){
 }
 function toggleDarkMode(){
   const isCurrentlyDark = document.body.classList.contains("dark-mode");
-  localStorage.setItem(DARK_MODE_KEY, isCurrentlyDark ? "off" : "on");
+  safeSetItem(DARK_MODE_KEY, isCurrentlyDark ? "off" : "on");
   applyDarkModeSetting();
   loadRotatingContent();
   loadToolboxAffirmation();
@@ -3592,6 +4035,9 @@ function toggleDarkMode(){
   displayMoodHistory();
 }
     setInterval(saveTodayNotes, 2000);
+    setInterval(autosaveDailyCheckin, 2000);
+    setInterval(autosaveMemoryDraft, 2000);
+    setInterval(autosaveStoryDraft, 2000);
 
     window.addEventListener("load", () => {
       showDailyCarerTip();
@@ -3608,6 +4054,10 @@ function toggleDarkMode(){
 setInterval(updateLiveTimeDate, 30000);
 setupMoodCheckin();
       loadStoryDraft();
+      loadMemoryDraft();
+      displayCalendarReminders();
+      buildCalendarGrid();
+      displayMoodHistory();
 
 setTimeout(() => {
   const splash = document.getElementById("splashScreen");
@@ -3615,7 +4065,6 @@ setTimeout(() => {
     splash.classList.add("splash-hidden");
   }
 }, 1800);
-      loadStoryDraft();
       showSection("companion");
     });
   </script>
