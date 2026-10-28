@@ -2,194 +2,28 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <title>The Forget Me Not Dementia Digital Companion</title>
+  <title>Forget Me Not · Dementia Community Companion</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
   <style>
-    @import url('https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&display=swap');
     body{
-      font-family:'Lexend', sans-serif;
-  background:
-  radial-gradient(
-    circle at top left,
-    rgba(216,235,247,0.85),
-    transparent 40%
-  ),
-
-  radial-gradient(
-    circle at bottom right,
-    rgba(191,220,237,0.55),
-    transparent 45%
-  ),
-
-  linear-gradient(
-    180deg,
-    #edf6fb 0%,
-    #dfeff7 100%
-  );
+      font-family: Arial, sans-serif;
+      background:#e9f5ff;
       margin:0;
       padding:0;
       display:flex;
       justify-content:center;
       align-items:flex-start;
       min-height:100vh;
-     transition:
-  background .6s ease,
-  color .3s ease; 
     }
- body.dark-mode{
-background:
-  radial-gradient(
-    circle at top left,
-    rgba(79,143,184,0.18),
-    transparent 35%
-  ),
-
-  radial-gradient(
-    circle at bottom right,
-    rgba(111,168,207,0.14),
-    transparent 40%
-  ),
-
-  linear-gradient(
-    180deg,
-    #10232f 0%,
-    #162f3d 100%
-  );
-  color:#edf6fb;
-}
-
-body.dark-mode .app{
-  background:#182f3d;
-  border-color:#5f8fb5;
-  box-shadow:0 4px 18px rgba(0,0,0,.35);
-}
-
-body.dark-mode .fm-header{
-  background:#203f52;
-  border-color:#5f8fb5;
-}
-
-body.dark-mode .fm-header-title,
-body.dark-mode label,
-body.dark-mode .toolkit-section-title,
-body.dark-mode .library-section-title,
-body.dark-mode .journal-heading,
-body.dark-mode .journal-subheading{
-  color:#edf6fb;
-}
-
-body.dark-mode .fm-header-subtitle,
-body.dark-mode .note,
-body.dark-mode .footer-note,
-body.dark-mode .toolkit-intro,
-body.dark-mode .library-intro,
-body.dark-mode .toolkit-note,
-body.dark-mode .library-note,
-body.dark-mode .soft-support-text{
-  color:#c8dbe5;
-}
-
-body.dark-mode .nav-btn{
-  background:linear-gradient(135deg, #223f50, #2f5268);
-  color:#edf6fb;
-  border-color:#5f8fb5;
-}
-    .nav-btn:hover{
-  transform:translateY(-1px);
-  background:linear-gradient(135deg, #d8ebf7, #c2ddec);
-  box-shadow:0 8px 18px rgba(41,81,102,0.12);
-}
-
-body.dark-mode .nav-btn-active{
-  background:linear-gradient(135deg, #6ea8ff, #4f8fb8);
-  color:#10232f;
-  border-color:#6ea8ff;
-}
-
-body.dark-mode .prompt-box,
-body.dark-mode details,
-body.dark-mode .journal-past-display,
-body.dark-mode .story-prompt{
-  background:#223f50;
-  border-color:#5f8fb5;
-  color:#edf6fb;
-}
-
-body.dark-mode details p,
-body.dark-mode details ul,
-body.dark-mode details li{
-  color:#dbeaf0;
-}
-
-body.dark-mode summary{
-  color:#edf6fb;
-}
-
-body.dark-mode .journal-box{
-  background:#2c3b42;
-  border-color:#8ca0a9;
-  color:#edf6fb;
-}
-
-body.dark-mode .carer-tip-box{
-  background:#1f3f35;
-  border-color:#6aa487;
-  color:#e8fff4;
-}
-
-body.dark-mode .carer-quote-box{
-  background:#352947;
-  border-color:#8e77ad;
-  color:#f4ecff;
-}
-
-body.dark-mode textarea,
-body.dark-mode select,
-body.dark-mode .guided-journal-textarea{
-  width:100%;
-  min-height:95px;
-
-  padding:14px 16px;
-
-  border-radius:18px;
-  border:1px solid #c7ddeb;
-
-  background:rgba(255,255,255,0.88);
-
-  font-family:'Lexend', sans-serif;
-  font-size:.95rem;
-  line-height:1.7;
-  color:#295166;
-
-  box-sizing:border-box;
-
-  box-shadow:
-    0 4px 10px rgba(41,81,102,0.05);
-
-  transition:all .22s ease;
-
-  margin-top:8px;
-  resize:vertical;
-}
-
-body.dark-mode textarea::placeholder{
-  color:#aac1cc;
-}
-
-body.dark-mode .journal-clear-btn,
-body.dark-mode .btn-soft{
-  background:#33586d;
-  color:#edf6fb;
-}
 
     .app{
       background:#fff;
       margin:32px 12px;
-    padding:32px 28px;
+      padding:24px 20px;
       max-width:800px;
       width:100%;
-    border-radius:28px;
+      border-radius:16px;
       box-shadow:0 4px 18px rgba(0,0,0,.08);
       border:3px solid #a5c8ff;
       box-sizing:border-box;
@@ -241,54 +75,6 @@ body.dark-mode .btn-soft{
       background:#0c6c8b;
       color:#fff;
       border-color:#0c6c8b;
-    }
-
-    .sub-nav-tabs{
-      display:flex;
-      gap:8px;
-      margin:4px 0 18px 0;
-      flex-wrap:wrap;
-    }
-
-    .sub-nav-btn{
-      flex:1;
-      min-width:120px;
-      padding:7px 10px;
-      border-radius:999px;
-      border:1px solid #c3d7e8;
-      background:#ffffff;
-      color:#295166;
-      font-size:.85rem;
-      font-weight:600;
-      cursor:pointer;
-      text-align:center;
-    }
-
-    .sub-nav-btn-active{
-      background:#e3f0ff;
-      color:#0c4e78;
-      border-color:#6ea8ff;
-    }
-
-    body.dark-mode .sub-nav-btn{
-      background:#182f3d;
-      color:#edf6fb;
-      border-color:#5f8fb5;
-    }
-
-    body.dark-mode .sub-nav-btn-active{
-      background:#223f50;
-      border-color:#6ea8ff;
-      color:#edf6fb;
-    }
-
-    @media (max-width:600px){
-      .sub-nav-tabs{
-        flex-direction:column;
-      }
-      .sub-nav-btn{
-        width:100%;
-      }
     }
 
     .note{
@@ -460,11 +246,6 @@ body.dark-mode .btn-soft{
       resize:vertical;
       box-sizing:border-box;
     }
-    .guided-journal-textarea:focus{
-  outline:none;
-  border-color:#6ea8ff;
-  box-shadow:0 0 0 4px rgba(110,168,255,.18);
-}
 
     .journal-clear-btn{
       margin-top:8px;
@@ -498,27 +279,6 @@ body.dark-mode .btn-soft{
       font-size:.9rem;
       box-sizing:border-box;
     }
-    .story-prompts-box{
-  margin-top:12px;
-}
-
-.story-soft-intro{
-  font-size:.92rem;
-  color:#5f6f77;
-  line-height:1.6;
-  margin-bottom:14px;
-}
-
-.story-prompt{
-  background:#f7fbfc;
-  border:1px solid #d7e7ef;
-  border-radius:12px;
-  padding:10px 12px;
-  margin-bottom:8px;
-  font-size:.9rem;
-  color:#36505d;
-  line-height:1.5;
-}
 
     .flower-small{
       width:22px;
@@ -548,6 +308,18 @@ body.dark-mode .btn-soft{
       font-size:.8rem;
       color:#7a8b94;
       margin-bottom:16px;
+    }
+
+    .toolkit-section-title,
+    .library-section-title{
+      font-size:1.1rem;
+      font-weight:bold;
+      margin:8px 0 10px 0;
+      color:#08354d;
+      display:flex;
+      align-items:center;
+      gap:6px;
+      flex-wrap:wrap;
     }
 
     details{
@@ -607,52 +379,10 @@ body.dark-mode .btn-soft{
       color:#2a4b5a;
     }
 
-    .splash-screen{
-  position:fixed;
-  inset:0;
-  background:#e9f5ff;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  z-index:9999;
-  transition:opacity 1s ease, visibility 1s ease;
-}
-
-.splash-content{
-  text-align:center;
-  color:#08354d;
-  padding:24px;
-}
-
-.splash-flower{
-  font-size:4rem;
-  margin-bottom:12px;
-}
-
-.splash-title{
-  font-size:1.4rem;
-  font-weight:bold;
-  margin-bottom:6px;
-}
-
-.splash-text{
-  font-size:.95rem;
-  color:#43778f;
-}
-
-.splash-hidden{
-  opacity:0;
-  visibility:hidden;
-} 
-
-.splash-forget-me-not span{
-  font-size:4.5rem;
-  color:#6ea8ff;
-  text-shadow:
-    0 0 0 #6ea8ff,
-    0 3px 8px rgba(0,0,0,.08);
-}
-
+    .life-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin:16px 0;}
+    .life-grid input,.life-grid textarea{display:block;width:100%;box-sizing:border-box;margin-top:6px;padding:10px;border:1px solid #c3d7e0;border-radius:8px;font:inherit;color:#123645;background:#fff;}
+    .life-grid textarea{min-height:85px;resize:vertical;}
+    .life-grid label{display:block;}
     @media (max-width:600px){
       body{
         align-items:stretch;
@@ -678,12 +408,15 @@ body.dark-mode .btn-soft{
       }
 
       .nav-tabs{
-        flex-direction:column;
+        display:grid;
+        grid-template-columns:1fr 1fr;
       }
 
       .nav-btn{
         width:100%;
-        margin-right:0;
+        min-width:0;
+        margin:0;
+        font-size:.85rem;
       }
 
       .corner-flower{
@@ -706,725 +439,102 @@ body.dark-mode .btn-soft{
         height:140px;
       }
     }
- .community-post{
-  background:rgba(237,246,251,0.88);
-  border:1px solid #d7e7ef;
-  border-radius:22px;
-  padding:20px;
-  margin-bottom:22px;
 
-  box-shadow:
-    0 6px 18px rgba(41,81,102,0.08),
-    0 2px 6px rgba(41,81,102,0.04);
-
-  backdrop-filter:blur(10px);
-
-  transition:all .25s ease;
-}
-.community-post-title{
-  font-size:1.05rem;
-  font-weight:600;
-  color:#295166;
-  margin-bottom:14px;
-  letter-spacing:.2px;
-}
-
-.community-post-text{
-  font-size:.95rem;
-  line-height:1.7;
-  color:#48616d;
-}
-
-body.dark-mode .community-post{
-  background:rgba(24,47,61,0.92);
-  border:1px solid #35576d;
-
-  box-shadow:
-    0 8px 20px rgba(0,0,0,0.28),
-    0 2px 6px rgba(0,0,0,0.18);
-}
-
-body.dark-mode .community-post-title{
-  color:#edf6fb;
-}
-
-body.dark-mode .community-post-text{
-  color:#d6e6ee;
-} 
-    .mood-checkin{
-  margin:16px 0;
-  padding:14px;
-  border-radius:14px;
-  background:#f7fbfc;
-  border:1px solid #d7e7ef;
-}
-
-.mood-title{
-  font-weight:700;
-  color:#295166;
-  margin-bottom:10px;
-}
-
-.mood-buttons{
-  display:flex;
-  flex-wrap:wrap;
-  gap:8px;
-}
-
-.mood-btn{
-  padding:8px 12px;
-  border-radius:999px;
-  border:1px solid #c9dce7;
-  background:#ffffff;
-  color:#295166;
-  cursor:pointer;
-  font-size:.9rem;
-}
-
-.mood-btn-active{
-  background:#6ea8ff;
-  color:#10232f;
-  border-color:#6ea8ff;
-}
-
-body.dark-mode .mood-checkin{
-  background:#223f50;
-  border-color:#5f8fb5;
-}
-
-body.dark-mode .mood-title{
-  color:#edf6fb;
-}
-
-body.dark-mode .mood-btn{
-  background:#10232f;
-  color:#edf6fb;
-  border-color:#6fa8cf;
-}
-
-body.dark-mode .mood-btn-active{
-  background:#6ea8ff;
-  color:#10232f;
-}
-   .daily-quote-box{
-  margin:16px 0;
-  padding:14px 16px;
-  border-radius:14px;
-  background:#f7fbfc;
-  border:1px solid #d7e7ef;
-}
-
-.daily-quote-heading{
-  font-weight:700;
-  color:#295166;
-  margin-bottom:8px;
-  font-size:.95rem;
-}
-
-.daily-quote-text{
-  color:#48616d;
-  font-size:.95rem;
-  line-height:1.6;
-  font-style:italic;
-}
-
-body.dark-mode .daily-quote-box{
-  background:#223f50;
-  border-color:#5f8fb5;
-}
-
-body.dark-mode .daily-quote-heading{
-  color:#edf6fb;
-}
-
-body.dark-mode .daily-quote-text{
-  color:#d6e6ee;
-} 
-    .memory-jar-section{
-  margin:18px 0;
-  padding:16px;
-  border-radius:16px;
-  background:#f7fbfc;
-  border:1px solid #d7e7ef;
-}
-
-.memory-jar-title{
-  font-weight:700;
-  color:#295166;
-  margin-bottom:10px;
-  font-size:1rem;
-}
-
-.memory-jar-display{
-  margin-top:12px;
-  padding:12px;
-  border-radius:12px;
-  background:#fffdf8;
-  border:1px solid #e4d0b6;
-  min-height:50px;
-  color:#48616d;
-  line-height:1.6;
-}
-
-body.dark-mode .memory-jar-section{
-  background:#223f50;
-  border-color:#5f8fb5;
-}
-
-body.dark-mode .memory-jar-title{
-  color:#edf6fb;
-}
-
-body.dark-mode .memory-jar-display{
-  background:#10232f;
-  border-color:#6fa8cf;
-  color:#d6e6ee;
-}
-    .hard-day-section{
-  margin:18px 0;
-  padding:16px;
-  border-radius:16px;
-  background:#fdf8fb;
-  border:1px solid #ead4de;
-}
-
-.hard-day-title{
-  font-weight:700;
-  color:#7a4862;
-  margin-bottom:8px;
-  font-size:1rem;
-}
-
-.hard-day-text{
-  color:#6a5a64;
-  margin-bottom:14px;
-  line-height:1.6;
-}
-
-.hard-day-support{
-  margin-top:14px;
-  padding:14px;
-  border-radius:14px;
-  background:#fffdf8;
-  border:1px solid #ecd7b7;
-}
-
-.hard-day-message{
-  font-weight:700;
-  color:#6a5161;
-  margin-bottom:12px;
-}
-
-.hard-day-breathing{
-  line-height:1.8;
-  margin-bottom:12px;
-  color:#48616d;
-}
-
-.hard-day-reminder{
-  color:#7a4862;
-  font-style:italic;
-}
-
-body.dark-mode .hard-day-section{
-  background:#3a2940;
-  border-color:#7a5c73;
-}
-
-body.dark-mode .hard-day-title{
-  color:#ffdce8;
-}
-
-body.dark-mode .hard-day-text{
-  color:#f1dbe5;
-}
-
-body.dark-mode .hard-day-support{
-  background:#10232f;
-  border-color:#6fa8cf;
-}
-
-body.dark-mode .hard-day-message,
-body.dark-mode .hard-day-breathing,
-body.dark-mode .hard-day-reminder{
-  color:#edf6fb;
-}
-   .mood-history-box{
-  margin:14px 0 18px 0;
-  padding:14px;
-  border-radius:14px;
-  background:#f7fbfc;
-  border:1px solid #d7e7ef;
-}
-
-.mood-history-title{
-  font-weight:700;
-  color:#295166;
-  margin-bottom:10px;
-}
-
-.mood-history-display{
-  color:#48616d;
-  line-height:1.8;
-}
-
-body.dark-mode .mood-history-box{
-  background:#223f50;
-  border-color:#5f8fb5;
-}
-
-body.dark-mode .mood-history-title,
-body.dark-mode .mood-history-display{
-  color:#edf6fb;
-} 
-    .floating-particles{
-  position:fixed;
-  inset:0;
-  pointer-events:none;
-  overflow:hidden;
-  z-index:0;
-}
-
-.floating-particles span{
-  position:absolute;
-  width:10px;
-  height:10px;
-  border-radius:50%;
-  background:rgba(110,168,255,.22);
-  animation:floatParticle 14s linear infinite;
-}
-
-.floating-particles span:nth-child(1){
-  left:10%;
-  animation-delay:0s;
-  animation-duration:16s;
-}
-
-.floating-particles span:nth-child(2){
-  left:25%;
-  animation-delay:3s;
-  animation-duration:18s;
-}
-
-.floating-particles span:nth-child(3){
-  left:45%;
-  animation-delay:6s;
-  animation-duration:20s;
-}
-
-.floating-particles span:nth-child(4){
-  left:65%;
-  animation-delay:2s;
-  animation-duration:17s;
-}
-
-.floating-particles span:nth-child(5){
-  left:80%;
-  animation-delay:5s;
-  animation-duration:19s;
-}
-
-.floating-particles span:nth-child(6){
-  left:92%;
-  animation-delay:8s;
-  animation-duration:21s;
-}
-
-@keyframes floatParticle{
-  0%{
-    transform:translateY(110vh) scale(.7);
-    opacity:0;
-  }
-  15%{
-    opacity:.7;
-  }
-  85%{
-    opacity:.5;
-  }
-  100%{
-    transform:translateY(-10vh) scale(1.2);
-    opacity:0;
-  }
-}
-
-.app{
-  position:relative;
-  z-index:1;
-}
-
-body.dark-mode .floating-particles span{
-  background:rgba(180,215,255,.26);
-}
-    .time-greeting-box{
-  margin:14px 0;
-  padding:14px 16px;
-  border-radius:16px;
-  background:#fffdf8;
-  border:1px solid #ecd7b7;
-}
-
-.time-greeting-text{
-  color:#5a4632;
-  font-size:.98rem;
-  line-height:1.6;
-  font-weight:600;
-}
-
-body.dark-mode .time-greeting-box{
-  background:#223f50;
-  border-color:#5f8fb5;
-}
-
-body.dark-mode .time-greeting-text{
-  color:#edf6fb;
-}
-  .daily-checkin-box{
-  margin:16px 0;
-  padding:16px;
-  border-radius:16px;
-  background:#f7fbfc;
-  border:1px solid #d7e7ef;
-}
-
-.daily-checkin-heading{
-  font-weight:700;
-  color:#295166;
-  margin-bottom:10px;
-}
-
-.daily-checkin-question{
-  color:#48616d;
-  margin-bottom:12px;
-  line-height:1.6;
-  font-weight:600;
-}
-
-.daily-checkin-saved{
-  margin-top:10px;
-  color:#6b7f89;
-  font-size:.9rem;
-}
-
-body.dark-mode .daily-checkin-box{
-  background:#223f50;
-  border-color:#5f8fb5;
-}
-
-body.dark-mode .daily-checkin-heading,
-body.dark-mode .daily-checkin-question,
-body.dark-mode .daily-checkin-saved{
-  color:#edf6fb;
-}  
-    .time-date-bar{
-  margin:12px 0 16px 0;
-  padding:12px 14px;
-  border-radius:14px;
-  background:#f7fbfc;
-  border:1px solid #d7e7ef;
-  text-align:center;
-  color:#295166;
-}
-
-#liveTime{
-  font-size:1.15rem;
-  font-weight:700;
-}
-
-#liveDate{
-  font-size:.9rem;
-  color:#6b7d86;
-  margin-top:4px;
-}
-
-body.dark-mode .time-date-bar{
-  background:#223f50;
-  border-color:#5f8fb5;
-}
-
-body.dark-mode #liveTime,
-body.dark-mode #liveDate{
-  color:#edf6fb;
-}
- .calendar-input{
-  width:100%;
-  padding:14px 16px;
-
-  border-radius:18px;
-  border:1px solid #c7ddeb;
-
-  background:rgba(255,255,255,0.88);
-
-  font-family:'Lexend', sans-serif;
-  font-size:.95rem;
-  color:#295166;
-
-  box-sizing:border-box;
-
-  box-shadow:
-    0 4px 10px rgba(41,81,102,0.05);
-
-  transition:all .22s ease;
-
-  margin-top:8px;
-  margin-bottom:16px;
-}
-
-body.dark-mode .calendar-input{
-  background:#10232f;
-  border-color:#6fa8cf;
-  color:#edf6fb;
-}  
-    .calendar-grid{
-  display:grid;
-  grid-template-columns:repeat(7, 1fr);
-  gap:8px;
-  margin-top:12px;
-}
-
-.calendar-day{
-  min-height:70px;
-  padding:6px;
-  border-radius:10px;
-  background:#f7fbfc;
-  border:1px solid #d7e7ef;
-  font-size:.82rem;
-  position:relative;
-}
-
-.calendar-day-number{
-  font-weight:700;
-  margin-bottom:4px;
-  color:#295166;
-}
-
-.calendar-reminder-dot{
-  width:8px;
-  height:8px;
-  border-radius:50%;
-  background:#6ea8ff;
-  margin-top:4px;
-}
-
-body.dark-mode .calendar-day{
-  background:#223f50;
-  border-color:#5f8fb5;
-}
-
-body.dark-mode .calendar-day-number{
-  color:#edf6fb;
-}
-    .calendar-month-controls{
-  display:flex;
-  gap:8px;
-  flex-wrap:wrap;
-  margin:10px 0;
-}
-    .calendar-day{
-  cursor:pointer;
-}
-
-.calendar-selected-day{
-  margin-top:14px;
-  padding:12px;
-  border-radius:12px;
-  background:#fffdf8;
-  border:1px solid #e4d0b6;
-  color:#48616d;
-  line-height:1.6;
-}
-
-body.dark-mode .calendar-selected-day{
-  background:#10232f;
-  border-color:#6fa8cf;
-  color:#edf6fb;
-}
-    .calendar-weekday{
-  text-align:center;
-  font-weight:700;
-  color:#295166;
-  padding:6px 0;
-  font-size:.85rem;
-}
-
-body.dark-mode .calendar-weekday{
-  color:#edf6fb;
-}
-    .evening-mode-box{
-  margin:12px 0 16px 0;
-  padding:14px 16px;
-  border-radius:16px;
-  background:#fdf7ff;
-  border:1px solid #e5d6f3;
-  color:#4a355e;
-}
-
-.evening-mode-title{
-  font-weight:700;
-  margin-bottom:8px;
-}
-
-.evening-mode-text{
-  line-height:1.6;
-  font-size:.95rem;
-}
-
-body.dark-mode .evening-mode-box{
-  background:#2f2740;
-  border-color:#8e77ad;
-  color:#f4ecff;
-}
-    .weather-mood-box{
-  margin:12px 0 16px 0;
-  padding:14px 16px;
-  border-radius:16px;
-  background:#f7fbfc;
-  border:1px solid #d7e7ef;
-  color:#295166;
-}
-
-.weather-mood-title{
-  font-weight:700;
-  margin-bottom:8px;
-}
-
-.weather-mood-text{
-  line-height:1.6;
-  font-size:.95rem;
-}
-
-body.dark-mode .weather-mood-box{
-  background:#223f50;
-  border-color:#5f8fb5;
-  color:#edf6fb;
-}
-    .library-section-title,
-.toolkit-section-title,
-.journal-heading{
-  font-size:1.15rem;
-  font-weight:600;
-
-  color:#295166;
-
-  margin-bottom:20px;
-
-  letter-spacing:.3px;
-}
-
-.toolkit-section-title{
-  margin-top:8px;
-}
-
-p{
-  line-height:1.7;
-}
-
-details{
-  margin-bottom:16px;
-  border-radius:18px;
-}
-
-textarea,
-select,
-input{
-  font-family:'Lexend', sans-serif;
-}
-    .guided-journal-section{
-  margin:18px 0;
-  display:block;
-}
-
-.guided-journal-section label{
-  display:block;
-  margin-bottom:8px;
-  font-weight:600;
-  color:#295166;
-}
-
-body.dark-mode .guided-journal-section label{
-  color:#edf6fb;
-}
-
-.guided-journal-block{
-  margin:18px 0;
-  display:block;
-}
-
-.guided-journal-label{
-  display:block;
-  margin-bottom:8px;
-  font-weight:600;
-  color:#295166;
-}
-
-body.dark-mode .guided-journal-label{
-  color:#edf6fb;
-}
-    textarea:focus,
-select:focus,
-input:focus{
-  outline:none;
-
-  border-color:#6fa8cf;
-
-  box-shadow:
-    0 0 0 4px rgba(111,168,207,0.18),
-    0 8px 18px rgba(41,81,102,0.08);
-
-  background:#ffffff;
-}
-
-body.dark-mode textarea,
-body.dark-mode select,
-body.dark-mode input{
-  background:rgba(16,35,47,0.92);
-
-  border:1px solid #4d7390;
-
-  color:#edf6fb;
-
-  box-shadow:
-    0 6px 14px rgba(0,0,0,0.18);
-}
-    body.dark-mode .library-section-title,
-body.dark-mode .toolkit-section-title,
-body.dark-mode .journal-heading{
-  color:#edf6fb;
-}
-    .fade-section{
-  animation:softFadeIn .28s ease both;
-}
-
-@keyframes softFadeIn{
-  from{
-    opacity:0;
-    transform:translateY(6px);
-  }
-  to{
-    opacity:1;
-    transform:translateY(0);
-  }
-}
+    /* Interactive memory bookcase */
+    .bookcase-frame{background:#765139;border:10px solid #765139;border-radius:12px;padding:12px;box-shadow:inset 0 0 0 2px #b9936a;margin:18px 0}
+    .bookcase-shelf{background:#fff9ee;border-bottom:12px solid #a7774e;border-radius:5px;padding:12px;margin-bottom:12px}
+    .bookcase-shelf:last-child{margin-bottom:0}
+    .bookcase-shelf h3{font-size:1rem;color:#4b3526;margin:0 0 10px}
+    .book-row{display:flex;gap:9px;flex-wrap:wrap}
+    .memory-book{width:auto;min-width:115px;max-width:190px;min-height:105px;border:2px solid #294e71;border-radius:4px 9px 9px 4px;background:#dceafc;color:#123645;padding:12px 9px;margin:0;line-height:1.35;text-align:center;box-shadow:inset 6px 0 0 #8eb6e3;transition:opacity .2s,transform .2s}
+    .memory-book:hover,.memory-book:focus-visible{transform:translateY(-3px);outline:2px solid #0c6c8b;outline-offset:2px}
+    .memory-book.faded{opacity:.38;filter:grayscale(.5);transform:rotate(-5deg)}
+    .bookcase-feedback{border-left:5px solid #0c6c8b;background:#f0f8ff;border-radius:8px;padding:14px;margin:14px 0;line-height:1.6;min-height:60px}
+    .bookcase-question{padding:16px;background:#fffaf3;border:1px solid #ecd7b7;border-radius:12px;margin:18px 0}
+    .bookcase-question button{display:block;width:100%;text-align:left;border:1px solid #c3d7e8;border-radius:9px;background:#f3f7fb;color:#17405a;margin:8px 0;padding:12px}
+    .bookcase-question button:focus-visible{outline:3px solid #0c6c8b}
+    .bookcase-note{font-size:.9rem;color:#3a4a52;line-height:1.6}
+    /* Dementia care scenarios */
+    .scenario-card{border:1px solid #c3d7e8;border-radius:14px;background:#f7fbfc;padding:18px;margin:16px 0}
+    .scenario-card h3{color:#08354d;margin-top:0}
+    .scenario-options{display:grid;gap:9px;margin:14px 0}
+    .scenario-options button{width:100%;margin:0;text-align:left;border:2px solid #c3d7e8;background:white;color:#17405a;border-radius:10px;padding:13px;line-height:1.4}
+    .scenario-options button[aria-pressed="true"]{border-color:#0c6c8b;background:#e3f0ff}
+    .scenario-feedback{background:#eaf7f0;border-left:5px solid #39805d;border-radius:7px;padding:13px;margin-top:12px;line-height:1.55}
+    .scenario-progress{background:#e3f0ff;padding:12px;border-radius:10px;color:#17405a;font-weight:600}
+    .scenario-note{color:#3a4a52;font-size:.9rem;line-height:1.5}
+
+    .learning-actions{display:flex;gap:8px;flex-wrap:wrap}
+    .learning-actions button{width:auto}
+    @media(max-width:600px){.learning-actions button{width:100%}}
+    /* Resource Hub */
+    .resource-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(235px,1fr));gap:12px;margin:15px 0}
+    .resource-card{background:#f7fbfc;border:1px solid #cfe0ed;border-radius:12px;padding:15px}
+    .resource-card h3{margin:0 0 8px;color:#08354d;font-size:1rem}
+    .resource-card p{line-height:1.5;font-size:.9rem}
+    .resource-card button{width:100%;margin:5px 0 0}
+    .resource-form{padding:16px;border:1px solid #cfe0ed;background:#f4f9ff;border-radius:12px}
+    .resource-form label{display:block;margin:12px 0 5px}
+    .resource-form select{max-width:none;margin:0}
+    .resource-output{white-space:pre-wrap;background:white;border:1px solid #cfe0ed;border-radius:10px;padding:15px;margin-top:12px;line-height:1.6}
+    .resource-links a{color:#075e80}
+    @media print{.nav-tabs{display:none!important}}
+
+
+    
+
+    /* Family & carer support */
+    .family-highlight{background:#e8f5fb;border-left:5px solid #5b9fcb;border-radius:12px;padding:16px 18px;margin:16px 0;line-height:1.6}
+    .family-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:14px;margin:18px 0}
+    .family-card{background:#fff;border:1px solid #cbdfea;border-radius:13px;padding:17px;line-height:1.6}
+    .family-card h3{margin-top:0;color:#164d70}
+    .family-card button{margin-top:8px}
+    .everyday-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:16px;margin:18px 0}.everyday-card{background:#f7fbfd;border:1px solid #cce3ed;border-radius:16px;padding:20px;line-height:1.55}.everyday-card h3{color:#185572;margin-top:0}.everyday-card li{margin-bottom:9px}.everyday-alert{background:#fff8e8;border-left:4px solid #d99b36;padding:12px;margin:12px 0;border-radius:7px}
+    .welcome-hero{background:linear-gradient(135deg,#eaf6ff,#f6f4ff);border:1px solid #c8deee;border-radius:22px;padding:30px 24px;text-align:center;margin:18px 0 24px}
+    .welcome-hero h2{font-size:clamp(1.6rem,4vw,2.25rem);color:#245477;margin:8px 0 12px}
+    .welcome-hero p{max-width:680px;margin:10px auto;line-height:1.65}
+    .welcome-choices{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px;margin:22px 0}
+    .welcome-choice{font:inherit;text-align:left;background:white;border:2px solid #c6e0ee;border-radius:18px;padding:22px;cursor:pointer;color:#173f58;min-height:170px;box-shadow:0 3px 10px rgba(29,74,107,.07)}
+    .welcome-choice:hover,.welcome-choice:focus-visible{border-color:#2874a5;outline:3px solid #b5e2ff;outline-offset:2px}
+    .welcome-choice strong{display:block;font-size:1.15rem;margin:9px 0}
+    .welcome-choice span{display:block;line-height:1.5}
+    .welcome-note{background:#fffaf0;border-left:4px solid #d7a648;border-radius:9px;padding:14px 17px;margin-top:20px}
+    @media print{#welcomeSection{display:none!important}}
+
+    .guide-grid{display:grid;gap:12px;margin:18px 0}
+    .guide-item{border:1px solid #bcdce9;border-radius:14px;background:#f6fbff;overflow:hidden}
+    .guide-item summary{cursor:pointer;padding:16px;font-weight:700;color:#12445f;font-size:1.05rem}
+    .guide-item summary:focus-visible,.nav-btn:focus-visible,button:focus-visible{outline:3px solid #d18a21;outline-offset:3px}
+    .guide-answer{padding:0 18px 12px;line-height:1.6}
+    .living-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:14px;margin:18px 0}
+    .living-cards article{background:#f6fbff;border:1px solid #cce3ed;border-radius:14px;padding:16px;line-height:1.55}
+    .living-cards h3{color:#185572;margin-top:0}
+    @media(max-width:550px){.app{margin:8px;padding:15px 12px}.nav-btn{min-width:120px}.living-cards{grid-template-columns:1fr}}
+    .practical-alert{background:#fff8e8;border-left:5px solid #d99b36;border-radius:9px;padding:14px 17px;margin:18px 0;line-height:1.6;color:#4a3a1f}
+
+    /* Arrow on every expandable section so people can see it opens */
+    summary{display:block;position:relative;padding-left:26px}
+    summary::before{content:"\25B8";position:absolute;left:4px;top:0;color:#0c6c8b;font-size:1.05em;transition:transform .2s}
+    details[open]>summary::before{transform:rotate(90deg)}
+    .guide-item summary{padding-left:40px}
+    .guide-item summary::before{left:16px;top:16px}
+    .tap-hint{font-size:.85rem;color:#4b6573;margin:0 0 12px}
+
+    /* Grouped navigation */
+    .nav-groups{display:grid;gap:10px;margin:10px 0 16px}
+    .nav-group{border:1px solid #d6e5f0;border-radius:12px;padding:8px 10px;background:#fbfdff}
+    .nav-group-label{font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:#43778f;margin:0 0 6px 4px}
+    .nav-group .nav-tabs{margin:0}
+    .welsh-line{font-style:italic;color:#3c6380}
+    .facebook-community{margin:24px auto;padding:22px;max-width:760px;border-radius:16px;border:1px solid #bed9e9;background:#f0f8ff;text-align:center;line-height:1.6}
+    .facebook-community h3{color:#164e75;margin:0 0 8px}
+    .facebook-community-link{display:inline-block;background:#1967b2;color:white!important;font-weight:700;text-decoration:none;border-radius:12px;padding:13px 20px;margin:8px 0;min-height:24px}
+    .facebook-community-link:hover,.facebook-community-link:focus-visible{background:#104e89;outline:3px solid #f0c96d;outline-offset:2px}
+    .facebook-community-small{font-size:.85rem;color:#455e6a;margin:4px 0 0}
   </style>
 </head>
 
 <body>
-  <div class="floating-particles">
-  <span></span>
-  <span></span>
-  <span></span>
-  <span></span>
-  <span></span>
-  <span></span>
-</div>
-  <div id="splashScreen" class="splash-screen">
-  <div class="splash-content">
-  <div class="splash-forget-me-not">
-  <span>✿</span>
-</div>
-    <div class="splash-title">Forget Me Not</div>
-    <div class="splash-text">You are not alone</div>
-  </div>
-</div>
   <svg class="corner-flower" viewBox="0 0 100 100" aria-hidden="true">
     <circle cx="50" cy="20" r="14" fill="#6ea8ff"/>
     <circle cx="78" cy="40" r="14" fill="#6ea8ff"/>
@@ -1446,87 +556,76 @@ body.dark-mode .journal-heading{
         <circle cx="50" cy="46" r="10" fill="#ffe28a"/>
         <circle cx="50" cy="46" r="4" fill="#f5c04f"/>
       </svg>
-      <h1 class="fm-header-title">The Forget Me Not Dementia Digital Companion</h1>
-      <p class="fm-header-subtitle">A gentle digital space for memory prompts, reflection, and carer support 💙</p>
+      <h1 class="fm-header-title">Forget Me Not · Dementia Community Companion</h1>
+      <p class="fm-header-subtitle">A welcoming space for families, friends and carers — understanding dementia, one meaningful moment at a time 💙</p>
     </div>
-    <div class="time-date-bar">
-  <div id="liveTime">Loading time...</div>
-  <div id="liveDate">Loading date...</div>
-</div>
-    <div id="eveningModeBox" class="evening-mode-box" style="display:none;">
 
-  <div class="evening-mode-title">
-    🌙 Evening Wind-Down
-  </div>
+    <nav class="nav-groups" aria-label="Main sections">
+      <div class="nav-group">
+        <p class="nav-group-label">Start here</p>
+        <div class="nav-tabs">
+          <button class="nav-btn nav-btn-active" id="tabWelcome" onclick="showSection('welcome')">🏠 Welcome</button>
+          <button class="nav-btn" id="tabAbout" onclick="showSection('about')">About Forget Me Not 💙</button>
+          <button class="nav-btn" id="tabCrisis" onclick="showSection('crisis')">Crisis Help 📞</button>
+        </div>
+      </div>
+      <div class="nav-group">
+        <p class="nav-group-label">Everyday support</p>
+        <div class="nav-tabs">
+          <button class="nav-btn" id="tabLivingwell" onclick="showSection('livingwell')">Living Well, Your Way 🌸</button>
+          <button class="nav-btn" id="tabCompanion" onclick="showSection('companion')">Companion &amp; Journal</button>
+          <button class="nav-btn" id="tabFamily" onclick="showSection('family')">Family &amp; Carer Support ❤️</button>
+          <button class="nav-btn" id="tabPractical" onclick="showSection('practical')">Everyday Dementia Tips 🏡</button>
+          <button class="nav-btn" id="tabQuickhelp" onclick="showSection('quickhelp')">What Should I Do If…? 🆘</button>
+        </div>
+      </div>
+      <div class="nav-group">
+        <p class="nav-group-label">Learn about dementia</p>
+        <div class="nav-tabs">
+          <button class="nav-btn" id="tabLibrary" onclick="showSection('library')">Dementia Info Library</button>
+          <button class="nav-btn" id="tabToolkit" onclick="showSection('toolkit')">Advanced Dementia Care Toolkit</button>
+          <button class="nav-btn" id="tabBehaviour" onclick="showSection('behaviour')">Understanding Behaviour</button>
+        </div>
+      </div>
+      <div class="nav-group">
+        <p class="nav-group-label">Activities &amp; training</p>
+        <div class="nav-tabs">
+          <button class="nav-btn" id="tabLife" onclick="showSection('life')">Understanding the Person</button>
+          <button class="nav-btn" id="tabBookcase" onclick="showSection('bookcase')">Memory Bookcase 📚</button>
+          <button class="nav-btn" id="tabScenarios" onclick="showSection('scenarios')">Care Scenarios 🌼</button>
+          <button class="nav-btn" id="tabResources" onclick="showSection('resources')">Resource Hub 🌷</button>
+        </div>
+      </div>
+    </nav>
 
-  <div class="evening-mode-text" id="eveningModeText">
-    The day can soften now. You do not need to carry everything into tonight.
-  </div>
+    <p class="library-note" style="margin-top:14px"><strong>Thank you for taking the time. Please feel free to explore.</strong> Rosa is a fictional example used to explore person-centred support. Please do not enter real names, diagnoses or confidential care details. Information saved in your browser may remain on this device.</p>
 
-</div>
-    <div id="weatherMoodBox" class="weather-mood-box">
-
-  <div class="weather-mood-title" id="weatherMoodTitle">
-    🌤 Gentle Atmosphere
-  </div>
-
-  <div class="weather-mood-text" id="weatherMoodText">
-    A calm start to the day 🌼
-  </div>
-
-</div>
-
-    <div class="nav-tabs">
-     <button class="nav-btn" id="darkModeBtn" onclick="toggleDarkMode()">🌙 Dark Mode</button>
-      <button class="nav-btn nav-btn-active" id="tabCompanion" onclick="showSection('companion')">Companion</button>
-      <button class="nav-btn" id="tabToolkit" onclick="showSection('toolkit')">Dementia Toolkit</button>
-      <button class="nav-btn" id="tabLibrary" onclick="showSection('library')">Dementia Info Library</button>
-      <button class="nav-btn" id="tabCrisis" onclick="showSection('crisis')">Crisis Help</button>
-      <button class="nav-btn" id="tabStories" onclick="showSection('stories')">Chat & Stories</button>
-      <button class="nav-btn" id="tabSupport" onclick="showSection('support')">🌼 Support & Comfort</button>
-      <button class="nav-btn" id="tabCalendar" onclick="showSection('calendar')">📅 Calendar</button>
-    </div>
+    <!-- WELCOME -->
+    <section id="welcomeSection" aria-labelledby="welcomeTitle">
+      <div class="welcome-hero">
+        <div style="font-size:2.4rem" aria-hidden="true">🌼 💙 🌼</div>
+        <h2 id="welcomeTitle"><span lang="cy">Croeso</span> · Welcome to Forget Me Not</h2>
+        <p class="welsh-line" lang="cy">Croeso i Forget Me Not. Mae croeso i chi archwilio ar eich cyflymder eich hun.</p>
+        <p>A gentle space for understanding dementia, finding support and sharing meaningful moments. You can explore at your own pace.</p>
+        <p><strong>What brings you here today?</strong></p>
+      </div>
+      <div class="welcome-choices" aria-label="Choose where to begin">
+        <button type="button" class="welcome-choice" onclick="showSection('livingwell')"><span aria-hidden="true" style="font-size:2rem">🌼</span><strong>I'm living with dementia</strong><span>Ideas for living well, staying connected and doing what you enjoy.</span></button>
+        <button type="button" class="welcome-choice" onclick="showSection('family')"><span aria-hidden="true" style="font-size:2rem">❤️</span><strong>I'm supporting someone living with dementia</strong><span>Find reassurance, everyday advice and support for families and carers.</span></button>
+        <button type="button" class="welcome-choice" onclick="showSection('library')"><span aria-hidden="true" style="font-size:2rem">🧠</span><strong>I'd like to understand dementia better</strong><span>Learn about dementia and explore practical information at your own pace.</span></button>
+      </div>
+      <div class="welcome-note">Thank you for taking the time. Please feel free to explore. Rosa is a fictional example. Please don't enter real names, diagnoses or private care information on a shared device.</div>
+      <div class="facebook-community" aria-label="Forget Me Not Facebook community">
+        <h3>🌼 Join Our Forget Me Not Community 💜</h3>
+        <p>You don't have to navigate dementia alone. Connect with others, share experiences and find encouragement in our Facebook community.</p>
+        <a class="facebook-community-link" href="https://www.facebook.com/share/g/19oipoC3ES/" target="_blank" rel="noopener noreferrer">💙 Visit Our Facebook Community ↗</a>
+        <p class="facebook-community-small">Opens Facebook in a new tab. A Facebook account may be needed to join the group.</p>
+      </div>
+      <p style="text-align:center;margin-top:22px">Want practical ideas? <button type="button" class="btn-soft" onclick="showSection('practical')">🏡 Explore everyday dementia tips</button></p>
+    </section>
 
     <!-- COMPANION -->
-    <div id="companionSection">
-      <div class="time-greeting-box">
-  <div class="time-greeting-text" id="timeGreeting">
-    Take today gently 💙
-  </div>
-</div>
-      <div class="daily-checkin-box">
-
-  <div class="daily-checkin-heading">
-    💙 Gentle Daily Check-In
-  </div>
-
-  <div class="daily-checkin-question" id="dailyCheckinQuestion">
-    What has felt heavy today?
-  </div>
-
-  <textarea
-    id="dailyCheckinResponse"
-    class="journal-textarea"
-    placeholder="You can write as much or as little as you want..."></textarea>
-
-  <button class="journal-clear-btn" onclick="saveDailyCheckin()">
-    🌿 Save Reflection
-  </button>
-        <button class="journal-clear-btn" onclick="clearDailyCheckin()">
-  Clear Reflection
-</button>
-
-  <div id="dailyCheckinSaved" class="daily-checkin-saved" aria-live="polite">
-    Your reflection will stay saved on this device 💙
-  </div>
-
-</div>
-      <div class="daily-quote-box">
-  <div class="daily-quote-heading">🌼 Today’s Gentle Reminder</div>
-  <div class="daily-quote-text" id="dailyGentleQuote">
-    Connection matters more than perfection.
-  </div>
-</div>
+    <div id="companionSection" style="display:none">
       <p class="note">
         Choose a theme and click "New Prompt". Read it slowly, allow time for memories to surface,
         and simply follow wherever the story goes.
@@ -1552,7 +651,7 @@ body.dark-mode .journal-heading{
       <button class="btn-main" onclick="showNewPrompt()">New Prompt</button>
       <button class="btn-soft" onclick="copyPrompt()">Copy Prompt</button>
 
-      <div class="prompt-box" id="promptBox" aria-live="polite">
+      <div class="prompt-box" id="promptBox">
         <span style="font-size:0.95rem; color:#7a8b94;">
           Your prompt will appear here. Choose a theme, then click "New Prompt".
         </span>
@@ -1598,172 +697,22 @@ body.dark-mode .journal-heading{
           </svg>
           Daily Journal – How Today Went
         </div>
-        <div class="mood-checkin">
-
-  <div class="mood-title">
-    🌤 How Are You Feeling Today?
-  </div>
-
-  <div class="mood-buttons">
-
-    <button class="mood-btn">😊 Calm</button>
-
-    <button class="mood-btn">😔 Overwhelmed</button>
-
-    <button class="mood-btn">😴 Tired</button>
-
-    <button class="mood-btn">💙 Emotional</button>
-
-    <button class="mood-btn">🌿 Hopeful</button>
-
-  </div>
-
-</div>
-     <div class="mood-history-box">
-
-  <div class="mood-history-title">
-    📊 Recent Mood Check-ins
-  </div>
-
-  <div id="moodHistoryDisplay" class="mood-history-display" aria-live="polite">
-    Your recent moods will appear here.
-  </div>
-
-</div>   
-        <p class="soft-support-text">
-There’s no right or wrong way to feel today 💙
-</p>
         <div class="journal-date" id="journalDateLabel">Today</div>
 
-       <div class="guided-journal-box">
-
-  <div class="guided-journal-section">
-    <label for="journalMoment">💛 A moment that mattered today</label>
-    <textarea id="journalMoment" class="guided-journal-textarea"
-    placeholder="Even small moments count..."></textarea>
-  </div>
-
-  <div class="guided-journal-section">
-    <label for="journalDifficult">🌿 Something that felt difficult</label>
-    <textarea id="journalDifficult" class="guided-journal-textarea"
-    placeholder="You do not need to carry it alone here..."></textarea>
-  </div>
-
-  <div class="guided-journal-section">
-    <label for="journalGood">🌼 Something small but good</label>
-    <textarea id="journalGood" class="guided-journal-textarea"
-    placeholder="A small comfort, smile, memory, or pause..."></textarea>
-  </div>
-
-  <div class="guided-journal-section">
-    <label for="journalNeed">🤍 What I need right now</label>
-    <textarea id="journalNeed" class="guided-journal-textarea"
-    placeholder="Rest, reassurance, quiet, support... anything."></textarea>
-  </div>
-<div class="guided-journal-block">
-
-  <label for="journalOther" class="guided-journal-label">
-    🤍 Anything Else On Your Mind?
-  </label>
-
-  <textarea
-    id="journalOther"
-    class="journal-textarea guided-journal-textarea"
-    placeholder="Write anything else here…
-Thoughts, worries, memories, reminders, or simply how today has felt."></textarea>
-
-</div>
-</div>
+        <textarea id="todayNotes" class="journal-textarea" placeholder="Write anything you'd like to remember about today – little smiles, moments of calm, or anything you want to note for yourself."></textarea>
 
         <br />
         <button class="journal-clear-btn" onclick="clearTodayNotes()">Clear Today’s Notes</button>
-        <button class="journal-clear-btn" onclick="downloadJournal()">Download My Journal</button>
 
         <div style="margin:10px 0; border-top:1px solid #ecd7b7;"></div>
-        <div class="memory-jar-section">
 
-  <div class="memory-jar-title">
-    📖 Memory Jar
-  </div>
-
-  <textarea
-    id="memoryJarInput"
-    class="journal-textarea"
-    placeholder="Save a special memory, meaningful moment, comforting thought, or small win from today..."></textarea>
-
-  <br><br>
-
-  <button class="journal-clear-btn" onclick="saveMemoryJar()">
-    🌼 Save To Memory Jar
-  </button>
-
-  <button class="journal-clear-btn" onclick="openMemoryJar()">
-    📖 Open Memory Jar
-  </button>
-
-  <button class="journal-clear-btn" onclick="viewAllMemories()">
-    📜 See All Memories
-  </button>
-
-  <div id="memoryJarDisplay" class="memory-jar-display" aria-live="polite">
-    Your saved memories will appear here 🌿
-  </div>
-
-</div>
-<div class="hard-day-section">
-
-  <div class="hard-day-title">
-    🫶 Today Was Hard
-  </div>
-
-  <div class="hard-day-text">
-    If today has felt emotionally heavy, overwhelming, or exhausting, pause here for a moment 💙
-  </div>
-
-  <button class="journal-clear-btn" onclick="showHardDaySupport()">
-    🌿 Open Gentle Support
-  </button>
-
-  <div id="hardDaySupportBox" class="hard-day-support" style="display:none;">
-
-    <div class="hard-day-message">
-      You do not need to carry the whole day at once.
-    </div>
-
-    <div class="hard-day-breathing">
-      🌬 Take one slow breath in…<br>
-      Hold gently for a moment…<br>
-      Then breathe out slowly.
-    </div>
-
-    <div class="hard-day-reminder">
-      💙 You are not failing because this feels hard.
-    </div>
-
-  </div>
-
-</div>
         <div class="journal-subheading">Previous days:</div>
         <select id="pastDatesSelect" class="journal-past-select" onchange="showPastNotes()">
           <option value="">Select a date to view...</option>
         </select>
-        <div id="pastNotesDisplay" class="journal-past-display" aria-live="polite">
+        <div id="pastNotesDisplay" class="journal-past-display">
           No previous notes yet. As you write over the next days, you'll be able to look back here.
         </div>
-      </div>
-
-      <div class="memory-jar-section">
-        <div class="memory-jar-title">
-          💾 Backup & Reset
-        </div>
-        <p class="footer-note" style="margin-top:0;">
-          Everything you write in this app (journal, memory jar, mood history, story draft, and calendar reminders)
-          is saved only on this device, in this browser. Nothing is sent anywhere unless you choose to email it.
-          It's a good idea to download a backup now and then, especially before clearing your browser data or
-          switching devices.
-        </p>
-        <button class="journal-clear-btn" onclick="downloadAllData()">⬇️ Download All My Data</button>
-        <button class="journal-clear-btn" onclick="clearAllData()">🗑 Clear All My Data</button>
       </div>
     </div>
 
@@ -1778,9 +727,6 @@ Thoughts, worries, memories, reminders, or simply how today has felt."></textare
         </svg>
         Advanced Dementia Care Toolkit
       </div>
-      <p class="soft-support-text">
-Even small moments matter 🌿
-</p>
 
       <p class="toolkit-intro">
         A gentle collection of ideas, approaches, and practical tools to support people living with advanced dementia
@@ -1791,6 +737,7 @@ Even small moments matter 🌿
         This toolkit offers general support ideas and does not replace clinical advice or care plans. Always follow
         guidance from your healthcare team and local policies.
       </p>
+      <p class="tap-hint">▸ Tap or click any heading below to open it.</p>
 
       <details>
         <summary><span class="summary-label">Communication tools <span class="summary-badge">Validation · Connection</span></span></summary>
@@ -1900,6 +847,7 @@ Even small moments matter 🌿
       <p class="library-note">
         This is general guidance and not a medical diagnosis. Always follow advice from your GP, specialist teams, and local services.
       </p>
+      <p class="tap-hint">▸ Tap or click any heading below to open it.</p>
 
       <details>
         <summary><span class="summary-label">1. What is dementia? <span class="summary-badge">Understanding the basics</span></span></summary>
@@ -1957,7 +905,7 @@ Even small moments matter 🌿
         <p>Dementia can make it harder to find words, follow conversations, or understand complex information. Small changes can make a big difference.</p>
         <ul>
           <li><strong>Keep it simple:</strong> one short idea at a time, with pauses.</li>
-          <li><strong>Use names and context:</strong> “It’s Odette,” rather than “It’s me.”</li>
+          <li><strong>Use names and context:</strong> “It’s Megan, your granddaughter,” rather than “It’s me.”</li>
           <li><strong>Show as well as tell:</strong> point, gesture, or demonstrate when you can.</li>
           <li><strong>Repeat calmly:</strong> same gentle tone, no pressure.</li>
           <li><strong>Join their reality:</strong> respond to feelings instead of correcting facts.</li>
@@ -2057,475 +1005,126 @@ Even small moments matter 🌿
         </ul>
       </details>
     </div>
-<!-- CHAT & STORIES -->
-<div id="storiesSection" style="display:none;">
-  <div class="library-section-title">
-    🌼 Chat & Shared Stories
-  </div>
-  <p class="soft-support-text">
-    You’re doing more than you realise 🌼
-  </p>
 
-  <details open>
-    <summary><span class="summary-label">Need to talk? <span class="summary-badge">Private support</span></span></summary>
 
-    <p>
-      Sometimes it helps just to say, “I’m finding this hard.”
-      You don’t need to have the perfect words.
-    </p>
-
-    <p>
-      You can use the button below to send a private email. This is not an emergency service, but it can be a gentle first step if you need to reach out.
-    </p>
-
-    <a class="journal-clear-btn" href="mailto:forgetmenotcsg@gmail.com?subject=Forget%20Me%20Not%20Companion%20-%20I%20need%20to%20talk&body=Hello%20Odette,%0A%0AI%20am%20using%20the%20Forget%20Me%20Not%20Companion%20and%20I%20would%20like%20to%20talk.%0A%0AWhat%20I%20am%20finding%20hard%20right%20now:%0A%0AWhat%20would%20help%20me:%0A%0AMy%20name:%0AMy%20preferred%20contact%20details:%0A">
-       Send a Private Message
-    </a>
-
-    <p class="library-note">
-      If you or someone else is in immediate danger, please use the Crisis Help section or call emergency services.
-    </p>
-  </details>
-
-  <p class="library-intro">
-    A gentle place for carers, families, and people affected by dementia to write a reflection, share an experience, or reach out for a chat.
-  </p>
-
-  <p class="library-note">
-    This is a private first step. Stories are not posted publicly. They stay on the person’s device unless they choose to email them.
-  </p>
-
-  <details>
-    <summary><span class="summary-label">Share your story <span class="summary-badge">Draft first</span></span></summary>
-    <p>
-      You can write your story or reflection here. It will save only on this device unless you choose to email it.
-    </p>
-
-    <div class="story-prompts-box">
-
-  <p class="story-soft-intro">
-    You do not need to have the “right words” here.  
-    This space is simply for you.
-  </p>
-
-  <div class="story-prompt">
-    💛 What has today felt like for you?
-  </div>
-
-  <div class="story-prompt">
-    🌿 What is one moment that stayed with you today?
-  </div>
-
-  <div class="story-prompt">
-    🤍 Is there something you wish someone understood?
-  </div>
-
-  <div class="story-prompt">
-    🌧 What has felt difficult recently?
-  </div>
-
-  <div class="story-prompt">
-    🌼 What has helped, even a little?
-  </div>
-
-  <textarea id="storyText" class="journal-textarea"
-    placeholder="You can write freely here... even a few words are enough."></textarea>
-
-</div>
-
-    <br />
-    <button class="journal-clear-btn" onclick="saveStoryDraft()">Save Story Draft</button>
-    <button class="journal-clear-btn" onclick="emailStory()">Email My Story</button>
-    <button class="journal-clear-btn" onclick="clearStoryDraft()">Clear Story Draft</button>
-
-    <div id="savedStoryDisplay" class="journal-past-display" aria-live="polite">
-      No story draft saved yet.
-    </div>
-  </details>
-
-  <details>
-    <summary><span class="summary-label">Before stories are shared publicly <span class="summary-badge">Consent</span></span></summary>
-    <p>
-      Stories should only ever be shared publicly with clear consent. Names, locations, medical details, and identifying information should be removed unless the person has specifically agreed.
-    </p>
-  </details>
-</div>
-    <!-- SUPPORT & COMFORT (combined) -->
-<div id="supportSection" style="display:none;">
-
-  <div class="sub-nav-tabs">
-    <button class="sub-nav-btn sub-nav-btn-active" id="subTabCommunity" onclick="showSupportTab('community')">🌼 Encouragement</button>
-    <button class="sub-nav-btn" id="subTabCalm" onclick="showSupportTab('calm')">🎧 Calm Corner</button>
-    <button class="sub-nav-btn" id="subTabStoriesWall" onclick="showSupportTab('storieswall')">📖 Stories Wall</button>
-  </div>
-
-    <!-- COMMUNITY CORNER -->
-<div id="communitySection">
-
-  <div class="library-section-title">
-    🌼 Community Corner
-  </div>
-
-  <p class="soft-support-text">
-    A gentle space for reflections, encouragement, awareness, and shared humanity 💙
-  </p>
-
-  <div class="community-post">
-
-    <div class="community-post-title">
-      🌿 Today’s Reflection
+    <!-- UNDERSTANDING BEHAVIOUR: educational guide, not an assessment tool -->
+    <div id="behaviourSection" style="display:none;">
+      <div class="library-section-title">🌼 Understanding Behaviour</div>
+      <p class="library-intro">When someone living with dementia seems distressed, their actions may be communicating an unmet need. Choose a situation to explore possible reasons and person-centred approaches.</p>
+      <p class="library-note"><strong>Learning tool:</strong> These are possibilities, not diagnoses. Sudden or significant changes may indicate illness, pain or delirium and need prompt clinical assessment. Follow the person's care plan and your organisation's procedures.</p>
+      <label for="behaviourChoice">What are you noticing?</label><br>
+      <select id="behaviourChoice" onchange="showBehaviourGuide()">
+        <option value="home">Repeatedly asking to go home</option>
+        <option value="care">Becoming distressed during personal care</option>
+        <option value="questions">Asking the same question repeatedly</option>
+        <option value="walking">Walking around or searching for something</option>
+        <option value="meals">Declining food or drinks</option>
+      </select>
+      <div id="behaviourGuide" class="carer-tip-box" aria-live="polite"></div>
+      <details><summary>Pause, notice, respond, review</summary>
+        <p><strong>Pause:</strong> Keep yourself and the person safe; use a calm approach.</p>
+        <p><strong>Notice:</strong> Consider pain, illness, thirst, toileting, environment, communication and the person's history.</p>
+        <p><strong>Respond:</strong> Validate feelings, offer choices, respect consent and adapt your approach.</p>
+        <p><strong>Review:</strong> Share relevant observations with the care team, following agreed recording procedures.</p>
+      </details>
     </div>
 
-    <div class="community-post-text" id="communityReflection">
-      Some days the exhaustion is not physical… it’s emotional.
-      <br><br>
-      Caring carries invisible weight. If today felt heavy, please remember you were never meant to carry it all perfectly 💙
+    <!-- UNDERSTANDING THE PERSON: fictional learning exercise only -->
+    <div id="lifeSection" style="display:none;">
+      <div class="library-section-title">🌼 Understanding the Person – Life Story Builder</div>
+      <p class="library-intro">Person-centred dementia care starts with knowing the individual: their history, relationships, identity, routines and what matters to them. Explore a fictional example or create an invented training profile.</p>
+      <p class="library-note"><strong>Training demonstration only:</strong> Please do not enter real names, diagnoses, addresses, photographs or identifiable care information. This page does not save your entries; they disappear when you refresh or close it. Follow your organisation's consent and information-governance procedures for real life-story work.</p>
+      <button class="btn-soft" type="button" onclick="loadLifeExample()">Load fictional example</button>
+      <button class="btn-soft" type="button" onclick="clearLifeFields()">Clear fields</button>
+      <div class="life-grid">
+        <div><label for="lifeName">Preferred name (fictional)</label><input id="lifeName" placeholder="e.g. Rosa"></div>
+        <div><label for="lifeHome">Home, upbringing & places</label><textarea id="lifeHome" placeholder="Places that hold meaning"></textarea></div>
+        <div><label for="lifePeople">Important people & relationships</label><textarea id="lifePeople" placeholder="People they speak warmly about"></textarea></div>
+        <div><label for="lifeWork">Work, roles & achievements</label><textarea id="lifeWork" placeholder="Work, caring roles, skills, achievements"></textarea></div>
+        <div><label for="lifeInterests">Interests, music & favourite activities</label><textarea id="lifeInterests" placeholder="Favourite songs, hobbies, nature, crafts..."></textarea></div>
+        <div><label for="lifeCulture">Culture, beliefs & traditions</label><textarea id="lifeCulture" placeholder="What matters to their identity and belonging"></textarea></div>
+        <div><label for="lifeRoutine">Comforting routines & preferences</label><textarea id="lifeRoutine" placeholder="What helps them feel settled"></textarea></div>
+        <div><label for="lifeDistress">Things that may cause distress</label><textarea id="lifeDistress" placeholder="Approaches or situations to avoid"></textarea></div>
+        <div><label for="lifeCommunication">Communication & choice</label><textarea id="lifeCommunication" placeholder="How they express preferences; what helps them understand"></textarea></div>
+      </div>
+      <button class="btn-main" type="button" onclick="buildLifeIdeas()">Suggest person-centred moments</button>
+      <div id="lifeIdeas" class="carer-tip-box" aria-live="polite">Choose the fictional example or enter an invented profile, then select the button above.</div>
+      <details><summary>Reflect on your practice</summary>
+        <p>How could this information change the way you greet the person, offer choices or support a difficult moment? Which details would you check with the person rather than assume?</p>
+        <p><strong>Remember:</strong> A life story is a conversation, not a memory test. The person may prefer not to discuss some experiences, and preferences can change.</p>
+      </details>
     </div>
 
-  </div>
 
-  <div class="community-post">
+    <!-- INTERACTIVE MEMORY BOOKCASE -->
+    <section id="bookcaseSection" style="display:none;" aria-labelledby="bookcaseTitle">
+      <h2 class="library-section-title" id="bookcaseTitle">📚 The Interactive Memory &amp; Emotional Bookcase</h2>
+      <p class="library-intro">Explore Rosa's story through a teaching analogy. Select any book to learn more about that memory, then try the demonstration and reflection.</p>
+      <p class="bookcase-note"><strong>Important:</strong> This is a simplified learning analogy, not a medical model. Dementia does not remove memories in a predictable order. Different conditions affect memory differently, and people may recall both recent and older experiences in varying ways.</p>
+      <div class="bookcase-frame" aria-label="Three shelves of clickable memory books">
+        <div class="bookcase-shelf">
+          <h3>Top shelf · More recent experiences</h3>
+          <div class="book-row">
+            <button type="button" class="memory-book" data-book="tea" onclick="openMemoryBook('tea')">☕<br>Tea in the conservatory</button>
+            <button type="button" class="memory-book" data-book="visit" onclick="openMemoryBook('visit')">💙<br>A recent family visit</button>
+          </div>
+        </div>
+        <div class="bookcase-shelf">
+          <h3>Middle shelf · Adult life</h3>
+          <div class="book-row">
+            <button type="button" class="memory-book" data-book="cafe" onclick="openMemoryBook('cafe')">🍰<br>Working in a café</button>
+            <button type="button" class="memory-book" data-book="family" onclick="openMemoryBook('family')">❤️<br>Raising a family</button>
+          </div>
+        </div>
+        <div class="bookcase-shelf">
+          <h3>Bottom shelf · Earlier experiences</h3>
+          <div class="book-row">
+            <button type="button" class="memory-book" data-book="liverpool" onclick="openMemoryBook('liverpool')">🏡<br>Growing up in her hometown</button>
+            <button type="button" class="memory-book" data-book="leaves" onclick="openMemoryBook('leaves')">💬<br>Sharing stories with friends</button>
+          </div>
+        </div>
+      </div>
+      <div class="bookcase-feedback" id="memoryBookFeedback" role="status" aria-live="polite">Select a book to explore Rosa's story.</div>
+      <button class="btn-main" type="button" onclick="demonstrateMemoryChange()">Show an example of memory difficulties</button>
+      <button class="btn-soft" type="button" onclick="resetMemoryBooks()">Restore all books</button>
+      <p class="bookcase-note">The faded books illustrate possible difficulty retrieving a memory; they do <strong>not</strong> mean the memory has vanished. This demonstration is illustrative, not a prediction about Rosa or anyone else.</p>
+      <div class="carer-quote-box">
+        <h3>❤️ The emotional bookcase</h3>
+        <p>Imagine Rosa enjoying a warm visit from her family. Later, she might not remember the visit itself, yet still feel reassured or content. Emotional responses can sometimes outlast recall of the event, although this varies.</p>
+        <p><strong>Care lesson:</strong> The value of a kind interaction isn't measured by whether someone can recall it later. Notice how the person responds in the moment, and respect their preferences.</p>
+      </div>
+      <div class="bookcase-question">
+        <h3>🌼 Your turn: Reflect and choose</h3>
+        <p><strong>Rosa cannot remember that her family visited earlier. Was the visit still meaningful?</strong></p>
+        <button type="button" onclick="answerBookcaseQuestion('yes')">Yes — the connection and comfort in the moment still matter.</button>
+        <button type="button" onclick="answerBookcaseQuestion('no')">No — if she cannot remember it, the visit had no value.</button>
+        <button type="button" onclick="answerBookcaseQuestion('depends')">Only if she can remember the visit the next day.</button>
+        <div id="bookcaseAnswer" class="bookcase-feedback" role="status" aria-live="polite">Choose an answer to see feedback.</div>
+      </div>
+      <details>
+        <summary>Putting it into practice · What would you do?</summary>
+        <p>Rosa appears unsettled. You know she enjoys family time, gentle banter, and tea in the conservatory, but dislikes sudden movements and loud noise.</p>
+        <p>Consider approaching calmly, checking for pain or discomfort, offering a choice, and asking whether she'd like to talk about her hometown or sit somewhere quieter. Let Rosa guide the interaction; do not assume a memory prompt will always be welcome.</p>
+        <p><strong>Reflect:</strong> What would you notice in her face, voice and body language to tell you whether your approach is helping?</p>
+      </details>
+    </section>
+
+    <!-- INTERACTIVE CARE SCENARIOS -->
+    <section id="scenariosSection" style="display:none;" aria-labelledby="scenariosTitle">
+      <h2 class="library-section-title" id="scenariosTitle">🌼 Dementia Care Scenarios</h2>
+      <p class="library-intro">Five realistic learning situations. Read each one, choose what you would try <em>first</em>, and discover the reasoning behind a person-centred response. These are fictional training situations, not clinical instructions.</p>
+      <p class="scenario-note"><strong>Before you begin:</strong> Always consider immediate safety, the person's wishes, communication needs and their individual care plan. Sudden confusion or a marked change in behaviour can indicate delirium or illness and needs prompt clinical assessment. In an emergency, call 999.</p>
+      <div class="scenario-progress" id="scenarioProgress" role="status" aria-live="polite">Scenarios explored: 0 of 5</div>
+      <div id="scenarioCards"></div>
+      <button class="btn-soft" type="button" onclick="resetScenarios()">Start the scenarios again</button>
+      <details>
+        <summary>Reflect on your practice</summary>
+        <p>Which response would you be most likely to use in your setting? What might you need to adapt for someone's history, communication, culture or current wishes?</p>
+        <p>Think about what you might try next time. Do not enter identifying details about a real person.</p>
+      </details>
+    </section>
 
-    <div class="community-post-title">
-      💛 Gentle Reminder
-    </div>
 
-   <div class="community-post-text" id="communityReminder">
-      You are allowed to grieve the changes while still loving the person deeply.
-    </div>
-
-  </div>
-
-  <div class="community-post">
-
-    <div class="community-post-title">
-      🌼 From Odette
-    </div>
-
-   <div class="community-post-text" id="communityOdette">
-      Dementia changes many things… but connection, comfort, and kindness still matter enormously.
-      <br><br>
-      Even on difficult days, your presence matters more than perfection.
-    </div>
-
-  </div>
-
-</div>
-    <!-- CALM CORNER -->
-<div id="calmSection" style="display:none;">
-
-  <div class="library-section-title">
-    🎧 Calm Corner
-  </div>
-
-  <p class="soft-support-text">
-    A gentle pause for difficult moments 
-  </p>
-<div class="community-post">
-
- <div class="community-post">
-  <div class="community-post-title">
-    🌧 Rain & Cosy Sounds
-  </div>
-  <div class="community-post-text">
-    Gentle rain, calming ambience, and cosy sounds for rest, reflection, and emotional breathing space 
-    <br><br>
-    <a class="journal-clear-btn"
-       href="https://youtube.com/playlist?list=PL8nmOTSQLWKSDMezVitfO4gZKRxxxAbl8&si=KUphvniJkH0ACTig"
-       target="_blank">
-       🎧 Play Rain Sounds
-    </a>
-  </div>
-</div>
-
-<div class="community-post">
-  <div class="community-post-title">
-    🌊 Ocean Waves
-  </div>
-  <div class="community-post-text">
-    Gentle ocean waves and flowing water sounds to help quiet busy thoughts and create a calmer space 
-    <br><br>
-    <a class="journal-clear-btn"
-       href="https://youtube.com/playlist?list=PL8nmOTSQLWKTbXyLWXD9N-sMxDnMKl-O2&si=V2Vy8V-SeZsnOoot"
-       target="_blank">
-       🌊 Play Ocean Waves
-    </a>
-  </div>
-</div>
-
-<div class="community-post">
-  <div class="community-post-title">
-    🎹 Calm Piano
-  </div>
-  <div class="community-post-text">
-    Soft piano music for emotional rest, quiet reflection, journaling, and slower moments of calm 💙
-    <br><br>
-    <a class="journal-clear-btn"
-       href="https://youtube.com/playlist?list=PL8nmOTSQLWKTNTVRh_s8rGvJySl9sXqXt&si=KgTzX8QUPT-EIp48"
-       target="_blank">
-       🎹 Play Calm Piano
-    </a>
-  </div>
-</div>
-
-<div class="community-post">
-  <div class="community-post-title">
-    🌙 Sleep & Rest
-  </div>
-  <div class="community-post-text">
-    Gentle sounds and calming ambience for rest, emotional decompression, and quieter evenings 🌙
-    <br><br>
-    <a class="journal-clear-btn"
-       href="https://youtube.com/playlist?list=PL8nmOTSQLWKSTMURO1ublji5AzWfcK1N2&si=cdTKNbjYV-dApmRN"
-       target="_blank">
-       🌙 Play Sleep & Rest
-    </a>
-  </div>
-</div>
-
-<div class="community-post">
-  <div class="community-post-title">
-    💙 Reflection & Breathing
-  </div>
-  <div class="community-post-text">
-    Gentle breathing music and calming reflective sounds to help slow racing thoughts and create emotional breathing space 🌿
-    <br><br>
-    <a class="journal-clear-btn"
-       href="https://youtube.com/playlist?list=PL8nmOTSQLWKSGS5FDBTaSXed7meEirP_u&si=Zi5dUjxdreMUsqoG"
-       target="_blank">
-       💙 Play Reflection & Breathing
-    </a>
-  </div>
-</div>
-    <div class="community-post-title">
-      🌿 Breathe With Me
-    </div>
-
-   <div class="community-post-text" id="calmBreathing">
-      Breathe in slowly for 4…
-      <br>
-      Hold gently for 2…
-      <br>
-      Breathe out slowly for 6…
-      <br><br>
-      Repeat softly a few times.
-    </div>
-
-  </div>
-
-  <div class="community-post">
-
-    <div class="community-post-title">
-      🌼 Grounding Reset
-    </div>
-
-   <div class="community-post-text" id="calmGrounding">
-      Name:
-      <br><br>
-      • 5 things you can see
-      <br>
-      • 4 things you can feel
-      <br>
-      • 3 things you can hear
-      <br>
-      • 2 things you can smell
-      <br>
-      • 1 thing you can taste
-    </div>
-
-  </div>
-
-  <div class="community-post">
-
-    <div class="community-post-title">
-      💙 A Gentle Reminder
-    </div>
-
-   <div class="community-post-text" id="calmReminder">
-      You do not need to solve everything right now.
-      <br><br>
-      Sometimes the bravest thing is simply pausing for a moment and breathing.
-    </div>
-
-  </div>
-
-  <div class="community-post">
-
-    <div class="community-post-title">
-      🌼 Gentle Affirmation
-    </div>
-
-   <div class="community-post-text" id="toolboxAffirmation">
-      You are doing enough.<br><br>
-      Even small acts of care still matter deeply.
-    </div>
-
-  </div>
-
-  <div class="community-post">
-
-    <div class="community-post-title">
-      💧 Gentle Reminder
-    </div>
-
-    <div class="community-post-text">
-      Have you had water recently?<br><br>
-      Sometimes exhaustion feels heavier when we are dehydrated or running on empty 💙
-    </div>
-
-  </div>
-
-</div>
-    <!-- MEMORY STORIES WALL -->
-<div id="storieswallSection" style="display:none;">
-
-  <div class="library-section-title">
-    📖 Memory Stories Wall
-  </div>
-
-  <p class="soft-support-text">
-    Shared moments, reflections, and experiences from people walking similar paths 💙
-  </p>
-
-  <div class="community-post">
-
-    <div class="community-post-title">
-      🌿 Anonymous Story
-    </div>
-
-    <div class="community-post-text">
-      Mum forgot my name today.
-      <br><br>
-      I smiled and gently reminded her who I was, but later I cried in the kitchen where nobody could see.
-      <br><br>
-      Dementia can be heartbreaking and beautiful in the same breath.
-    </div>
-
-  </div>
-
-  <div class="community-post">
-
-    <div class="community-post-title">
-      💛 Shared Memory
-    </div>
-
-    <div class="community-post-text">
-      Dad barely spoke most of the afternoon.
-      <br><br>
-      Then Vera Lynn started playing and suddenly he sang every single word.
-      <br><br>
-      Music reaches places dementia cannot always touch.
-    </div>
-
-  </div>
-
-  <div class="community-post">
-
-    <div class="community-post-title">
-      🌼 Gentle Truth
-    </div>
-
-    <div class="community-post-text">
-      Sometimes carers look “fine” because they’ve become experts at surviving difficult days quietly.
-    </div>
-
-  </div>
-
-  <details>
-    <summary>
-      <span class="summary-label">
-        Sharing stories safely
-        <span class="summary-badge">Consent & privacy</span>
-      </span>
-    </summary>
-
-    <p>
-      Stories shared publicly should always protect privacy and dignity.
-      Names, locations, and identifying details should only be included with clear consent.
-    </p>
-
-  </details>
-
-</div>
-    <!-- END STORIES WALL -->
-
-</div>
-    <!-- END SUPPORT & COMFORT -->
-
-    <!-- CALENDAR -->
-<div id="calendarSection" style="display:none;">
-
-  <div class="library-section-title">
-    📅 Calendar & Gentle Reminders
-  </div>
-
-  <p class="soft-support-text">
-    A simple place to save appointments, routines, and gentle reminders 💙
-  </p>
-
-  <div class="community-post">
-
-    <div class="community-post-title" id="calendarFormTitle">
-      Add a reminder
-    </div>
-
-    <div class="community-post-text">
-
-      <label for="calendarTitle">What is it for?</label>
-      <input id="calendarTitle" class="calendar-input" type="text" placeholder="GP appointment, medication review, family visit...">
-
-      <label for="calendarDate">Date</label>
-      <input id="calendarDate" class="calendar-input" type="date">
-
-      <label for="calendarTime">Time</label>
-      <input id="calendarTime" class="calendar-input" type="time">
-
-      <label for="calendarNotes">Notes</label>
-      <textarea id="calendarNotes" class="journal-textarea" placeholder="Anything useful to remember..."></textarea>
-
-      <button class="journal-clear-btn" id="calendarSaveBtn" onclick="saveCalendarReminder()">
-        💙 Save Reminder
-      </button>
-
-      <button class="journal-clear-btn" id="calendarCancelEditBtn" onclick="cancelEditReminder()" style="display:none;">
-        Cancel Edit
-      </button>
-
-    </div>
-
-  </div>
-
-  <div class="community-post">
-    
-<div class="community-post">
-
-  <div class="community-post-title" id="calendarMonthTitle">
-    Month View
-  </div>
-  <div class="calendar-month-controls">
-  <button class="journal-clear-btn" onclick="changeCalendarMonth(-1)">⬅️ Previous Month</button>
-  <button class="journal-clear-btn" onclick="changeCalendarMonth(1)">Next Month ➡️</button>
-</div>
-
-  <div class="calendar-grid" id="calendarGrid">
-    Calendar loading...
-  </div>
-  <div id="selectedCalendarDay" class="calendar-selected-day" aria-live="polite">
-  Tap a day with a dot to view reminders.
-</div>
-
-</div>
-    <div class="community-post-title">
-      Upcoming reminders
-    </div>
-
-    <div id="calendarList" class="community-post-text" aria-live="polite">
-      No reminders saved yet.
-    </div>
-
-  </div>
-
-</div>
     <!-- CRISIS HELP -->
     <div id="crisisSection" style="display:none;">
       <div class="library-section-title">
@@ -2537,9 +1136,6 @@ Even small moments matter 🌿
         </svg>
         Crisis Help & Support
       </div>
-      <p class="soft-support-text">
-It’s okay if today feels heavy. Please don’t carry it alone 🤍
-</p>
 
       <p class="library-intro">
         If you’re feeling overwhelmed, unsafe, or like you can’t cope right now, you don’t have to carry it alone.
@@ -2574,7 +1170,10 @@ It’s okay if today feels heavy. Please don’t carry it alone 🤍
 
       <details>
         <summary><span class="summary-label">Dementia-specific support <span class="summary-badge">Advice</span></span></summary>
-        <p><strong>Alzheimer’s Society Dementia Support Line:</strong> 0333 150 3456.</p>
+        <ul>
+          <li><strong>Alzheimer’s Society Dementia Support Line:</strong> 0333 150 3456.</li>
+          <li><strong>Dementia UK Admiral Nurse Dementia Helpline:</strong> 0800 888 6678 (free). Specialist dementia nurses: Monday–Friday 9am–9pm; weekends and bank holidays 9am–5pm.</li>
+        </ul>
       </details>
 
       <details>
@@ -2584,112 +1183,453 @@ It’s okay if today feels heavy. Please don’t carry it alone 🤍
         <p><strong>3)</strong> Say: “This is a hard moment. I am not alone. I can get support.”</p>
       </details>
     </div>
+
+
+    <!-- RESOURCE HUB: general educational materials, fictional examples only -->
+    <section id="resourcesSection" style="display:none" aria-labelledby="resourcesTitle">
+      <h2 id="resourcesTitle" class="library-section-title">🌷 Resource Hub &amp; Printable Activities</h2>
+      <p class="library-intro">Practical, person-centred ideas for families, friends and carers to adapt sensitively for everyday life. Select <strong>Print worksheet</strong> to create a printer-friendly page.</p>
+      <p class="library-note">These resources are general educational guidance, not a substitute for individual assessment, care plans, clinical advice or local safeguarding procedures. Avoid recording identifiable personal or health information in this browser.</p>
+      <div id="resourceCards" class="resource-grid"></div>
+      <h3 class="library-section-title">🌼 Meaningful Moments Activity Generator</h3>
+      <div class="resource-form">
+        <p>Choose an interest and the level of support that feels appropriate today. Suggestions are starting points, not prescriptions: always ask, observe, adapt and respect the person's choice to decline.</p>
+        <label for="resourceInterest">What does the person enjoy?</label>
+        <select id="resourceInterest"><option value="family">Family stories &amp; reminiscence</option><option value="music">Music &amp; singing</option><option value="gardening">Gardening &amp; nature</option><option value="food">Cooking &amp; food</option><option value="reading">Reading &amp; stories</option><option value="creative">Creative activities</option></select>
+        <label for="resourceSupport">What support might be helpful right now?</label>
+        <select id="resourceSupport"><option value="independent">Prefers to take the lead</option><option value="some">Enjoys doing things together</option><option value="high">Benefits from gentle, hands-on support</option></select>
+        <div class="learning-actions" style="margin-top:15px"><button type="button" class="btn-main" onclick="generateMeaningfulMoment()">Suggest meaningful moments</button><button type="button" class="btn-soft" onclick="printMeaningfulMoment()">Print suggestions</button></div>
+        <div id="resourceMomentOutput" class="resource-output" role="status" aria-live="polite">Your activity suggestions will appear here.</div>
+      </div>
+      <h3 class="library-section-title">🔗 Trusted dementia information &amp; support</h3>
+      <p class="library-note">External links open in a new tab. Check the latest advice and contact details with each organisation.</p>
+      <ul class="resource-links">
+        <li><a href="https://www.alzheimers.org.uk/" target="_blank" rel="noopener noreferrer">Alzheimer's Society</a> — dementia information, practical advice and support.</li>
+        <li><a href="https://www.dementiauk.org/" target="_blank" rel="noopener noreferrer">Dementia UK</a> — Admiral Nurse information and family support.</li>
+        <li><a href="https://www.nhs.uk/conditions/dementia/" target="_blank" rel="noopener noreferrer">NHS dementia information</a> — health information and care guidance.</li>
+        <li><a href="https://www.ageuk.org.uk/" target="_blank" rel="noopener noreferrer">Age UK</a> — support and information for older people and carers.</li>
+      </ul>
+    </section>
+
+    <section id="practicalSection" style="display:none" aria-labelledby="practicalTitle">
+      <h2 id="practicalTitle" class="library-section-title">🏡 Everyday Dementia Tips</h2>
+      <p class="library-intro">Practical, printable ideas for families and carers. Dementia affects everyone differently: follow the person's preferences and adapt as their needs change.</p>
+      <div class="everyday-grid">
+<article class="everyday-card" id="guide-story"><h3>📖 Creating a Life Story Book</h3><p>A life story book can celebrate identity, support connection and help others understand what matters to someone.</p><ol>
+<li>Ask the person whether they want to make a book and what they would like included; respect privacy and consent.</li>
+<li>Use a simple scrapbook, folder or digital album, with clear headings, large text and a few photos per page.</li>
+<li>Explore important people, places, music, jobs, hobbies, celebrations, beliefs and favourite everyday comforts.</li>
+<li>Use open invitations such as “Tell me about this picture” rather than testing memory or insisting on dates.</li>
+<li>Include the present as well as the past: current likes, routines, relationships and sources of reassurance.</li>
+<li>Ask permission before sharing stories or photographs, and avoid exposing private details about others.</li>
+<li>Follow the person’s lead: skip upsetting topics, keep sessions short and update the book when wishes change.</li>
+</ol><div class="everyday-alert"><strong>Remember:</strong> A life story book should be an invitation, never a test of memory.</div><button type="button" class="btn-soft" onclick="printPracticalGuide('story')">🖨️ Print these tips</button></article>
+<article class="everyday-card" id="guide-home"><h3>🏠 Making Home More Dementia-Friendly</h3><p>Small adjustments can support independence, comfort and safety while keeping a home familiar.</p><ol>
+<li>Use even lighting, reduce glare and harsh shadows, and consider gentle night-lights on routes to the toilet.</li>
+<li>Keep walkways clear; check loose rugs, cables and clutter that could cause trips.</li>
+<li>Consider clear labels or pictures on cupboards and doors if the person finds them useful.</li>
+<li>Use contrasting colours for items such as toilet seats, crockery or light switches where helpful.</li>
+<li>Keep familiar belongings and frequently used items in predictable places; avoid changing too much at once.</li>
+<li>Check smoke alarms, kitchen safety and whether grab rails or an occupational therapy assessment might help.</li>
+<li>Involve the person in changes and respect their freedom and choices; do not restrict movement without proper assessment.</li>
+<li>If there is a risk the person could become lost, consider completing a Herbert Protocol form with your local police force in advance.</li>
+</ol><div class="everyday-alert"><strong>Remember:</strong> Adapt the home with the person, not just for them.</div><button type="button" class="btn-soft" onclick="printPracticalGuide('home')">🖨️ Print these tips</button></article>
+<article class="everyday-card" id="guide-food"><h3>🍎 Encouraging Eating &amp; Drinking</h3><p>Dementia can affect appetite, attention, recognising food and sometimes swallowing. Offer support without pressure.</p><ol>
+<li>Offer preferred foods and drinks, respecting cultural choices, dietary needs and familiar mealtimes.</li>
+<li>Keep meals relaxed and unhurried; reduce distractions and offer company if welcome.</li>
+<li>Try small frequent meals or suitable snacks; finger foods may help some people eat independently.</li>
+<li>Use plates and cups that contrast with the table and present fewer items at once if this helps.</li>
+<li>Offer drinks regularly and keep a suitable drink within reach; follow any prescribed fluid restrictions.</li>
+<li>Check for pain, dental problems, ill-fitting dentures, constipation or medication side effects.</li>
+<li>If coughing, choking, a wet-sounding voice or swallowing difficulty occurs, seek professional assessment; do not change textures or thicken drinks without advice.</li>
+</ol><div class="everyday-alert"><strong>Remember:</strong> Seek medical advice for reduced intake, weight loss, dehydration or swallowing concerns. Choking is an emergency: call 999.</div><button type="button" class="btn-soft" onclick="printPracticalGuide('food')">🖨️ Print these tips</button></article>
+<article class="everyday-card" id="guide-sleep"><h3>🌙 Routines, Sleep &amp; Late-Day Distress</h3><p>Some people experience increased confusion, restlessness or anxiety later in the day (sometimes called sundowning). Not everyone does.</p><ol>
+<li>Try a reassuring rhythm for waking, meals, activity and bedtime, while remaining flexible.</li>
+<li>Encourage daylight and suitable activity during the day to support the sleep–wake cycle.</li>
+<li>Notice patterns: fatigue, pain, hunger, needing the toilet, noise or shadows may contribute to distress.</li>
+<li>Before dusk, switch on lights and reduce confusing shadows; make evenings quieter and less busy.</li>
+<li>Offer comfort such as familiar music, a calming activity or a warm drink if appropriate.</li>
+<li>Consider late caffeine, long naps, discomfort and medication timing; discuss concerns with a clinician.</li>
+<li>Acknowledge feelings and reassure rather than argue or insist the person must go to sleep.</li>
+</ol><div class="everyday-alert"><strong>Remember:</strong> Sudden or markedly worse confusion or behaviour change needs prompt medical assessment, including checking for delirium. Ask a clinician before using sleep medicines or supplements.</div><button type="button" class="btn-soft" onclick="printPracticalGuide('sleep')">🖨️ Print these tips</button></article>
+</div><p class="library-note">These tips provide general information, not individual medical advice. For further support visit <a href="https://www.alzheimers.org.uk/" target="_blank" rel="noopener noreferrer">Alzheimer's Society</a> or <a href="https://www.dementiauk.org/" target="_blank" rel="noopener noreferrer">Dementia UK</a>.</p></section>
+    <!-- QUICK SUPPORT -->
+    <section id="quickhelpSection" style="display:none" aria-labelledby="quickhelpTitle">
+      <h2 id="quickhelpTitle">🆘 What Should I Do If…?</h2>
+      <p>Choose a situation for ideas you can try. These are starting points, not a diagnosis. Everyone's needs and preferences are different.</p>
+      <p class="tap-hint">▸ Tap or click a situation to open it.</p>
+      <div class="guide-grid">
+        <details class="guide-item"><summary>They keep asking to go home</summary><div class="guide-answer"><p><strong>Why it might happen:</strong> They may be looking for a sense of safety, familiarity or belonging, even when already at home.</p><p><strong>What to try:</strong> Acknowledge the feeling: “You sound like you miss home.” Ask about home, offer reassurance and a familiar activity. Check for discomfort or an unmet need.</p><p><strong>What to avoid:</strong> Avoid arguing about where they are or repeatedly correcting them.</p><p><strong>When to get help:</strong> If this is new, persistent or accompanied by distress, ask their care team or GP for advice.</p></div></details>
+        <details class="guide-item"><summary>They do not recognise me</summary><div class="guide-answer"><p><strong>Why it might happen:</strong> Recognition can change. Familiar voices, gestures or feelings may still bring comfort.</p><p><strong>What to try:</strong> Introduce yourself gently without testing memory. Speak warmly, give time and follow their cues.</p><p><strong>What to avoid:</strong> Avoid asking “Don’t you know who I am?” or insisting they remember.</p><p><strong>When to get help:</strong> Seek advice if the change is sudden or comes with other new symptoms.</p></div></details>
+        <details class="guide-item"><summary>They resist personal care</summary><div class="guide-answer"><p><strong>Why it might happen:</strong> They may feel embarrassed, frightened, cold, in pain or unsure what is happening.</p><p><strong>What to try:</strong> Ask permission, explain one step at a time, offer choices and privacy, and try again later if safe. Check for pain.</p><p><strong>What to avoid:</strong> Avoid rushing, arguing or forcing care.</p><p><strong>When to get help:</strong> Ask a professional for help if essential care cannot be provided safely or the change is new.</p></div></details>
+        <details class="guide-item"><summary>They become distressed or agitated</summary><div class="guide-answer"><p><strong>Why it might happen:</strong> Noise, pain, fatigue, fear, illness or an unmet need may be contributing.</p><p><strong>What to try:</strong> Keep your voice calm, give space, check comfort and reduce stimulation. Look for patterns and ask what would help.</p><p><strong>What to avoid:</strong> Avoid confrontation, crowding or restraining the person except where immediately necessary for safety and lawful.</p><p><strong>When to get help:</strong> Seek prompt assessment for sudden changes; call emergency services if anyone is in immediate danger.</p></div></details>
+        <details class="guide-item"><summary>They try to leave or become lost</summary><div class="guide-answer"><p><strong>Why it might happen:</strong> They may be looking for someone, following an old routine or seeking fresh air.</p><p><strong>What to try:</strong> Ask where they want to go and why; offer company or a safe walk if appropriate. Agree a plan with the person and supporters.</p><p><strong>Plan ahead:</strong> Consider filling in a <strong>Herbert Protocol</strong> form in advance. It records key information (a recent photo, description, medical needs, places they might head for) that you can hand straight to the police if the person goes missing. It is used by police forces across Wales, including North Wales Police and Dyfed-Powys Police; check your local force's website for the form.</p><p><strong>What to avoid:</strong> Avoid automatically locking them in or using restrictions without proper assessment and legal safeguards.</p><p><strong>When to get help:</strong> If someone is missing and at risk, contact police immediately; in an emergency call 999. Tell the call handler if you have a Herbert Protocol form ready.</p></div></details>
+        <details class="guide-item"><summary>They eat or drink much less</summary><div class="guide-answer"><p><strong>Why it might happen:</strong> Illness, pain, low mood, changes in taste, swallowing problems or difficulties recognising food may contribute.</p><p><strong>What to try:</strong> Offer preferred foods and drinks in a calm setting, smaller portions and help where welcomed. Watch for dehydration.</p><p><strong>What to avoid:</strong> Avoid pressure or assuming refusal is simply part of dementia.</p><p><strong>When to get help:</strong> Seek prompt clinical advice for dehydration, weight loss, choking or swallowing problems; call 999 for severe choking.</p></div></details>
+        <details class="guide-item"><summary>They are awake at night</summary><div class="guide-answer"><p><strong>Why it might happen:</strong> Sleep can be affected by pain, needing the toilet, changes to the body clock, medicines or an unsettled environment.</p><p><strong>What to try:</strong> Try regular daytime light and activity, a calm evening routine, comfortable lighting and a check for unmet needs.</p><p><strong>What to avoid:</strong> Avoid arguing or giving sleep medicines without clinical advice.</p><p><strong>When to get help:</strong> Discuss ongoing sleep problems with a GP; sudden confusion needs urgent assessment.</p></div></details>
+        <details class="guide-item"><summary>Their confusion suddenly gets worse</summary><div class="guide-answer"><p><strong>Why it might happen:</strong> A sudden change may be delirium or another medical problem rather than progression of dementia.</p><p><strong>What to try:</strong> Stay with them if safe, note when the change started and any other symptoms, and arrange urgent medical assessment.</p><p><strong>What to avoid:</strong> Do not assume it is normal dementia progression or wait several days to see if it passes.</p><p><strong>When to get help:</strong> Seek urgent medical help via NHS 111 or an urgent care service; call 999 for stroke signs, severe illness or immediate danger.</p></div></details>
+      </div>
+      <div class="practical-alert"><strong>Urgent safety note:</strong> New, sudden confusion needs urgent medical assessment. If there is immediate danger or a life-threatening emergency, call 999. For non-emergency medical advice in the UK, use your local NHS service (111 in England and Wales).</div>
+    </section>
+    <!-- LIVING WELL -->
+    <section id="livingwellSection" style="display:none" aria-labelledby="livingwellTitle">
+      <h2 id="livingwellTitle">🌸 Living Well, Your Way</h2>
+      <p><strong>A dementia diagnosis does not take away who you are.</strong> You have interests, relationships, preferences and the right to be involved in decisions about your life.</p>
+      <div class="living-cards">
+        <article><h3>💜 Keep doing what you enjoy</h3><p>Music, gardening, cooking, walking, faith, art or time with friends can still matter. Activities can be adapted to suit how you feel today.</p></article>
+        <article><h3>🗓️ Make everyday life easier</h3><p>A calendar, clearly labelled drawers, a familiar routine or phone reminders may help. Choose tools that work for you.</p></article>
+        <article><h3>🗣️ Tell people what helps</h3><p>You can ask people to speak clearly, give you time, explain one thing at a time or write things down. Your preferences matter.</p></article>
+        <article><h3>🤝 Stay connected</h3><p>Keep in touch with people you enjoy spending time with. Ask about local dementia-friendly activities or peer-support groups if you'd like to join one.</p></article>
+        <article><h3>🌿 Look after your wellbeing</h3><p>Rest, movement, food, drink and time outdoors may support wellbeing. Speak with a healthcare professional about changes that worry you.</p></article>
+        <article><h3>🧭 Be part of decisions</h3><p>Tell trusted people what matters to you and how you want to be supported. You can ask for help planning ahead while staying involved as much as possible.</p></article>
+      </div>
+      <p class="practical-alert"><strong>Your pace, your choices:</strong> You do not have to try everything. Pick one small idea that feels useful to you.</p>
+      <button type="button" class="btn-main" onclick="showSection('resources')">Explore activities and resources →</button>
+    </section>
+    <!-- ABOUT -->
+    <section id="aboutSection" style="display:none" aria-labelledby="aboutTitle">
+      <h2 id="aboutTitle">💙 About Forget Me Not</h2>
+      <p><strong>Forget Me Not</strong> is a free-to-explore digital dementia companion created to make practical information, gentle activities and everyday support easier to find.</p>
+      <p>It is designed for people living with dementia, families, unpaid carers and anyone who wants to understand dementia better.</p>
+      <h3>🌼 What you'll find here</h3>
+      <p>Explore dementia information, conversation starters, person-centred life stories, the Memory Bookcase, everyday care tips, meaningful activities and support for families.</p>
+      <h3>❤️ Our approach</h3>
+      <p>Every person is more than a diagnosis. We focus on dignity, choice, connection and what matters to the individual. Dementia affects everyone differently.</p>
+      <div class="facebook-community" aria-label="Forget Me Not Facebook community">
+        <h3>🌼 Join Our Forget Me Not Community 💜</h3>
+        <p>You don't have to navigate dementia alone. Connect with others, share experiences and find encouragement in our Facebook community.</p>
+        <a class="facebook-community-link" href="https://www.facebook.com/share/g/19oipoC3ES/" target="_blank" rel="noopener noreferrer">💙 Visit Our Facebook Community ↗</a>
+        <p class="facebook-community-small">Opens Facebook in a new tab. A Facebook account may be needed to join the group.</p>
+      </div>
+      <h3>🔒 A note about privacy</h3>
+      <p>Rosa is a fictional example. Please do not enter real names, diagnoses or private care information on a shared device. Some features may store entries in this browser; clearing browser data can remove them. This is not a confidential care-record system.</p>
+      <h3>🩺 Important information</h3>
+      <p>This companion offers general information and ideas, not a diagnosis or personalised medical advice. Seek qualified professional support for health or safety concerns. In an emergency, call 999.</p>
+      <p>For further information, visit <a href="https://www.alzheimers.org.uk/" target="_blank" rel="noopener noreferrer">Alzheimer's Society</a> or <a href="https://www.dementiauk.org/" target="_blank" rel="noopener noreferrer">Dementia UK</a>.</p>
+    </section>
+    <!-- FAMILY & CARER SUPPORT -->
+    <section id="familySection" style="display:none" aria-labelledby="familyTitle">
+      <h2 id="familyTitle" class="library-section-title">❤️ Family &amp; Carer Support Corner</h2>
+      <p class="library-intro">A welcoming space for partners, relatives, friends and unpaid carers. You do not have to know all the answers to offer kindness, dignity and connection.</p>
+      <div class="family-highlight"><strong>🌼 You matter too.</strong><p>Supporting someone living with dementia can bring love, laughter, uncertainty and exhaustion — sometimes all in one day. Asking for help is a sensible part of caring.</p></div>
+      <div class="family-grid">
+        <article class="family-card"><h3>💙 When things feel overwhelming</h3><p>Focus on immediate safety. Reduce demands where you can, take a moment to breathe, and ask someone you trust for practical support. If you're worried you cannot keep yourself or someone else safe, seek urgent help.</p><button type="button" class="btn-soft" onclick="showSection('crisis')">Find support now</button></article>
+        <article class="family-card"><h3>🌷 When someone doesn't recognise you</h3><p>It can be painful when a familiar face seems unfamiliar. Introduce yourself gently, use a reassuring tone and follow the person's response. Connection can still be meaningful without testing recognition.</p></article>
+        <article class="family-card"><h3>☕ Looking after yourself</h3><p>Notice when you are tired, isolated or running out of patience. Consider a small break, talking to a friend, or asking your GP, local council or carers' service about support and respite options.</p></article>
+        <article class="family-card"><h3>💬 Changes in relationships</h3><p>Roles and conversations may change over time. It is normal to have mixed feelings. Keep involving the person in decisions wherever possible and look for shared moments that feel good for both of you.</p></article>
+        <article class="family-card"><h3>🧠 When behaviour changes</h3><p>Ask what the person might be communicating: discomfort, pain, fear, noise, a need for rest or something else. A sudden change in confusion or alertness needs prompt medical assessment.</p><button type="button" class="btn-soft" onclick="showSection('behaviour')">Explore possible needs</button></article>
+        <article class="family-card"><h3>🌼 Small moments of connection</h3><p>A favourite song, a shared cup of tea, watching birds or looking at a photo can be enough. Offer a choice, adapt to how the person feels today, and respect a wish to stop.</p><button type="button" class="btn-soft" onclick="showSection('resources')">Find activity ideas</button></article>
+      </div>
+      <h3 class="library-section-title">🤝 Where to find more support</h3>
+      <p>For dementia information and family support, explore <a href="https://www.alzheimers.org.uk/" target="_blank" rel="noopener noreferrer">Alzheimer's Society</a> and <a href="https://www.dementiauk.org/" target="_blank" rel="noopener noreferrer">Dementia UK</a>. For practical support and carers' assessments, contact your local council. If you're worried about your own health, contact your GP.</p>
+      <p class="library-note"><strong>Important:</strong> This companion offers general information, not a diagnosis or individual medical advice. For immediate danger call 999. For urgent but non-emergency medical advice in the UK, contact the appropriate local NHS urgent-care service.</p>
+    </section>
   </div>
 
   <script>
-   function showSection(section){
-  const comp = document.getElementById("companionSection");
-  const tool = document.getElementById("toolkitSection");
-  const lib = document.getElementById("librarySection");
-  const crisis = document.getElementById("crisisSection");
-  const stories = document.getElementById("storiesSection");
-  const support = document.getElementById("supportSection");
-     const cal = document.getElementById("calendarSection");
 
-  const tabComp = document.getElementById("tabCompanion");
-  const tabTool = document.getElementById("tabToolkit");
-  const tabLib = document.getElementById("tabLibrary");
-  const tabCrisis = document.getElementById("tabCrisis");
-  const tabStories = document.getElementById("tabStories");
-  const tabSupport = document.getElementById("tabSupport");
-const tabCalendar = document.getElementById("tabCalendar");
+    // Memory bookcase: fictionalised training examples, no personal data saved.
+    const memoryBookDescriptions = {
+      tea: "A recent cup of tea in the conservatory may be harder to recall later. Ask what feels pleasant now, rather than testing whether Rosa remembers.",
+      visit: "Rosa may not recall the details of a recent visit. The interaction can still have been enjoyable and meaningful in the moment.",
+      cafe: "Rosa worked in a café. Familiar work routines or conversations about serving customers might spark a connection, but avoid assuming she will remember.",
+      family: "Rosa's four children and grandchildren are important to her. Family roles and relationships can carry a strong sense of identity.",
+      liverpool: "Rosa grew up in her hometown. Earlier experiences can sometimes be easier to access than recent ones, but this is not universal.",
+      leaves: "Rosa has always enjoyed sharing stories with her friends. This is a much-loved part of her story and might make a gentle conversation starter if she welcomes it."
+    };
+    function openMemoryBook(key){
+      document.getElementById('memoryBookFeedback').textContent = memoryBookDescriptions[key] || 'Choose another book.';
+    }
+    function demonstrateMemoryChange(){
+      document.querySelectorAll('#bookcaseSection .memory-book').forEach(book => {
+        book.classList.toggle('faded', ['tea','visit','cafe'].includes(book.dataset.book));
+      });
+      document.getElementById('memoryBookFeedback').textContent = 'Notice the faded books on the top and middle shelves. In this simplified example, some newer memories are harder to retrieve. Real experiences vary widely; fading does not mean a memory is permanently gone.';
+    }
+    function resetMemoryBooks(){
+      document.querySelectorAll('#bookcaseSection .memory-book').forEach(book => book.classList.remove('faded'));
+      document.getElementById('memoryBookFeedback').textContent = 'All books restored. Select any book to explore Rosa’s story.';
+      document.getElementById('bookcaseAnswer').textContent = 'Choose an answer to see feedback.';
+    }
+    function answerBookcaseQuestion(answer){
+      const responses = {
+        yes: 'Exactly. The experience can be meaningful even without later recall. Connection, dignity, pleasure and emotional safety matter in the moment.',
+        no: 'Have another think. A visit can bring connection and comfort even when someone does not remember it afterwards.',
+        depends: 'Remembering the next day is not the measure of a meaningful interaction. How Rosa felt during the visit matters too.'
+      };
+      document.getElementById('bookcaseAnswer').textContent = responses[answer];
+    }
 
-if(!comp || !tool || !lib || !crisis || !stories || !support || !cal || !tabComp || !tabTool || !tabLib || !tabCrisis || !tabStories || !tabSupport || !tabCalendar) return;
+    // Interactive scenarios: all answers stay in memory for this browser session.
+    const careScenarios = [
+      {
+        title:"1. ‘I want to go home’",
+        story:"Rosa is sitting in the lounge and says repeatedly, ‘I need to go home.’ She looks worried. You know she grew up in her hometown and enjoys talking about family.",
+        options:[
+          "Tell Rosa she already lives here and remind her of today's date.",
+          "Approach calmly, acknowledge her worry and invite her to tell you about home if she wants to.",
+          "Distract her immediately without acknowledging what she has said."
+        ], correct:1,
+        feedback:[
+          "Repeated correction can increase distress. First acknowledge the emotion, consider what ‘home’ represents to Rosa, and check for unmet needs.",
+          "Good first response. Try ‘You sound worried. Tell me about home—what was it like?’ if she welcomes the conversation. Listen for feelings of safety, belonging or missing someone; don't press if the memory causes distress.",
+          "A change of focus may sometimes help, but ignoring the feeling misses an opportunity to understand what Rosa needs."
+        ]
+      },
+      {
+        title:"2. Distress during personal care",
+        story:"A person pulls away when a carer begins helping them wash. The bathroom is cold, and the carer is in a hurry.",
+        options:[
+          "Pause, protect privacy, check comfort and consent, explain one step at a time, and offer choices.",
+          "Continue quickly so the task is finished sooner.",
+          "Ask another staff member to hold the person's arms while you wash them."
+        ], correct:0,
+        feedback:[
+          "Yes. Distress may communicate fear, cold, pain, embarrassment or loss of control. Pause and adapt the approach; seek support and follow the care plan if personal care cannot be completed safely.",
+          "Rushing can heighten fear and remove control. Pause, check what is wrong and offer a choice before trying again.",
+          "Restraint is not a routine solution to refusal of care. Prioritise safety, dignity, consent and appropriate professional guidance."
+        ]
+      },
+      {
+        title:"3. A sudden change in confusion",
+        story:"Someone who was chatting normally yesterday is suddenly much more confused, sleepy and unsteady today.",
+        options:[
+          "Assume their dementia has progressed and review next week.",
+          "Play familiar music and wait to see whether it passes.",
+          "Check immediate safety and seek prompt clinical assessment for a possible acute cause such as delirium."
+        ], correct:2,
+        feedback:[
+          "A sudden change is not something to assume is dementia progression. It needs prompt clinical assessment.",
+          "Comfort can be helpful, but it must not delay assessment of a sudden change in cognition, alertness or mobility.",
+          "Correct. Sudden confusion may signal delirium, infection, dehydration, medication effects or another acute problem. Escalate promptly according to local procedures; call 999 for life-threatening symptoms."
+        ]
+      },
+      {
+        title:"4. Refusing food and drink",
+        story:"At lunch, a person pushes their plate away. They have eaten very little today and seem uncomfortable when swallowing.",
+        options:[
+          "Insist they finish the meal because nutrition is important.",
+          "Stop pressuring, check comfort and preferences, and promptly raise swallowing concerns with the appropriate clinician.",
+          "Offer thinner drinks to make swallowing easier without asking anyone."
+        ], correct:1,
+        feedback:[
+          "Forcing food is unsafe and undermines choice. Swallowing discomfort needs appropriate assessment and support.",
+          "Yes. Respect refusal and investigate possible pain, oral health, illness or swallowing difficulty. Follow the care plan and seek timely professional advice; do not improvise texture or fluid changes.",
+          "Changing drink consistency without assessment can be unsafe. Follow any prescribed swallowing guidance and seek clinical advice."
+        ]
+      },
+      {
+        title:"5. Loud noise and sudden movement",
+        story:"Rosa becomes unsettled when several people enter the room talking loudly. She dislikes sudden movements and usually enjoys having choices.",
+        options:[
+          "Move towards her quickly and tell her to calm down.",
+          "Turn the television up to cover the voices.",
+          "Reduce noise where possible, approach gently, give space and offer Rosa a choice of a quieter place or activity."
+        ], correct:2,
+        feedback:[
+          "A sudden approach or instruction to calm down may increase fear. Use a gentle pace and observe Rosa's response.",
+          "More sound may add to sensory overload. Try reducing stimulation and checking Rosa's preferences.",
+          "Exactly. What we know about her preferences gives practical clues: less noise, no sudden movements and meaningful choices. Check for other unmet needs too, and let her guide the next step."
+        ]
+      }
+    ];
+    const scenarioAnswers = new Map();
+    function renderCareScenarios(){
+      const container=document.getElementById('scenarioCards');
+      if(!container) return;
+      container.replaceChildren();
+      careScenarios.forEach((item,index)=>{
+        const card=document.createElement('article');card.className='scenario-card';
+        const heading=document.createElement('h3');heading.textContent=item.title;card.appendChild(heading);
+        const story=document.createElement('p');story.textContent=item.story;card.appendChild(story);
+        const question=document.createElement('p');question.innerHTML='<strong>What would you try first?</strong>';card.appendChild(question);
+        const options=document.createElement('div');options.className='scenario-options';options.setAttribute('role','group');options.setAttribute('aria-label',item.title+' responses');
+        item.options.forEach((option,choice)=>{
+          const button=document.createElement('button');button.type='button';button.textContent=option;
+          button.setAttribute('aria-pressed',String(scenarioAnswers.get(index)===choice));
+          button.addEventListener('click',()=>chooseCareScenario(index,choice));options.appendChild(button);
+        });
+        card.appendChild(options);
+        const feedback=document.createElement('div');feedback.className='scenario-feedback';feedback.id='scenarioFeedback'+index;feedback.setAttribute('role','status');feedback.setAttribute('aria-live','polite');
+        if(scenarioAnswers.has(index)){feedback.textContent=item.feedback[scenarioAnswers.get(index)];}else{feedback.hidden=true;}
+        card.appendChild(feedback);container.appendChild(card);
+      });
+      document.getElementById('scenarioProgress').textContent='Scenarios explored: '+scenarioAnswers.size+' of '+careScenarios.length+(scenarioAnswers.size===careScenarios.length?' · All explored! Review any scenario or try again.':'');
+    }
+    function chooseCareScenario(index,choice){
+      scenarioAnswers.set(index,choice);
+      const card=document.getElementById('scenarioCards').children[index];
+      card.querySelectorAll('.scenario-options button').forEach((button,i)=>button.setAttribute('aria-pressed',String(i===choice)));
+      const feedback=document.getElementById('scenarioFeedback'+index);
+      feedback.textContent=careScenarios[index].feedback[choice];feedback.hidden=false;
+      document.getElementById('scenarioProgress').textContent='Scenarios explored: '+scenarioAnswers.size+' of '+careScenarios.length+(scenarioAnswers.size===careScenarios.length?' · All explored! Review any scenario or try again.':'');
+    }
+    function resetScenarios(){scenarioAnswers.clear();renderCareScenarios();}
+    document.addEventListener('DOMContentLoaded',renderCareScenarios);
 
-  comp.style.display = "none";
-  tool.style.display = "none";
-  lib.style.display = "none";
-  crisis.style.display = "none";
-  stories.style.display = "none";
-  support.style.display = "none";
-  cal.style.display = "none";
 
-  tabComp.classList.remove("nav-btn-active");
-  tabTool.classList.remove("nav-btn-active");
-  tabLib.classList.remove("nav-btn-active");
-  tabCrisis.classList.remove("nav-btn-active");
-  tabStories.classList.remove("nav-btn-active");
-  tabSupport.classList.remove("nav-btn-active");
-     tabCalendar.classList.remove("nav-btn-active");
 
-  if(section === "toolkit"){
-    tool.style.display = "block";
-    tool.classList.add("fade-section");
-    tabTool.classList.add("nav-btn-active");
-  } else if(section === "library"){
-    lib.style.display = "block";
-   lib.classList.add("fade-section");
-    tabLib.classList.add("nav-btn-active");
-  } else if(section === "crisis"){
-    crisis.style.display = "block";
-    crisis.classList.add("fade-section");
-    tabCrisis.classList.add("nav-btn-active");
-  } else if(section === "stories"){
-    stories.style.display = "block";
-     stories.classList.add("fade-section");
-    tabStories.classList.add("nav-btn-active");
-    } else if(section === "calendar"){
-  cal.style.display = "block";
-   cal.classList.add("fade-section");
-  tabCalendar.classList.add("nav-btn-active");
-  } else if(section === "support"){
-    support.style.display = "block";
-    support.classList.add("fade-section");
-    tabSupport.classList.add("nav-btn-active");
-    showSupportTab("community");
-  } else {
-    comp.style.display = "block";
-   comp.classList.add("fade-section");
-    tabComp.classList.add("nav-btn-active");
-  }
-}
+    // Resource Hub: worksheets are generated in memory; nothing is sent to a server.
+    const resourceWorksheets = [
+      {title:'🌼 Conversation starters',intro:'Invite memories gently. There are no right answers, and a person may prefer not to reminisce.',items:['What was your favourite place to spend time when you were younger?','Is there a song that makes you smile?','What did you enjoy doing on a Sunday?','What smells or foods remind you of home?','Would you like to tell me about a favourite celebration?'],tip:'Use photos, music or familiar objects if welcomed. Do not quiz or correct.'},
+      {title:'🎶 Meaningful activities',intro:'Focus on enjoyment, purpose and connection rather than completing a task.',items:['Choose an activity that matches interests and current wishes.','Offer a simple choice and invite participation.','Adapt the environment, pace and level of support.','Look for signs of enjoyment, tiredness or discomfort.','Stop or change the activity if the person wants to.'],tip:'Activities can be as simple as sharing a cup of tea together.'},
+      {title:'🧠 Understanding behaviour',intro:'Behaviour can communicate distress or unmet needs. Stay curious rather than making assumptions.',items:['What happened just before the change?','Could there be pain, illness, discomfort, hunger, thirst or a need for the toilet?','Is the environment noisy, unfamiliar or overwhelming?','How is the person communicating fear, frustration or a wish?','What does their life story or care plan tell us?','What happened after we responded?'],tip:'Sudden confusion or a rapid change needs prompt medical assessment; consider delirium.'},
+      {title:'📚 Memory Bookcase',intro:'A teaching analogy, not a literal map of memory or a universal pattern of dementia.',items:['Imagine memories as books on shelves.','Recent memories may become harder to retrieve for some people.','Older memories may sometimes be more accessible, but this varies.','The emotional effect of an interaction can matter even if details are forgotten.','Focus on connection and dignity rather than testing recall.'],tip:'Different dementias affect memory in different ways; avoid assuming older memories are always intact.'},
+      {title:'💬 Communication tips',intro:'Support connection through tone, patience and attention to individual needs.',items:['Approach from the front and say who you are.','Speak clearly, using one idea at a time.','Allow time for a response.','Offer meaningful choices rather than rushing.','Notice gestures, facial expressions and body language.','Validate feelings without arguing about facts.'],tip:'Check hearing, vision, language and cultural preferences.'},
+      {title:'🌷 Supporting distress',intro:'Respond calmly and consider what the person may be experiencing.',items:['Check immediate safety; stay calm and reduce demands.','Listen and acknowledge the emotion.','Consider pain, illness and other unmet needs.','Reduce noise or stimulation where possible.','Offer a familiar comfort or choice, if welcomed.','Seek appropriate clinical help for sudden changes or safety concerns.'],tip:'If someone is in immediate danger, call 999 in the UK.'},
+      {title:'☕ Carer wellbeing',intro:'Caring for others includes recognising your own needs and limits.',items:['What has felt difficult this week?','What helped me manage?','Who can I ask for practical or emotional support?','What small break or restorative activity is possible?','What do I need to raise with my manager or support network?'],tip:'Seeking support is a responsible part of caring.'},
+      {title:'✍️ Learning reflection',intro:'Use this worksheet after a training activity or meaningful conversation.',items:['One thing I learned: _______________________','Why this matters to the person: ____________','What I will do differently: ________________','How I will know it helped: ________________','What I want to explore further: ____________'],tip:'This is reflective learning, not a formal competence assessment.'}
+    ];
+    function initResourceCards(){
+      const grid=document.getElementById('resourceCards');if(!grid)return;
+      grid.replaceChildren();
+      resourceWorksheets.forEach((sheet,index)=>{
+        const card=document.createElement('article');card.className='resource-card';
+        const heading=document.createElement('h3');heading.textContent=sheet.title;
+        const para=document.createElement('p');para.textContent=sheet.intro;
+        const btn=document.createElement('button');btn.type='button';btn.className='btn-soft';btn.textContent='Print worksheet';btn.addEventListener('click',()=>printResourceWorksheet(index));
+        card.append(heading,para,btn);grid.appendChild(card);
+      });
+    }
+    function printResourcePage(title,intro,items,tip){
+      const win=window.open('','_blank');if(!win){alert('Please allow pop-ups to print this worksheet.');return;}
+      const doc=win.document;doc.title=title;
+      const style=doc.createElement('style');style.textContent='body{font:16px Arial,sans-serif;max-width:760px;margin:35px auto;line-height:1.6;color:#173c53}h1{color:#0c6c8b}li{padding:7px 0}aside{background:#eef7fc;padding:15px;border-radius:8px;margin-top:25px}footer{font-size:12px;color:#526a75;margin-top:30px}';doc.head.appendChild(style);
+      const h=doc.createElement('h1');h.textContent=title;doc.body.appendChild(h);
+      const p=doc.createElement('p');p.textContent=intro;doc.body.appendChild(p);
+      const ul=doc.createElement('ul');items.forEach(item=>{const li=doc.createElement('li');li.textContent=item;ul.appendChild(li)});doc.body.appendChild(ul);
+      const aside=doc.createElement('aside');aside.textContent='Remember: '+tip;doc.body.appendChild(aside);
+      const footer=doc.createElement('footer');footer.textContent='Forget Me Not — educational resource. Adapt to individual needs and follow care plans and local procedures. Do not record identifiable care information in training worksheets.';doc.body.appendChild(footer);
+      win.focus();setTimeout(()=>win.print(),300);
+    }
+    function printResourceWorksheet(index){const s=resourceWorksheets[index];if(s)printResourcePage(s.title,s.intro,s.items,s.tip);}
+    const momentIdeas={
+      family:['Invite a story about a favourite place or family tradition.','Look at a familiar photograph together, if welcomed.','Share a cup of tea and allow the person to lead the conversation.'],
+      music:['Offer a choice of familiar songs or singers.','Listen together and notice how the person responds.','Try gentle humming, tapping or singing if they enjoy it.'],
+      gardening:['Look at flowers, plants or birds from a comfortable spot.','Explore familiar garden scents or textures if safe.','Water a plant or arrange flowers together if welcomed.'],
+      food:['Talk about a favourite meal or family recipe.','Explore familiar aromas such as tea or baking, if comfortable.','Choose a simple food-related task such as setting out napkins.'],
+      reading:['Read a short familiar poem, story or prayer aloud if wanted.','Look through a favourite book or magazine together.','Invite the person to share what they enjoy about a story.'],
+      creative:['Offer familiar colours and simple art materials.','Explore folding fabrics, sorting postcards or making a collage.','Enjoy the process together without correcting the result.']
+    };
+    let currentMoment=null;
+    function generateMeaningfulMoment(){
+      const interest=document.getElementById('resourceInterest').value;
+      const support=document.getElementById('resourceSupport').value;
+      const supportText={independent:'Let the person choose and lead. Offer materials within reach and avoid taking over.',some:'Do the activity alongside the person, using short prompts and choices.',high:'Keep it brief and sensory, offer one step at a time, and watch for non-verbal preferences.'};
+      currentMoment={title:'🌼 Meaningful Moments — activity ideas',intro:'These are optional ideas based on the selected interest. Ask whether the person would like to take part, and adapt to their wishes, abilities, care plan and wellbeing.',items:momentIdeas[interest],tip:supportText[support]+' Stop or change course if the person appears uncomfortable or declines.'};
+      document.getElementById('resourceMomentOutput').textContent=currentMoment.items.map((x,i)=>(i+1)+'. '+x).join('\n\n')+'\n\nSupport approach: '+currentMoment.tip;
+    }
+    function printMeaningfulMoment(){
+      if(!currentMoment){generateMeaningfulMoment();}
+      printResourcePage(currentMoment.title,currentMoment.intro,currentMoment.items,currentMoment.tip);
+    }
+    document.addEventListener('DOMContentLoaded',initResourceCards);
 
-// The Support & Comfort tab bundles Community Corner, Calm Corner, and the Stories Wall
-// together with their own small pill sub-navigation, so the main nav doesn't need three
-// separate top-level tabs for closely related content.
-function showSupportTab(tab){
-  const community = document.getElementById("communitySection");
-  const calm = document.getElementById("calmSection");
-  const storieswall = document.getElementById("storieswallSection");
 
-  const subCommunity = document.getElementById("subTabCommunity");
-  const subCalm = document.getElementById("subTabCalm");
-  const subStoriesWall = document.getElementById("subTabStoriesWall");
+    function printPracticalGuide(topic){
+      const card=document.getElementById('guide-'+topic);
+      if(!card)return;
+      const title=card.querySelector('h3').textContent;
+      const intro=card.querySelector('p').textContent;
+      const items=Array.from(card.querySelectorAll('li')).map(item=>item.textContent);
+      const tip=card.querySelector('.everyday-alert').textContent;
+      printResourcePage(title,intro,items,tip);
+    }
+    function showSection(section){
+      const sections = ["welcome", "companion", "toolkit", "library", "crisis", "behaviour", "life", "bookcase", "scenarios", "resources", "practical", "family", "quickhelp", "livingwell", "about"];
+      sections.forEach(name => {
+        const content = document.getElementById(name + "Section");
+        const tab = document.getElementById("tab" + name.charAt(0).toUpperCase() + name.slice(1));
+        if(content) content.style.display = name === section ? "block" : "none";
+        if(tab){ tab.classList.toggle("nav-btn-active", name === section); if(name === section){ tab.setAttribute("aria-current","page"); } else { tab.removeAttribute("aria-current"); } }
+      });
+      if(section === "behaviour") showBehaviourGuide();
+    }
 
-  if(!community || !calm || !storieswall || !subCommunity || !subCalm || !subStoriesWall) return;
+    // Life-story exercise: no storage and no transfer of personal information.
+    const lifeFieldIds = ["lifeName", "lifeHome", "lifePeople", "lifeWork", "lifeInterests", "lifeCulture", "lifeRoutine", "lifeDistress", "lifeCommunication"];
+    function clearLifeFields(){
+      lifeFieldIds.forEach(id => { document.getElementById(id).value = ""; });
+      document.getElementById("lifeIdeas").textContent = "Fields cleared. Enter an invented profile or load the fictional example.";
+    }
+    function loadLifeExample(){
+      const example = {
+        lifeName:"Rosa (fictional example)",
+        lifeHome:"Grew up in a small town.",
+        lifePeople:"Family and close friends are important to her. She enjoys spending time with family.",
+        lifeWork:"Was a housewife and also worked in a café.",
+        lifeInterests:"Enjoyed sharing stories with her friends. Likes reminiscing about the old days and having a bit of banter.",
+        lifeCulture:"Her beliefs and traditions are personal. Ask which, if any, she would like included.",
+        lifeRoutine:"Enjoys a cup of tea and sitting in the conservatory with family, reminiscing about the old days.",
+        lifeDistress:"Lots of loud noise and sudden movements can be distressing.",
+        lifeCommunication:"Enjoys friendly banter and likes to be given choices. Approach calmly, avoid sudden movements and give her time to respond."
+      };
+      lifeFieldIds.forEach(id => { document.getElementById(id).value = example[id]; });
+      buildLifeIdeas();
+    }
+    function buildLifeIdeas(){
+      const get = id => document.getElementById(id).value.trim();
+      const box = document.getElementById("lifeIdeas");
+      box.replaceChildren();
+      const title = document.createElement("strong");
+      title.textContent = "Ideas to explore together";
+      box.appendChild(title);
+      const list = document.createElement("ul");
+      const ideas = [];
+      if(get("lifeName")) ideas.push("Start with their preferred name and ask how they would like to be addressed.");
+      if(get("lifeHome")) ideas.push("Invite a gentle conversation about meaningful places or home, without testing their memory.");
+      if(get("lifePeople")) ideas.push("Ask whether talking about important people or looking at familiar pictures would be welcome.");
+      if(get("lifeWork")) ideas.push("Explore a familiar, purposeful activity inspired by their skills and past roles.");
+      if(get("lifeInterests")) ideas.push("Offer music, objects or activities linked to their interests, and notice their response.");
+      if(get("lifeCulture")) ideas.push("Respect cultural identity and ask which traditions or celebrations they would enjoy today.");
+      if(get("lifeRoutine")) ideas.push("Use familiar routines and preferences to offer comfort and choice.");
+      if(/conservatory/i.test(get("lifeRoutine"))) ideas.push("If she wishes, share a cup of tea together in the conservatory and invite a relaxed chat about the old days.");
+      if(/sharing stories/i.test(get("lifeInterests"))) ideas.push("Invite her to talk about sharing stories with friends, if this is a happy subject for her.");
+      if(/banter/i.test(get("lifeCommunication"))) ideas.push("Use warm, respectful banter if she welcomes it, while watching her reactions and allowing her to lead.");
+      if(get("lifeDistress")) ideas.push("Consider possible distress triggers and adapt the environment or approach; never assume a single cause.");
+      if(get("lifeCommunication")) ideas.push("Adapt communication to the person's preferred pace and ways of expressing choice.");
+      if(!ideas.length) ideas.push("Load the fictional example or add some invented life-story details to generate ideas.");
+      ideas.forEach(idea => { const li = document.createElement("li"); li.textContent = idea; list.appendChild(li); });
+      box.appendChild(list);
+      const reminder = document.createElement("p");
+      reminder.textContent = "These are starting points, not a care plan. Ask, observe, seek consent and follow the person's current wishes.";
+      box.appendChild(reminder);
+    }
 
-  community.style.display = "none";
-  calm.style.display = "none";
-  storieswall.style.display = "none";
 
-  subCommunity.classList.remove("sub-nav-btn-active");
-  subCalm.classList.remove("sub-nav-btn-active");
-  subStoriesWall.classList.remove("sub-nav-btn-active");
+    const behaviourGuides = {
+      home: {
+        reasons: ["Looking for safety, familiarity or a sense of belonging", "Missing someone important", "Feeling uncertain about where they are"],
+        ideas: ["Acknowledge the feeling: ‘You sound as though you're missing home.’", "Invite them to tell you about their home: ‘Tell me about your home. What was it like?’ or ‘What did you love most about living there?’ Listen without testing their memory, and change approach if the conversation causes distress", "Offer familiar music, a photo or a comforting routine if welcomed"]
+      },
+      care: {
+        reasons: ["Pain, discomfort or feeling cold", "Not understanding what is happening", "Embarrassment, fear or loss of privacy"],
+        ideas: ["Stop and give space; respect refusal and consent", "Explain one step at a time and offer a meaningful choice", "Check comfort, privacy, timing and whether another familiar carer might help"]
+      },
+      questions: {
+        reasons: ["Needing reassurance", "Difficulty retaining new information", "An underlying worry or unmet need"],
+        ideas: ["Respond to the feeling, not only the words", "Use a short, calm answer and reassuring tone", "Try a familiar visual reminder or shared activity if helpful"]
+      },
+      walking: {
+        reasons: ["Looking for a person, place or familiar task", "Needing movement or the toilet", "Restlessness, pain or environmental discomfort"],
+        ideas: ["Check immediate safety and possible physical needs", "Walk alongside them if welcomed and safe", "Offer a purposeful, familiar activity rather than automatically stopping movement"]
+      },
+      meals: {
+        reasons: ["Discomfort, nausea, dental pain or swallowing difficulties", "Not recognising the meal or feeling overwhelmed", "Different food preferences or needing more time"],
+        ideas: ["Check comfort, preferences and the eating environment", "Offer appropriate choices and unhurried support in line with the care plan", "If coughing, choking, difficulty swallowing or a sudden change occurs, seek appropriate clinical advice promptly"]
+      }
+    };
 
-  if(tab === "calm"){
-    calm.style.display = "block";
-    calm.classList.add("fade-section");
-    subCalm.classList.add("sub-nav-btn-active");
-  } else if(tab === "storieswall"){
-    storieswall.style.display = "block";
-    storieswall.classList.add("fade-section");
-    subStoriesWall.classList.add("sub-nav-btn-active");
-  } else {
-    community.style.display = "block";
-    community.classList.add("fade-section");
-    subCommunity.classList.add("sub-nav-btn-active");
-  }
-}
+    function showBehaviourGuide(){
+      const choice = document.getElementById("behaviourChoice");
+      const box = document.getElementById("behaviourGuide");
+      if(!choice || !box) return;
+      const guide = behaviourGuides[choice.value];
+      if(!guide) return;
+      const list = items => "<ul>" + items.map(item => "<li>" + item + "</li>").join("") + "</ul>";
+      box.innerHTML = "<strong>What might be happening?</strong>" + list(guide.reasons) +
+        "<strong>What could you try?</strong>" + list(guide.ideas) +
+        "<p><strong>Reflect:</strong> What do you know about this person's preferences, usual communication and care plan?</p>";
+    }
 
     const prompts = {
       school: [
@@ -2803,17 +1743,15 @@ function showSupportTab(tab){
       promptBox.innerHTML = `
         <div>
           <div class="prompt-label">Gentle prompt:</div>
-          <div>${prompt}</div>
+          <div id="promptText">${prompt}</div>
         </div>
       `;
     }
 
     function copyPrompt(){
-      const promptBox = document.getElementById("promptBox");
-      if(!promptBox) return;
-
-      const text = promptBox.innerText || promptBox.textContent;
-      if(!text || text.includes("Your prompt will appear here")){
+      const promptText = document.getElementById("promptText");
+      const text = promptText ? promptText.textContent : "";
+      if(!text){
         alert("Please generate a prompt first.");
         return;
       }
@@ -2860,76 +1798,6 @@ function showSupportTab(tab){
     }
 
     const JOURNAL_KEY = "forgetMeNot_journal";
-    const DARK_MODE_KEY = "forgetMeNot_darkMode";
-    const STORY_KEY = "forgetMeNot_storyDraft";
-    const MEMORY_JAR_KEY = "forgetMeNot_memoryJar";
-    const MEMORY_JAR_DRAFT_KEY = "forgetMeNot_memoryJarDraft";
-    const CALENDAR_STORAGE_KEY = "forgetMeNot_calendar";
-
-    // Every localStorage key this app uses, in one place, so backup/reset always stays in sync
-    // even as new sections get added.
-    const APP_STORAGE_KEYS = [
-      JOURNAL_KEY,
-      DARK_MODE_KEY,
-      STORY_KEY,
-      MEMORY_JAR_KEY,
-      MEMORY_JAR_DRAFT_KEY,
-      CALENDAR_STORAGE_KEY,
-      "forgetMeNot_dailyCheckin",
-      "forgetMeNot_moodToday",
-      "forgetMeNot_moodHistory"
-    ];
-
-    function downloadAllData(){
-      const backup = {};
-
-      APP_STORAGE_KEYS.forEach(key => {
-        const value = localStorage.getItem(key);
-        if(value !== null){
-          backup[key] = value;
-        }
-      });
-
-      if(Object.keys(backup).length === 0){
-        alert("There's no saved data yet to back up.");
-        return;
-      }
-
-      const payload = {
-        app: "Forget Me Not Dementia Digital Companion",
-        exportedAt: new Date().toISOString(),
-        data: backup
-      };
-
-      const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json;charset=utf-8" });
-      const url = URL.createObjectURL(blob);
-      const a = document.createElement("a");
-
-      a.href = url;
-      a.download = "forget-me-not-backup.json";
-      document.body.appendChild(a);
-      a.click();
-      document.body.removeChild(a);
-      URL.revokeObjectURL(url);
-    }
-
-    function clearAllData(){
-      const firstConfirm = confirm(
-        "This will permanently delete everything saved on this device: journal entries, " +
-        "memory jar, mood history, story draft, and calendar reminders. This cannot be undone.\n\n" +
-        "It's a good idea to use 'Download All My Data' first if you want to keep a copy.\n\n" +
-        "Do you want to continue?"
-      );
-      if(!firstConfirm) return;
-
-      const secondConfirm = confirm(
-        "Are you completely sure? Everything will be cleared from this device and cannot be recovered."
-      );
-      if(!secondConfirm) return;
-
-      APP_STORAGE_KEYS.forEach(key => localStorage.removeItem(key));
-      location.reload();
-    }
 
     function getTodayKey(){
       const d = new Date();
@@ -2946,41 +1814,14 @@ function showSupportTab(tab){
     }
 
     function getJournalData(){
-      const raw = localStorage.getItem(JOURNAL_KEY);
+      let raw = null;
+      try{ raw = localStorage.getItem(JOURNAL_KEY); } catch(e){ return {}; }
       if(!raw) return {};
       try{
         return JSON.parse(raw) || {};
       } catch{
         return {};
       }
-    }
-
-    // The guided journal has several fields (moment, difficult, good, need, other).
-    // Each day's entry is stored as an object with those fields so nothing gets lost.
-    function getGuidedJournalFields(){
-      return {
-        moment: document.getElementById("journalMoment"),
-        difficult: document.getElementById("journalDifficult"),
-        good: document.getElementById("journalGood"),
-        need: document.getElementById("journalNeed"),
-        other: document.getElementById("journalOther")
-      };
-    }
-
-    function entryHasContent(entry){
-      if(!entry) return false;
-      return Object.values(entry).some(v => (v || "").trim() !== "");
-    }
-
-    function formatEntryForDisplay(entry){
-      if(!entryHasContent(entry)) return "(No notes saved for this day.)";
-      const parts = [];
-      if((entry.moment || "").trim()) parts.push("A moment that mattered:\n" + entry.moment.trim());
-      if((entry.difficult || "").trim()) parts.push("Something that felt difficult:\n" + entry.difficult.trim());
-      if((entry.good || "").trim()) parts.push("Something small but good:\n" + entry.good.trim());
-      if((entry.need || "").trim()) parts.push("What I needed:\n" + entry.need.trim());
-      if((entry.other || "").trim()) parts.push("Anything else:\n" + entry.other.trim());
-      return parts.join("\n\n");
     }
 
     function populatePastDates(data){
@@ -3008,28 +1849,20 @@ function showSupportTab(tab){
     }
 
     function saveTodayNotes(){
-      const fields = getGuidedJournalFields();
-      // If the guided journal fields aren't on the page yet (e.g. still loading), skip quietly.
-      if(!fields.moment && !fields.difficult && !fields.good && !fields.need && !fields.other) return;
+      const textarea = document.getElementById("todayNotes");
+      if(!textarea) return;
 
-      const entry = {
-        moment: fields.moment ? fields.moment.value : "",
-        difficult: fields.difficult ? fields.difficult.value : "",
-        good: fields.good ? fields.good.value : "",
-        need: fields.need ? fields.need.value : "",
-        other: fields.other ? fields.other.value : ""
-      };
-
+      const notes = textarea.value;
       const data = getJournalData();
       const todayKey = getTodayKey();
 
-      if(entryHasContent(entry)){
-        data[todayKey] = entry;
+      if(notes && notes.trim() !== ""){
+        data[todayKey] = notes;
       } else {
         delete data[todayKey];
       }
 
-      safeSetItem(JOURNAL_KEY, JSON.stringify(data));
+      try{ localStorage.setItem(JOURNAL_KEY, JSON.stringify(data)); } catch(e){ /* storage unavailable, e.g. private browsing */ }
       populatePastDates(data);
     }
 
@@ -3046,20 +1879,20 @@ function showSupportTab(tab){
         return;
       }
 
-      display.textContent = formatEntryForDisplay(data[key]);
+      display.textContent = data[key] || "(No notes saved for this day.)";
     }
 
     function clearTodayNotes(){
       if(!confirm("Are you sure you want to clear today’s notes? This won't delete previous days.")) return;
 
-      const fields = getGuidedJournalFields();
-      Object.values(fields).forEach(el => { if(el) el.value = ""; });
-
+      const textarea = document.getElementById("todayNotes");
       const data = getJournalData();
       const todayKey = getTodayKey();
+
+      if(textarea) textarea.value = "";
       delete data[todayKey];
 
-      safeSetItem(JOURNAL_KEY, JSON.stringify(data));
+      try{ localStorage.setItem(JOURNAL_KEY, JSON.stringify(data)); } catch(e){ /* storage unavailable */ }
       populatePastDates(data);
     }
 
@@ -3071,1001 +1904,19 @@ function showSupportTab(tab){
 
       const data = getJournalData();
       const todayKey = getTodayKey();
-      const todayEntry = data[todayKey] || {};
-      const fields = getGuidedJournalFields();
+      const textarea = document.getElementById("todayNotes");
 
-      if(fields.moment) fields.moment.value = todayEntry.moment || "";
-      if(fields.difficult) fields.difficult.value = todayEntry.difficult || "";
-      if(fields.good) fields.good.value = todayEntry.good || "";
-      if(fields.need) fields.need.value = todayEntry.need || "";
-      if(fields.other) fields.other.value = todayEntry.other || "";
-
+      if(textarea) textarea.value = data[todayKey] || "";
       populatePastDates(data);
     }
-function downloadJournal(){
-  const data = getJournalData();
-  const keys = Object.keys(data).sort();
 
-  if(keys.length === 0){
-    alert("No journal entries yet to download.");
-    return;
-  }
-
-  const lines = [
-    "The Forget Me Not Dementia Digital Companion",
-    "Journal Entries",
-    "========================================",
-    ""
-  ];
-
-  keys.forEach(key => {
-    lines.push(formatDateKey(key));
-    lines.push("----------------------------------------");
-    lines.push(formatEntryForDisplay(data[key]));
-    lines.push("");
-  });
-
-  const blob = new Blob([lines.join("\n")], { type: "text/plain;charset=utf-8" });
-  const url = URL.createObjectURL(blob);
-  const a = document.createElement("a");
-
-  a.href = url;
-  a.download = "forget-me-not-journal.txt";
-  document.body.appendChild(a);
-  a.click();
-  document.body.removeChild(a);
-  URL.revokeObjectURL(url);
-}
-    function loadStoryDraft(){
-  const storyText = document.getElementById("storyText");
-  const display = document.getElementById("savedStoryDisplay");
-  const saved = localStorage.getItem(STORY_KEY) || "";
-
-  if(storyText) storyText.value = saved;
-  if(display){
-    display.textContent = saved.trim() ? saved : "No story draft saved yet.";
-  }
-}
-
-function saveStoryDraft(){
-  const storyText = document.getElementById("storyText");
-  const display = document.getElementById("savedStoryDisplay");
-
-  if(!storyText || !display) return;
-
-  const text = storyText.value.trim();
-
-  if(!text){
-    alert("Write a short story or reflection first.");
-    return;
-  }
-
-  safeSetItem(STORY_KEY, text);
-  display.textContent = text;
-  alert("Story draft saved on this device.");
-}
-
-// Silently keeps the story draft saved as the person types, so navigating away without
-// clicking "Save Story Draft" doesn't lose what they wrote.
-function autosaveStoryDraft(){
-  const storyText = document.getElementById("storyText");
-  const display = document.getElementById("savedStoryDisplay");
-  if(!storyText) return;
-
-  const text = storyText.value;
-  safeSetItem(STORY_KEY, text);
-
-  if(display){
-    display.textContent = text.trim() ? text : "No story draft saved yet.";
-  }
-}
-
-function emailStory(){
-  const storyText = document.getElementById("storyText");
-
-  if(!storyText) return;
-
-  const text = storyText.value.trim();
-
-  if(!text){
-    alert("Write a short story or reflection first.");
-    return;
-  }
-
-  safeSetItem(STORY_KEY, text);
-
-  const subject = encodeURIComponent("Forget Me Not Companion - Shared Story");
-  const body = encodeURIComponent(
-    "Hello Odette,\n\nI would like to share this reflection/story:\n\n" +
-    text +
-    "\n\nPlease contact me before sharing this publicly.\n\nName:\nPreferred contact details:\n"
-  );
-
-  window.location.href = "mailto:forgetmenotcsg@gmail.com?subject=" + subject + "&body=" + body;
-}
-
-function clearStoryDraft(){
-  if(!confirm("Are you sure you want to clear this story draft from this device?")) return;
-
-  const storyText = document.getElementById("storyText");
-  const display = document.getElementById("savedStoryDisplay");
-
-  localStorage.removeItem(STORY_KEY);
-
-  if(storyText) storyText.value = "";
-  if(display) display.textContent = "No story draft saved yet.";
-}
-    function applyDarkModeSetting(){
-  const darkModeOn = localStorage.getItem(DARK_MODE_KEY) === "on";
-  document.body.classList.toggle("dark-mode", darkModeOn);
-
-  const btn = document.getElementById("darkModeBtn");
-  if(btn){
-    btn.textContent = darkModeOn ? "☀️ Light Mode" : "🌙 Dark Mode";
-  }
-}
-function pickDaily(items){
-  const today = new Date();
-  const dayNumber = Math.floor(today.getTime() / 86400000);
-  return items[dayNumber % items.length];
-}
-
-// Anywhere a person's own typed text (memory jar entries, reminder titles/notes, etc.)
-// gets inserted with innerHTML, it needs to go through this first. Otherwise something
-// as ordinary as "if BP < 120, give tablet" can get swallowed as if it were an HTML tag.
-function escapeHtml(text){
-  const div = document.createElement("div");
-  div.textContent = text == null ? "" : String(text);
-  return div.innerHTML;
-}
-
-// Wraps every localStorage save so that if the browser's storage is full (or otherwise
-// unavailable), the person gets one gentle heads-up instead of their entry silently
-// failing to save. Only warns once per page load so it doesn't nag on every autosave tick.
-let storageWarningShown = false;
-function safeSetItem(key, value){
-  try{
-    localStorage.setItem(key, value);
-    return true;
-  } catch(err){
-    if(!storageWarningShown){
-      storageWarningShown = true;
-      alert(
-        "This couldn't be saved because your browser's storage is full.\n\n" +
-        "Try downloading a backup from the Companion tab (Backup & Reset), then clearing " +
-        "some older entries to free up space."
-      );
-    }
-    return false;
-  }
-}
-
-function setText(id, text){
-  const el = document.getElementById(id);
-  if(el){
-    el.innerHTML = text;
-  }
-}
-    function applyWeatherMood(){
-  const title = document.getElementById("weatherMoodTitle");
-  const text = document.getElementById("weatherMoodText");
-
-  if(!title || !text) return;
-
-  const hour = new Date().getHours();
-
-  if(hour >= 5 && hour < 12){
-    title.textContent = "🌤 Morning Atmosphere";
-    text.textContent = "A gentle start to the day. Keep things calm, familiar, and steady.";
-  } else if(hour >= 12 && hour < 17){
-    title.textContent = "☀️ Afternoon Atmosphere";
-    text.textContent = "The day may feel busier now. A short pause, drink, or quiet moment can help.";
-  } else if(hour >= 17 && hour < 22){
-    title.textContent = "🌙 Evening Atmosphere";
-    text.textContent = "As the day softens, reduce noise, lower stimulation, and move gently into the evening.";
-  } else {
-    title.textContent = "🌌 Night Atmosphere";
-    text.textContent = "Night can feel lonely or unsettled. Keep light soft, voices gentle, and expectations low.";
-  }
-}
-    function applyEveningMode(){
-  const box = document.getElementById("eveningModeBox");
-  if(!box) return;
-
-  const hour = new Date().getHours();
-
-  if(hour >= 19 || hour < 5){
-    box.style.display = "block";
-    document.body.classList.add("evening-mode");
-  } else {
-    box.style.display = "none";
-    document.body.classList.remove("evening-mode");
-  }
-}
-   function updateLiveTimeDate(){
-  const now = new Date();
-
-  const time = now.toLocaleTimeString([], {
-    hour: "2-digit",
-    minute: "2-digit"
-  });
-
-  const date = now.toLocaleDateString([], {
-    weekday: "long",
-    day: "numeric",
-    month: "long",
-    year: "numeric"
-  });
-
-  const timeEl = document.getElementById("liveTime");
-  const dateEl = document.getElementById("liveDate");
-
-  if(timeEl) timeEl.textContent = time;
-  if(dateEl) dateEl.textContent = date;
-} 
-  function loadTimeGreeting(){
-  const hour = new Date().getHours();
-  let greeting = "";
-
-  if(hour >= 5 && hour < 12){
-    greeting = "Good morning 🌤 Take today gently.";
-  } else if(hour >= 12 && hour < 17){
-    greeting = "Good afternoon 💙 One moment at a time.";
-  } else if(hour >= 17 && hour < 22){
-    greeting = "Good evening 🌙 You made it through today.";
-  } else {
-    greeting = "Late night check-in 🌿 The world can wait until morning.";
-  }
-
-  setText("timeGreeting", greeting);
-}  
- function loadDailyCheckin(){
-  const questions = [
-    "What has felt heavy today?",
-    "What helped, even a little?",
-    "What is one thing you need right now?",
-    "What memory has stayed with you today?",
-    "What made you pause today?",
-    "What emotion has been strongest today?",
-    "What brought even a small moment of comfort?",
-    "What would you say to yourself gently today?"
-  ];
-
-  setText(
-    "dailyCheckinQuestion",
-    pickDaily(questions)
-  );
-
-  const saved = localStorage.getItem("forgetMeNot_dailyCheckin");
-
-  if(saved){
-    const box = document.getElementById("dailyCheckinResponse");
-    if(box){
-      box.value = saved;
-    }
-  }
-}
-
-// Silently persists the check-in box as the person types, without touching the status
-// message underneath it (that's reserved for explicit Save/Clear button feedback).
-function autosaveDailyCheckin(){
-  const box = document.getElementById("dailyCheckinResponse");
-  if(!box) return;
-  safeSetItem("forgetMeNot_dailyCheckin", box.value);
-}
-
-function saveDailyCheckin(){
-  autosaveDailyCheckin();
-
-  const savedText = document.getElementById("dailyCheckinSaved");
-
-  if(savedText){
-    savedText.textContent =
-      "Reflection saved gently on this device 🌿";
-  }
-} 
-  function clearDailyCheckin(){
-  const box = document.getElementById("dailyCheckinResponse");
-  const savedText = document.getElementById("dailyCheckinSaved");
-
-  localStorage.removeItem("forgetMeNot_dailyCheckin");
-
-  if(box){
-    box.value = "";
-  }
-
-  if(savedText){
-    savedText.textContent = "Reflection cleared 🌿";
-  }
-}  
-function loadDailyGentleQuote(){
-  const quotes = [
-    "Connection matters more than perfection.",
-    "Even small moments of calm still count.",
-    "You are doing more than you realise.",
-    "There is no right or wrong way to feel today.",
-    "Your kindness can still be felt, even when words are hard.",
-    "One gentle moment can soften a difficult day.",
-    "You are allowed to rest too.",
-    "Small acts of care are still powerful.",
-    "You do not have to carry the whole day at once.",
-    "Presence matters, even when memory fades."
-  ];
-
-  setText("dailyGentleQuote", pickDaily(quotes));
-}
-   function loadToolboxAffirmation(){
-  const affirmations = [
-    "You are doing enough.<br><br>Even small acts of care still matter deeply.",
-    "You do not have to be strong every minute of the day.",
-    "It is okay to pause before you keep going.",
-    "Your care matters, even when nobody sees the whole picture.",
-    "Small steps still count on hard days.",
-    "You are allowed to need support too."
-  ];
-
-  setText("toolboxAffirmation", pickDaily(affirmations));
-} 
-function loadRotatingContent(){
-
-  const communityReflections = [
-    "Some days the exhaustion is not physical… it’s emotional.<br><br>Caring carries invisible weight. If today felt heavy, please remember you were never meant to carry it all perfectly 💙",
-
-    "There are days when love feels quiet, tired, and stretched thin. That does not make it any less love.",
-
-    "You can miss the person they were while still loving the person in front of you today.",
-
-    "Sometimes the smallest moment of connection can carry you through a very hard day."
-  ];
-
-  const communityReminders = [
-    "You are allowed to grieve the changes while still loving the person deeply.",
-
-    "You do not have to get everything right to be doing something meaningful.",
-
-    "Rest is not selfish. It is part of staying able to care.",
-
-    "Even small moments matter 🌿"
-  ];
-
-  const odetteMessages = [
-    "Dementia changes many things… but connection, comfort, and kindness still matter enormously.<br><br>Even on difficult days, your presence matters more than perfection.",
-
-    "If today has felt heavy, please remember this: showing up with care is already something powerful.",
-
-    "You are not failing because this feels hard. It feels hard because it is hard.",
-
-    "Small acts of kindness can still reach places words no longer can."
-  ];
-
-  const breathingPrompts = [
-    "Breathe in slowly for 4…<br>Hold gently for 2…<br>Breathe out slowly for 6…<br><br>Repeat softly a few times.",
-
-    "Place both feet on the floor.<br><br>Take one slow breath in… and one longer breath out.",
-
-    "Let your shoulders drop if you can.<br><br>You do not need to fix everything in this moment.",
-
-    "Inhale gently.<br>Pause.<br>Exhale slowly.<br><br>Let this moment be enough."
-  ];
-
-  const groundingPrompts = [
-    "Name:<br><br>• 5 things you can see<br>• 4 things you can feel<br>• 3 things you can hear<br>• 2 things you can smell<br>• 1 thing you can taste",
-
-    "Look around the room and name one colour you can see.<br><br>Now name one sound. Now one thing supporting your body.",
-
-    "Hold something nearby if you can.<br><br>Notice its texture, weight, temperature, and shape.",
-
-    "Slowly press your feet into the floor.<br><br>Say to yourself: I am here. I am breathing. I can take this one moment at a time."
-  ];
-
-  const calmReminders = [
-    "You do not need to solve everything right now.<br><br>Sometimes the bravest thing is simply pausing for a moment and breathing.",
-
-    "This moment may be hard, but you do not have to carry the whole day at once.",
-
-    "A pause is not giving up. It is giving your mind somewhere soft to land.",
-
-    "You are allowed to take one minute for yourself."
-  ];
-
-  setText("communityReflection", pickDaily(communityReflections));
-  setText("communityReminder", pickDaily(communityReminders));
-  setText("communityOdette", pickDaily(odetteMessages));
-
-  setText("calmBreathing", pickDaily(breathingPrompts));
-  setText("calmGrounding", pickDaily(groundingPrompts));
-  setText("calmReminder", pickDaily(calmReminders));
-}
-    const CALENDAR_KEY = "forgetMeNot_calendar";
-    let calendarViewDate = new Date();
-    let currentSelectedCalendarDate = "";
-    let editingReminderId = null;
-
-function makeId(){
-  return Date.now() + "-" + Math.random().toString(36).slice(2, 8);
-}
-
-function getCalendarReminders(){
-  const raw = localStorage.getItem(CALENDAR_KEY);
-
-  if(!raw) return [];
-
-  try{
-    let reminders = JSON.parse(raw) || [];
-    // Older saved reminders may not have an id yet (from before this fix). Give them one now
-    // so deleting works reliably even when the list is sorted or split into Upcoming/Past.
-    let needsMigration = false;
-    reminders = reminders.map(r => {
-      if(!r.id){
-        needsMigration = true;
-        return { ...r, id: makeId() };
-      }
-      return r;
-    });
-    if(needsMigration){
-      safeSetItem(CALENDAR_KEY, JSON.stringify(reminders));
-    }
-    return reminders;
-  } catch{
-    return [];
-  }
-}
-
-function sortReminders(reminders){
-  return [...reminders].sort((a, b) => {
-    const aKey = (a.date || "9999-99-99") + " " + (a.time || "00:00");
-    const bKey = (b.date || "9999-99-99") + " " + (b.time || "00:00");
-    return aKey.localeCompare(bKey);
-  });
-}
-
-function saveCalendarReminder(){
-
-  const title = document.getElementById("calendarTitle");
-  const date = document.getElementById("calendarDate");
-  const time = document.getElementById("calendarTime");
-  const notes = document.getElementById("calendarNotes");
-
-  if(!title || !date || !time || !notes) return;
-
-  if(title.value.trim() === ""){
-    alert("Please add a reminder title.");
-    return;
-  }
-
-  if(date.value.trim() === ""){
-    alert("Please add a date so this reminder can show up in the right place on the calendar.");
-    return;
-  }
-
-  let reminders = getCalendarReminders();
-
-  if(editingReminderId){
-    // Update the existing reminder in place rather than adding a new one.
-    reminders = reminders.map(r => r.id === editingReminderId ? {
-      ...r,
-      title: title.value,
-      date: date.value,
-      time: time.value,
-      notes: notes.value
-    } : r);
-  } else {
-    reminders.push({
-      id: makeId(),
-      title: title.value,
-      date: date.value,
-      time: time.value,
-      notes: notes.value
-    });
-  }
-
-  safeSetItem(
-    CALENDAR_KEY,
-    JSON.stringify(reminders)
-  );
-
-  resetCalendarForm();
-
-  displayCalendarReminders();
-  buildCalendarGrid();
-
-  if(currentSelectedCalendarDate){
-    showCalendarDay(currentSelectedCalendarDate);
-  }
-}
-
-function resetCalendarForm(){
-  const title = document.getElementById("calendarTitle");
-  const date = document.getElementById("calendarDate");
-  const time = document.getElementById("calendarTime");
-  const notes = document.getElementById("calendarNotes");
-
-  if(title) title.value = "";
-  if(date) date.value = "";
-  if(time) time.value = "";
-  if(notes) notes.value = "";
-
-  editingReminderId = null;
-
-  const formTitle = document.getElementById("calendarFormTitle");
-  const saveBtn = document.getElementById("calendarSaveBtn");
-  const cancelBtn = document.getElementById("calendarCancelEditBtn");
-
-  if(formTitle) formTitle.textContent = "Add a reminder";
-  if(saveBtn) saveBtn.textContent = "💙 Save Reminder";
-  if(cancelBtn) cancelBtn.style.display = "none";
-}
-
-function editCalendarReminder(id){
-  const reminder = getCalendarReminders().find(r => r.id === id);
-  if(!reminder) return;
-
-  const title = document.getElementById("calendarTitle");
-  const date = document.getElementById("calendarDate");
-  const time = document.getElementById("calendarTime");
-  const notes = document.getElementById("calendarNotes");
-  const formTitle = document.getElementById("calendarFormTitle");
-  const saveBtn = document.getElementById("calendarSaveBtn");
-  const cancelBtn = document.getElementById("calendarCancelEditBtn");
-
-  if(!title || !date || !time || !notes) return;
-
-  title.value = reminder.title || "";
-  date.value = reminder.date || "";
-  time.value = reminder.time || "";
-  notes.value = reminder.notes || "";
-
-  editingReminderId = id;
-
-  if(formTitle) formTitle.textContent = "Edit reminder";
-  if(saveBtn) saveBtn.textContent = "💙 Update Reminder";
-  if(cancelBtn) cancelBtn.style.display = "inline-block";
-
-  title.scrollIntoView({ behavior: "smooth", block: "center" });
-  title.focus();
-}
-
-function cancelEditReminder(){
-  resetCalendarForm();
-}
-
-function buildCalendarGrid(){
-
-  const grid = document.getElementById("calendarGrid");
-  const title = document.getElementById("calendarMonthTitle");
-
-  if(!grid || !title) return;
-
- const now = calendarViewDate;
-
-  const year = now.getFullYear();
-  const month = now.getMonth();
-
-  const monthName = now.toLocaleString([], {
-    month:"long",
-    year:"numeric"
-  });
-
-  title.textContent = monthName;
-
-  const firstDay = new Date(year, month, 1).getDay();
-
-  const daysInMonth = new Date(year, month + 1, 0).getDate();
-
-  const reminders = getCalendarReminders();
-
-  let html = "";
-  html += `
-  <div class="calendar-weekday">Sun</div>
-  <div class="calendar-weekday">Mon</div>
-  <div class="calendar-weekday">Tue</div>
-  <div class="calendar-weekday">Wed</div>
-  <div class="calendar-weekday">Thu</div>
-  <div class="calendar-weekday">Fri</div>
-  <div class="calendar-weekday">Sat</div>
-`;
-
-  for(let i = 0; i < firstDay; i++){
-    html += `<div></div>`;
-  }
-
-  for(let day = 1; day <= daysInMonth; day++){
-
-    const dateString =
-      `${year}-${String(month + 1).padStart(2,"0")}-${String(day).padStart(2,"0")}`;
-
-    const hasReminder = reminders.some(r => r.date === dateString);
-
-    html += `
-      <div class="calendar-day" onclick="showCalendarDay('${dateString}')">
-
-        <div class="calendar-day-number">
-          ${day}
-        </div>
-
-        ${hasReminder ? `<div class="calendar-reminder-dot"></div>` : ""}
-
-      </div>
-    `;
-  }
-
-  grid.innerHTML = html;
-}
-    function showCalendarDay(dateString){
-  const display = document.getElementById("selectedCalendarDay");
-  if(!display) return;
-
-  currentSelectedCalendarDate = dateString;
-
-  const dayReminders = sortReminders(getCalendarReminders().filter(r => r.date === dateString));
-
-  if(dayReminders.length === 0){
-    display.innerHTML = "No reminders saved for this day.";
-    return;
-  }
-
-  display.innerHTML = dayReminders.map(reminder => `
-    <div style="margin-bottom:12px;">
-      <strong>${escapeHtml(reminder.title)}</strong><br>
-      ⏰ ${escapeHtml(reminder.time) || "No time"}<br>
-      ${escapeHtml(reminder.notes).replace(/\n/g, "<br>")}
-      <br><br>
-
-<button class="journal-clear-btn" onclick="editCalendarReminder('${reminder.id}')">
-  Edit
-</button>
-<button class="journal-clear-btn" onclick="deleteCalendarReminder('${reminder.id}')">
-  Delete
-</button>
-    </div>
-  `).join("");
-}
- function changeCalendarMonth(direction){
-  calendarViewDate.setMonth(calendarViewDate.getMonth() + direction);
-  buildCalendarGrid();
-}   
-function renderReminderCard(reminder){
-  return `
-    <div style="margin-bottom:14px; padding-bottom:10px; border-bottom:1px solid #d7e7ef;">
-
-      <strong>${escapeHtml(reminder.title)}</strong><br>
-
-      📅 ${escapeHtml(reminder.date) || "No date"}<br>
-
-      ⏰ ${escapeHtml(reminder.time) || "No time"}<br><br>
-
-      ${escapeHtml(reminder.notes).replace(/\n/g, "<br>")}
-      <br><br>
-<button class="journal-clear-btn" onclick="editCalendarReminder('${reminder.id}')">
-  Edit
-</button>
-<button class="journal-clear-btn" onclick="deleteCalendarReminder('${reminder.id}')">
-  Delete
-</button>
-    </div>
-  `;
-}
-
-function displayCalendarReminders(){
-
-  const list = document.getElementById("calendarList");
-
-  if(!list) return;
-
-  const reminders = getCalendarReminders();
-
-  if(reminders.length === 0){
-    list.textContent = "No reminders saved yet.";
-    return;
-  }
-
-  const todayKey = getTodayKey();
-  const sorted = sortReminders(reminders);
-
-  const upcoming = sorted.filter(r => (r.date || "9999-99-99") >= todayKey);
-  const past = sorted.filter(r => (r.date || "9999-99-99") < todayKey).reverse();
-
-  let html = `<div class="journal-subheading" style="margin-top:0;">Upcoming</div>`;
-  html += upcoming.length
-    ? upcoming.map(renderReminderCard).join("")
-    : `<p class="library-note">No upcoming reminders.</p>`;
-
-  if(past.length > 0){
-    html += `<div class="journal-subheading">Past</div>`;
-    html += past.map(renderReminderCard).join("");
-  }
-
-  list.innerHTML = html;
-}
-
-function deleteCalendarReminder(id){
-  let reminders = getCalendarReminders();
-
-  reminders = reminders.filter(r => r.id !== id);
-
-  safeSetItem(
-    CALENDAR_KEY,
-    JSON.stringify(reminders)
-  );
-
-  // If the reminder being deleted is the one currently open in the edit form,
-  // reset the form so it doesn't stay pointed at a reminder that no longer exists.
-  if(editingReminderId === id){
-    resetCalendarForm();
-  }
-
-  displayCalendarReminders();
-  buildCalendarGrid();
-
-  if(currentSelectedCalendarDate){
-    showCalendarDay(currentSelectedCalendarDate);
-  }
-}
-    function getMoodHistory(){
-  const raw = localStorage.getItem("forgetMeNot_moodHistory");
-
-  if(!raw) return [];
-
-  try{
-    let moods = JSON.parse(raw) || [];
-    // Older saved moods may not have an id yet (from before this fix). Give them one now
-    // so a mistaken tap can be corrected.
-    let needsMigration = false;
-    moods = moods.map(m => {
-      if(!m.id){
-        needsMigration = true;
-        return { ...m, id: makeId() };
-      }
-      return m;
-    });
-    if(needsMigration){
-      safeSetItem("forgetMeNot_moodHistory", JSON.stringify(moods));
-    }
-    return moods;
-  } catch{
-    return [];
-  }
-}
-
-function saveMoodHistory(mood){
-  let moods = getMoodHistory();
-
-  moods.unshift({
-    id: makeId(),
-    mood: mood,
-    date: new Date().toLocaleDateString()
-  });
-
-  moods = moods.slice(0, 7);
-
-  safeSetItem(
-    "forgetMeNot_moodHistory",
-    JSON.stringify(moods)
-  );
-
-  displayMoodHistory();
-}
-
-function deleteMoodEntry(id){
-  let moods = getMoodHistory();
-  moods = moods.filter(m => m.id !== id);
-
-  safeSetItem("forgetMeNot_moodHistory", JSON.stringify(moods));
-  displayMoodHistory();
-}
-
-function displayMoodHistory(){
-  const display = document.getElementById("moodHistoryDisplay");
-
-  if(!display) return;
-
-  const moods = getMoodHistory();
-
-  if(moods.length === 0){
-    display.textContent = "Your recent moods will appear here.";
-    return;
-  }
-
-  display.innerHTML = moods.map(item => `
-    <div style="margin-bottom:6px;">
-      • ${escapeHtml(item.mood)} <small>(${escapeHtml(item.date)})</small>
-      <button class="journal-clear-btn" style="padding:2px 10px; font-size:.75rem; margin-left:6px; margin-bottom:0;" onclick="deleteMoodEntry('${item.id}')">Remove</button>
-    </div>
-  `).join("");
-}
-   function getMemoryJar(){
-  const raw = localStorage.getItem(MEMORY_JAR_KEY);
-  if(!raw) return [];
-  try{
-    let memories = JSON.parse(raw) || [];
-    // Older saved memories may not have an id yet (from before this fix). Give them one now
-    // so individual entries can be found and deleted reliably.
-    let needsMigration = false;
-    memories = memories.map(m => {
-      if(!m.id){
-        needsMigration = true;
-        return { ...m, id: makeId() };
-      }
-      return m;
-    });
-    if(needsMigration){
-      safeSetItem(MEMORY_JAR_KEY, JSON.stringify(memories));
-    }
-    return memories;
-  } catch{
-    return [];
-  }
-}
-
-function saveMemoryJar(){
-  const input = document.getElementById("memoryJarInput");
-  const display = document.getElementById("memoryJarDisplay");
-  if(!input || !display) return;
-
-  const memory = input.value.trim();
-
-  if(!memory){
-    alert("Write a memory, moment, or small win first.");
-    return;
-  }
-
-  const memories = getMemoryJar();
-  memories.push({
-    id: makeId(),
-    text: memory,
-    date: new Date().toLocaleDateString()
-  });
-
-  safeSetItem(MEMORY_JAR_KEY, JSON.stringify(memories));
-  input.value = "";
-  localStorage.removeItem(MEMORY_JAR_DRAFT_KEY);
-  display.textContent = "Memory saved gently into your jar 🌼";
-}
-
-// Silently keeps whatever's typed in the Memory Jar box saved as a draft, so navigating
-// away before clicking "Save To Memory Jar" doesn't lose it. The draft is separate from
-// saved entries and is cleared once the memory is actually committed to the jar.
-function autosaveMemoryDraft(){
-  const input = document.getElementById("memoryJarInput");
-  if(!input) return;
-  safeSetItem(MEMORY_JAR_DRAFT_KEY, input.value);
-}
-
-function loadMemoryDraft(){
-  const input = document.getElementById("memoryJarInput");
-  if(!input) return;
-  const saved = localStorage.getItem(MEMORY_JAR_DRAFT_KEY);
-  if(saved) input.value = saved;
-}
-
-function openMemoryJar(){
-  const display = document.getElementById("memoryJarDisplay");
-  if(!display) return;
-
-  const memories = getMemoryJar();
-
-  if(memories.length === 0){
-    display.textContent = "Your Memory Jar is empty for now. Add a small memory when you're ready 🌿";
-    return;
-  }
-
-  const index = Math.floor(Math.random() * memories.length);
-  const memory = memories[index];
-
-  display.innerHTML =
-    "🌼 From your Memory Jar:<br><br>" +
-    escapeHtml(memory.text).replace(/\n/g, "<br>") +
-    "<br><br><small>Saved: " + escapeHtml(memory.date) + "</small>";
-}
-
-function viewAllMemories(){
-  const display = document.getElementById("memoryJarDisplay");
-  if(!display) return;
-
-  const memories = getMemoryJar();
-
-  if(memories.length === 0){
-    display.textContent = "Your Memory Jar is empty for now. Add a small memory when you're ready 🌿";
-    return;
-  }
-
-  // Most recently saved memory first.
-  const ordered = [...memories].reverse();
-
-  display.innerHTML = ordered.map(memory => `
-    <div style="margin-bottom:12px; padding-bottom:10px; border-bottom:1px solid #e4d0b6;">
-      ${escapeHtml(memory.text).replace(/\n/g, "<br>")}
-      <br><br>
-      <small>Saved: ${escapeHtml(memory.date)}</small>
-      <br><br>
-      <button class="journal-clear-btn" onclick="deleteMemory('${memory.id}')">Delete</button>
-    </div>
-  `).join("");
-}
-
-function deleteMemory(id){
-  if(!confirm("Delete this memory? This cannot be undone.")) return;
-
-  let memories = getMemoryJar();
-  memories = memories.filter(m => m.id !== id);
-
-  safeSetItem(MEMORY_JAR_KEY, JSON.stringify(memories));
-  viewAllMemories();
-} 
-    function showHardDaySupport(){
-  const box = document.getElementById("hardDaySupportBox");
-
-  if(!box) return;
-
-  if(box.style.display === "none"){
-    box.style.display = "block";
-  } else {
-    box.style.display = "none";
-  }
-}
-    function setupMoodCheckin(){
-  const moodButtons = document.querySelectorAll(".mood-btn");
-
-  moodButtons.forEach(button => {
-    button.addEventListener("click", () => {
-      moodButtons.forEach(btn => btn.classList.remove("mood-btn-active"));
-      button.classList.add("mood-btn-active");
-
-      safeSetItem("forgetMeNot_moodToday", button.textContent.trim());
-      saveMoodHistory(button.textContent.trim());
-    });
-  });
-
-  const savedMood = localStorage.getItem("forgetMeNot_moodToday");
-  if(savedMood){
-    moodButtons.forEach(button => {
-      if(button.textContent.trim() === savedMood){
-        button.classList.add("mood-btn-active");
-      }
-    });
-  }
-}
-function toggleDarkMode(){
-  const isCurrentlyDark = document.body.classList.contains("dark-mode");
-  safeSetItem(DARK_MODE_KEY, isCurrentlyDark ? "off" : "on");
-  applyDarkModeSetting();
-  loadRotatingContent();
-  loadToolboxAffirmation();
-  setupMoodCheckin();
-  displayMoodHistory();
-}
     setInterval(saveTodayNotes, 2000);
-    setInterval(autosaveDailyCheckin, 2000);
-    setInterval(autosaveMemoryDraft, 2000);
-    setInterval(autosaveStoryDraft, 2000);
 
     window.addEventListener("load", () => {
       showDailyCarerTip();
       showDailyCarerQuote();
       loadJournalOnStart();
-      applyDarkModeSetting();
-      loadRotatingContent();
-      loadDailyGentleQuote();
-      loadDailyCheckin();
-      loadTimeGreeting();
-      updateLiveTimeDate();
-      applyEveningMode();
-      applyWeatherMood();
-setInterval(updateLiveTimeDate, 30000);
-setupMoodCheckin();
-      loadStoryDraft();
-      loadMemoryDraft();
-      displayCalendarReminders();
-      buildCalendarGrid();
-      displayMoodHistory();
-
-setTimeout(() => {
-  const splash = document.getElementById("splashScreen");
-  if(splash){
-    splash.classList.add("splash-hidden");
-  }
-}, 1800);
-      showSection("companion");
+      showSection("welcome");
     });
   </script>
 </body>
